@@ -15,6 +15,11 @@ WORKING/AGENT-MEMORY/*
 WORKING/MEMORY/*.db
 WORKING/MEMORY/chroma/
 
+# --- Build / Tooling ---
+node_modules/
+.wrangler/
+dist/
+
 # --- OS / Editor ---
 .DS_Store
 Thumbs.db

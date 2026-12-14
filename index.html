@@ -159,6 +159,20 @@ form .full{grid-column:1/-1}
 footer{margin-top:50px;padding-top:20px;border-top:1px dashed var(--line);color:var(--mut);font-size:.9rem;
   display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
 footer .tools{display:flex;gap:8px;flex-wrap:wrap}
+
+/* ---------- Modus-Hinweis (lokal / live) ---------- */
+.mode{margin:16px 0 6px;padding:10px 14px;border-radius:14px;border:1px solid var(--line);background:var(--glass);
+  display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.88rem;font-weight:700}
+.mode .dot{width:9px;height:9px;border-radius:50%;background:var(--mut);flex:0 0 auto}
+.mode.local{border-color:rgba(125,255,107,.45);background:rgba(125,255,107,.08)}
+.mode.local .dot{background:var(--lime)}
+.mode.remote{border-color:rgba(255,210,63,.4);background:rgba(255,210,63,.07)}
+.mode.remote .dot{background:var(--yel)}
+.mode a{color:var(--cyan);font-weight:800;text-decoration:none}
+.mode a:hover{text-decoration:underline}
+.mode .sync{margin-left:auto;font-weight:700;color:var(--mut);font-size:.82rem}
+.mode .sync[data-state="ok"]{color:var(--lime)}
+.mode .sync[data-state="error"]{color:var(--pink)}
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);opacity:0;z-index:50;pointer-events:none;
   background:var(--ink);color:#150f33;font-weight:800;padding:.6em 1.2em;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.5);
   transition:.3s cubic-bezier(.2,1.4,.4,1)}
@@ -180,6 +194,12 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap}
       <button class="btn" id="addBtn" type="button">＋ Spiel aufnehmen</button>
     </div>
   </header>
+
+  <div class="mode" id="mode" hidden>
+    <span class="dot" aria-hidden="true"></span>
+    <span id="modeText"></span>
+    <span class="sync" id="sync" aria-live="polite"></span>
+  </div>
 
   <section class="filters" aria-label="Filter">
     <label class="sr" for="fq">Suche</label>
@@ -342,6 +362,74 @@ function load() {
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(games)); } catch {} }
 
+/* ================= Lokal/Live & Autosave ================= */
+/* Lokal (Dev-Server):  Änderungen werden zusätzlich nach games.js geschrieben.
+   Live (Cloudflare):    nur Browser-Speicher + Hinweis auf Issue/X.            */
+const LOCAL_HOSTS = new Set(['localhost', '127.0.0.1', '[::1]', '::1', '0.0.0.0']);
+const IS_LOCAL = LOCAL_HOSTS.has(location.hostname);
+const IS_FILE = location.protocol === 'file:';
+const API_URL = '/api/games';
+const ISSUE_URL = 'https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml';
+const X_URL = 'https://x.com/online_dem51647';
+
+function setMode() {
+  const el = $('#mode'), txt = $('#modeText');
+  if (!el) return;
+  if (IS_LOCAL) {
+    el.className = 'mode local';
+    txt.innerHTML = '<b>Lokaler Modus</b> — Änderungen werden automatisch in <code>games.js</code> geschrieben.';
+  } else if (IS_FILE) {
+    el.className = 'mode local';
+    txt.innerHTML = '<b>Lokal per Datei</b> — Autosave ist aus. Für automatisches Schreiben: <code>npm run dev</code>, dann <code>http://localhost:8000</code> öffnen.';
+  } else {
+    el.className = 'mode remote';
+    txt.innerHTML = '<b>Live-Version</b> — Änderungen bleiben nur in diesem Browser. Dauerhaft aufnehmen: <a href="' + ISSUE_URL + '" target="_blank" rel="noopener noreferrer">GitHub-Issue</a> oder <a href="' + X_URL + '" target="_blank" rel="noopener noreferrer">X&nbsp;@online_dem51647</a>.';
+  }
+  el.hidden = false;
+}
+
+let syncTimer, syncBusy = false;
+function setSync(state, msg) {
+  const el = $('#sync');
+  if (!el) return;
+  el.textContent = msg || '';
+  el.dataset.state = state;
+}
+
+function queueWrite() {
+  if (!IS_LOCAL) return;
+  clearTimeout(syncTimer);
+  setSync('pending', 'speichert…');
+  syncTimer = setTimeout(writeGames, 350);
+}
+
+async function writeGames() {
+  if (syncBusy) { queueWrite(); return; }
+  syncBusy = true;
+  try {
+    const r = await fetch(API_URL, {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(games)
+    });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok || !data.ok) throw new Error(data.error || ('HTTP ' + r.status));
+    setSync('ok', `games.js gespeichert (${data.count} Spiele) ✓`);
+  } catch (err) {
+    setSync('error', 'nicht gespeichert — läuft der Dev-Server? (npm run dev)');
+  } finally {
+    syncBusy = false;
+  }
+}
+
+/** Speichern = Browser-Speicher + (lokal) games.js. */
+function persist() {
+  save();
+  if (IS_LOCAL) queueWrite();
+  else if (!IS_FILE) toast('Nur in diesem Browser gespeichert — dauerhaft per GitHub-Issue oder X');
+}
+setMode();
+
 let games = load();
 const filt = { q:'', genre:'', model:'', dev:'', month:'', code:false, video:false, sort:'new' };
 
@@ -493,14 +581,14 @@ $('#form').addEventListener('submit', e => {
   });
   const i = games.findIndex(x => x.id === id);
   if (i >= 0) games[i] = g; else games.push(g);
-  save(); render();
+  persist(); render();
   $('#formDlg').close();
   toast(editing ? 'Gespeichert ✔' : 'Aufgenommen ✨');
 });
 
 $('#delBtn').addEventListener('click', () => {
   const id = $('#gid').value; const g = games.find(x => x.id === id);
-  if (g && confirm(`„${g.name}“ wirklich löschen?`)) { games = games.filter(x => x.id !== id); save(); render(); $('#formDlg').close(); toast('Gelöscht'); }
+  if (g && confirm(`„${g.name}“ wirklich löschen?`)) { games = games.filter(x => x.id !== id); persist(); render(); $('#formDlg').close(); toast('Gelöscht'); }
 });
 
 /* ================= Events ================= */
@@ -592,7 +680,7 @@ $('#importFile').addEventListener('change', async e => {
       let id = g.id, n = 2; while (games.some(x => x.id === id)) id = `${g.id}-${n++}`;
       g.id = id; games.push(g); added++;
     }
-    save(); render(); toast(`${added} neue Spiele importiert`);
+    persist(); render(); toast(`${added} neue Spiele importiert`);
   } catch { toast('Import fehlgeschlagen – Datei prüfen'); }
 });
 $('#resetBtn').addEventListener('click', () => {

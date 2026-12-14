@@ -1,0 +1,10 @@
+# Zusätzliche Absicherung, falls doch einmal der Repo-Root als Assets-Verzeichnis
+# verwendet wird. Regulär deployt wrangler nur ./dist (siehe wrangler.toml).
+.env
+.env.*
+WORKING/
+tools/
+.github/
+node_modules/
+.wrangler/
+.git/

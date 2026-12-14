@@ -48,6 +48,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 - `save()`: schreibt `games` als JSON in `localStorage`.
 - **Browser-Stand hat Vorrang** vor `games.js`, bis „Auf games.js zurücksetzen"
   (entfernt nur den Key) gedrückt wird.
+- **Lokal (Dev-Server):** `persist()` schreibt zusätzlich per `PUT /api/games`
+  nach `games.js` (siehe WH-004) — die Datei bleibt dann automatisch aktuell.
+- **Live:** es wird nur `localStorage` geschrieben; dauerhafte Aufnahme läuft
+  über GitHub-Issue oder X (siehe WH-004).
 
 ## Export / Import (verifiziert)
 

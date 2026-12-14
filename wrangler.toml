@@ -1,0 +1,11 @@
+# Cloudflare Workers – statische Assets
+# Deploy: npm run deploy
+#   -> baut dist/ (nur index.html + games.js) und lädt genau diesen Ordner hoch.
+# Voraussetzung: `npx wrangler login` oder CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID.
+name = "vibe-arcade"
+compatibility_date = "2026-12-14"
+
+[assets]
+# Bewusst dist/ statt Repo-Root: so können .env, WORKING/ oder tools/
+# gar nicht erst hochgeladen werden.
+directory = "./dist"

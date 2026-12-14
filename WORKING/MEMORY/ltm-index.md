@@ -5,6 +5,7 @@ Schwelle: 100 Einträge (Warnung ab 90). Modus: markdown (kein Vektorstore).
 
 | # | Datum | Typ | BY | Datei | Inhalt |
 |---|---|---|---|---|---|
+| 2 | 2026-12-14 | ARCH | opencode/deepseek-v4.1-flash-free | WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | Lokaler Dev-Server (`tools/dev-server.mjs`, `npm run dev`) schreibt Änderungen atomar nach `games.js`; Live-Modus zeigt Hinweis + GitHub-Issue/X. Build via `tools/build.mjs` nach `dist/`; Deploy via `wrangler` (`npm run deploy`), Assets-Quelle bewusst `dist/` (`.env` nie deploybar). |
 | 1 | 2026-12-14 | INIT | opencode/deepseek-v4.1-flash-free | WP-2026-12-14-BOOT-INIT-system-check.md | AAMS-Bootstrap (on_first_entry). Repo „Vibe Arcade": statische Single-Page-Spielesammlung (index.html + games.js, kein Build/Backend). 12 Spiele, Datenmodell `window.GAMES`. Deployment **Cloudflare** (GitHub = nur Code-Ablage). Git-Repo per `git init` angelegt (Branch master, keine Commits, kein Remote). `.env` mit 4 Secrets, per `.gitignore` geschützt. Keine Lizenz für fremde Inhalte, keine Garantie. Drei Whitepapers (WH-001–003) angelegt, Abnahme offen. |
 
 ## Init-Block (Projektzusammenfassung)

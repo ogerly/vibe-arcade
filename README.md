@@ -14,25 +14,33 @@ Eine verspielte Sammlung von Spielen, die mit KI gebaut wurden. Eine einzige sta
 - Detailansicht mit Beschreibung, Social Links und YouTube-Einbettung (erst nach Klick geladen, über `youtube-nocookie.com`)
 - Export und Import der Daten als `games.js`
 
-## Starten
+## Lokal starten
+
+Voraussetzung: Node.js ≥ 18.
 
 ```bash
-# Variante 1: Datei direkt im Browser öffnen
-open index.html
-
-# Variante 2: lokaler Server
-python3 -m http.server 8000
-# dann http://localhost:8000
+npm install     # einmalig (wrangler als devDependency)
+npm run dev     # -> http://localhost:8000
 ```
+
+Der Dev-Server (`tools/dev-server.mjs`) liefert die Seite aus **und schreibt
+Änderungen automatisch in `games.js`**. Ein Hinweisbalken unter dem Kopf zeigt
+den Modus an (grün = lokal, Autosave aktiv) inklusive Speicherstatus.
+
+Ohne Node geht auch `python3 -m http.server 8000` — dann funktioniert die Seite,
+aber **Autosave ist aus** (kein Schreib-Endpunkt). In diesem Fall wie bisher über
+**⬇ Export games.js** speichern.
 
 Die Seite lädt three.js (r128) von `cdnjs.cloudflare.com`. Für eine komplett offline lauffähige Version die Datei `three.min.js` herunterladen, ins Projekt legen und den `<script>`-Tag in `index.html` anpassen. Ohne three.js funktioniert die Seite weiterhin, nur der Hintergrund fehlt.
 
 ## Neues Spiel aufnehmen
 
 1. **＋ Spiel aufnehmen** klicken und das Modal ausfüllen. Pflichtfelder sind Name und Link zum Spiel.
-2. Gespeichert wird zunächst im Browser (`localStorage`).
-3. Unten auf **⬇ Export games.js** klicken.
-4. Die exportierte Datei ersetzt `games.js` im Projekt, dann committen und pushen.
+2. **Lokal (Dev-Server):** `games.js` wird automatisch aktualisiert — kein Export nötig, danach nur noch committen.
+3. **Live (Cloudflare):** Änderungen bleiben nur im Browser. Dauerhaft aufnehmen über
+   [GitHub-Issues](https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml)
+   oder [X @online_dem51647](https://x.com/online_dem51647).
+4. Fallback ohne Dev-Server: **⬇ Export games.js**, Datei ins Projekt legen, committen.
 
 Hinweise:
 
@@ -40,6 +48,8 @@ Hinweise:
 - **⬆ Import** ergänzt nur Spiele, deren Link noch nicht vorhanden ist.
 - **↺ Auf games.js zurücksetzen** verwirft lokale Änderungen und lädt die Liste neu aus `games.js`.
 - Die Daten im Browser haben Vorrang vor `games.js`. Wer `games.js` von Hand ändert, setzt danach einmal zurück.
+- Der Autosave schreibt **atomar** (`games.js.tmp` → `games.js`), es entsteht keine halbe Datei.
+- Der Dev-Server bindet nur an `127.0.0.1` und liefert weder `.env` noch `WORKING/` aus.
 
 ## Datenformat
 
@@ -64,14 +74,32 @@ Hinweise:
 
 Unter **Issues → New issue → Spiel einreichen** gibt es ein Formular mit denselben Feldern wie das Modal. Eingereichte Spiele werden vom Maintainer geprüft und übernommen.
 
-## Veröffentlichen (Cloudflare)
+## Veröffentlichen (Cloudflare Workers)
 
 Live: **https://vibe-arcade.onlinedemo44.workers.dev/**
 
-Ausgeliefert wird über **Cloudflare Workers**, nicht über GitHub Pages. Das
-Deployment erfolgt derzeit manuell: `index.html` und `games.js` werden in
-Cloudflare hochgeladen. GitHub dient nur als Code-Ablage (plus ggf. ein Build).
-Ein separater Build ist aktuell nicht nötig; falls doch, setzt er Cloudflare voraus.
+Ausgeliefert wird über **Cloudflare Workers**, nicht über GitHub Pages. GitHub
+dient nur als Code-Ablage.
+
+### Manuell
+
+`index.html` und `games.js` in Cloudflare hochladen. Nach jeder Änderung erneut.
+
+### Mit Wrangler (empfohlen)
+
+```bash
+npx wrangler login          # einmalig, oder CLOUDFLARE_API_TOKEN setzen
+npm run deploy              # baut dist/ und deployt
+npm run preview             # lokale Vorschau über wrangler dev
+```
+
+`npm run deploy` führt zuerst `tools/build.mjs` aus. Der Build kopiert
+**nur** `index.html` und `games.js` nach `dist/`; `wrangler.toml` zeigt mit
+`[assets] directory = "./dist"` genau dorthin. Dadurch können `.env`, `WORKING/`
+oder `tools/` nie versehentlich mit hochgeladen werden.
+
+Benötigte Umgebungsvariablen (liegen in `.env`, nicht im Repo):
+`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Social Media
 
@@ -102,7 +130,13 @@ Antworte mit #VibeArcade oder öffne ein Issue: <Repo-Link>
 ```
 index.html                    Seite (HTML, CSS, JS in einer Datei)
 games.js                      Spieledaten
+tools/dev-server.mjs          lokaler Server + Autosave (schreibt games.js)
+tools/build.mjs               Build -> dist/ (nur Auslieferungsdateien)
+wrangler.toml                 Cloudflare-Workers-Konfiguration
+package.json                  Scripts: dev, build, deploy, preview
+dist/                         Build-Ausgabe (nicht versioniert)
 .github/ISSUE_TEMPLATE/       Formular für Einreichungen
+WORKING/                      AAMS-Dokumentation
 ```
 
 ## Lizenz & Inhalt

@@ -2,7 +2,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
-| (keine offenen) | — | — | — |
+| WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | open | ARCH | 2026-12-14 |
 
 ## Geschlossen
 

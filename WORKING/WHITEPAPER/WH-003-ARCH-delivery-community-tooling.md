@@ -10,6 +10,9 @@
   **https://vibe-arcade.onlinedemo44.workers.dev/**
 - **Deployment manuell:** `index.html` und `games.js` wurden vom Maintainer
   selbst in Cloudflare hochgeladen (kein automatischer Deploy, keine CI/CD).
+- **Deployment via Wrangler (neu, optional):** `npm run deploy` baut `dist/`
+  (nur `index.html` + `games.js`) und deployt über `wrangler.toml`
+  (`[assets] directory = "./dist"`). Details: WH-004.
 - **GitHub:** dient **nur als Code-Ablage** — Quellcode plus optional ein Build,
   falls einer nötig wird. GitHub liefert die Seite nicht aus.
 - **Build:** nur bei Bedarf; ein Build setzt ebenfalls **Cloudflare** voraus.
