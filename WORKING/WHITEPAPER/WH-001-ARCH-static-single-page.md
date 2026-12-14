@@ -61,8 +61,11 @@ Karten und Detailansicht laden ein Bild nach Konvention, ohne Datenfeld:
 public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
 ```
 
-- `coverImg(id)` erzeugt ein `<img class="thumb">` mit der PNG-URL und einer
-  Fallback-Liste in `data-srcs`.
+- `coverImg(id)` erzeugt ein `<img class="thumb">`; Reihenfolge
+  `.webp` → `.png` → `.jpg` → `.jpeg` (WebP ist das Build-Format).
+- Beim Build werden alle Bilder aus `public/images/` per `sharp` auf
+  600×600 px zugeschnitten und als WebP (Qualität 82) nach
+  `dist/public/images/` geschrieben; die Originale bleiben im Repo.
 - Ein globaler `error`-Listener (Capture-Phase) schaltet auf die nächste Endung
   weiter; ist keine Datei vorhanden, wird das `<img>` entfernt und der
   Emoji-Platzhalter bleibt sichtbar.

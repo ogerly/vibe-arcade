@@ -66,6 +66,12 @@ public/images/{id}.png
 - Darstellung: **quadratisch** (`aspect-ratio: 1/1`) auf Karte und in der
   Detailansicht (dort auf `max-height: 340px` begrenzt); Kartenraster ab
   300 px Spaltenbreite.
+- **Optimierung:** `npm run build` erzeugt aus jedem Bild ein
+  `{id}.webp` mit 600×600 px (Cover-Zuschnitt, Qualität 82) und legt nur
+  dieses in `dist/` ab. Beispiel: 19,5 MB Originale → ~0,45 MB im Deploy.
+  Die Originale bleiben unverändert im Repo.
+- Ladereihenfolge im Browser: `.webp` → `.png` → `.jpg` → `.jpeg`
+  (im Dev-Modus greifen die Originale, live das optimierte WebP).
 - Reihenfolge: `.png` → `.jpg` → `.jpeg` → `.webp` (die erste vorhandene Datei gewinnt).
 - Fehlt die Datei, bleibt der Emoji-Platzhalter. Es ist **keine** Änderung an
   `games.js` nötig — die Zuordnung läuft ausschließlich über die ID.

@@ -50,6 +50,10 @@ Formular-Submit / Löschen / Import
 
 - `npm run build` löscht `dist/` und kopiert **ausschließlich** `index.html`,
   `games.js` und `public/` hinein (Whitelist im Script, Pflichtdateien werden geprüft).
+- Anschließend werden alle Bilder aus `public/images/` per `sharp` auf 600×600 px
+  zugeschnitten und als WebP (Qualität 82) nach `dist/public/images/{id}.webp`
+  geschrieben; die Originale werden aus `dist/` entfernt und bleiben im Repo.
+- `sharp` ist deshalb `devDependency`; ohne `npm install` bricht der Build ab.
 - `wrangler.toml`: `[assets] directory = "./dist"` — Wrangler liest nur `dist/`.
 - `npm run deploy` = `build` + `wrangler deploy`; `npm run preview` = `build` +
   `wrangler dev`.

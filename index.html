@@ -302,11 +302,13 @@ const hue = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCod
 /* Vorschaubild-Konvention: public/images/{id}.png|jpg|jpeg|webp
    Existiert keine Datei, bleibt der Emoji-Platzhalter sichtbar. */
 const IMG_DIR = 'public/images/';
-const IMG_EXT = ['jpg', 'jpeg', 'webp'];
+/* Reihenfolge: WebP zuerst (Build-Format), dann die Originale im Repo. */
+const IMG_EXT = ['webp', 'png', 'jpg', 'jpeg'];
 function coverImg(id) {
   const base = IMG_DIR + encodeURIComponent(id);
-  return `<img class="thumb" src="${esc(base)}.png" alt="" loading="lazy" decoding="async"
-    data-srcs="${esc(IMG_EXT.map(e => base + '.' + e).join('|'))}">`;
+  const urls = IMG_EXT.map(e => `${base}.${e}`);
+  return `<img class="thumb" src="${esc(urls[0])}" alt="" loading="lazy" decoding="async"
+    data-srcs="${esc(urls.slice(1).join('|'))}">`;
 }
 document.addEventListener('error', e => {
   const img = e.target;
