@@ -1,0 +1,88 @@
+# WH-001 — ARCH — Statische Einzelseiten-Architektur
+
+- **Status:** abgenommen (2026-12-14)
+- **Stand:** 2026-12-14
+- **Gültig für:** `index.html`, `games.js`
+
+## Zweck
+
+Vibe Arcade ist eine kuratierte Sammlung von Spielen, die mit KI gebaut wurden.
+Die Anwendung ist eine einzige statische HTML-Seite ohne Build-Schritt, ohne
+Backend und ohne Framework. Ausgeliefert wird sie über **Cloudflare** (GitHub
+dient nur als Code-Ablage — Details in WH-003).
+
+## Technischer Aufbau
+
+Eine Datei `index.html` (≈ 36 KB) enthält HTML, CSS und JavaScript:
+
+1. **Markup (ca. Zeile 1–281)**
+   - `<canvas id="bg">` als Hintergrundfläche
+   - `<header class="hero">` mit Titel und Button „＋ Spiel aufnehmen"
+   - `<section class="filters">` mit Suche (`#fq`), Selektoren für Genre/Modell/
+     Entwickler/Monat, Checkboxen „Mit Code"/„Mit Video", Sortierung, Reset
+   - `<main class="grid" id="grid">` als Kartenraster
+   - `<footer>` mit Export / Import / „Auf games.js zurücksetzen"
+   - `<dialog id="formDlg">` Erfassungs-/Bearbeitungsmodal
+   - `<dialog id="detailDlg">` Detailansicht
+   - `<datalist>`-Elemente als Autovervollständigung für Genre/Modell/Entwickler
+
+2. **Fremd-Skripte (Zeile 282–283)**
+   - `three.js` r128 von `cdnjs.cloudflare.com` (Hintergrund)
+   - `games.js` — setzt `window.GAMES`
+
+3. **Anwendungs-Skript (ab Zeile 284)** — klassisches IIFE-Skript, kein Modul.
+
+## Laufzeitmodell
+
+```
+window.GAMES (games.js)
+        │  load(): localStorage['vibearcade.v1'] hat Vorrang
+        ▼
+   games[] im Speicher
+        │  render() → cardHtml()
+        ▼
+   #grid (DOM)
+```
+
+- **Persistenz:** `localStorage`-Key `vibearcade.v1`. Beim Start liest `load()`
+  zuerst `localStorage`, fällt sonst auf `window.GAMES` zurück. `normalize()`
+  bereinigt jeden Datensatz und verwirft Einträge ohne `name` und `url`.
+- **Kein Backend, kein Netzwerk außer:** three.js-CDN und YouTube-Embeds
+  (`youtube-nocookie.com`, erst nach Klick geladen).
+- **Export/Import:** Export erzeugt `games.js`-Quelltext aus dem Speicher;
+  Import ergänzt nur Einträge mit unbekanntem Link; Reset löscht den
+  `localStorage`-Key und lädt `games.js` neu.
+
+## Funktionen (Funktionsübersicht aus `index.html`)
+
+| Funktion | Aufgabe |
+|---|---|
+| `ytId(u)` | YouTube-ID aus URL extrahieren |
+| `normalize(g)` | Datensatz vereinheitlichen, Pflichtfelder prüfen |
+| `load()` / `save()` | localStorage lesen/schreiben |
+| `refreshFilters()` / `fillSelect()` | Filteroptionen aus Datenbestand füllen |
+| `visible()` | Filter- und Sortierlogik anwenden |
+| `isNew(g)` | „Neu"-Markierung (< 7 Tage) |
+| `cardHtml(g,i)` / `render()` | Kartenraster erzeugen |
+| `openDetail(id)` | Detaildialog inkl. lazy YouTube-Embed |
+| `openForm(id)` | Erfassungs-/Bearbeitungsdialog |
+| `setFilter()` / `resetFilters()` | Filterzustand setzen/zurücksetzen |
+| `toast(msg)` | Kurzmeldung |
+| `scene3d()` | three.js-Partikelhintergrund (500 Punkte, Render-Loop) |
+
+## Designentscheidungen / Constraints
+
+- **Zero-Build:** direkte Auslieferung der Quelldateien, kein Bundler.
+- **Progressive Degradation:** ohne three.js bleibt die Seite funktionsfähig,
+  nur der Hintergrund entfällt (explizit im README dokumentiert).
+- **Single-File-Frontend:** CSS und JS sind bewusst inline, um Deployment
+  auf statisches Hosting zu vereinfachen.
+- **Datenhoheit im Browser:** `localStorage` hat Vorrang vor `games.js`;
+  Änderungen werden per manuellem Export zurück ins Repo gespielt.
+
+## Bekannte Grenzen
+
+- Kein automatisiertes Test-/Build-Setup, keine Lint-/Formatkonfiguration.
+- Manueller Export-Schritt: `games.js` kann von `localStorage` abweichen,
+  bis exportiert und committet wurde.
+- three.js wird von externem CDN geladen (Offline-Betrieb nur mit lokaler Kopie).

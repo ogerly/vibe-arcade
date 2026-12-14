@@ -1,0 +1,50 @@
+# PROJEKT-READ — Vibe Arcade
+
+Projektspezifische Anweisungen. **Wird von AAMS-Updates nie überschrieben.**
+Ergänzt [`READ-AGENT.md`](./READ-AGENT.md) (AAMS-Kern).
+
+## Was ist dieses Projekt?
+
+Statische Single-Page-Sammlung von mit KI gebauten Spielen. Kein Build,
+kein Backend, kein Framework. Zwei Anwendungsdateien:
+
+- `index.html` — komplette App (HTML + CSS + JS inline)
+- `games.js` — Daten als `window.GAMES`
+
+Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
+`WH-003` (Deployment/Tooling).
+
+## Lokale Konventionen
+
+- **Sprache:** Deutsch (UI, README, Doku).
+- **Deployment:** **Cloudflare Workers** — live unter
+  https://vibe-arcade.onlinedemo44.workers.dev/ (manueller Upload von
+  `index.html` + `games.js`). GitHub = Code-Ablage (+ Build bei Bedarf).
+- **Datenfluss:** Modal → `localStorage` (`vibearcade.v1`) → Export
+  `games.js` → Commit. Browser-Stand hat Vorrang vor `games.js`.
+- **Duplikate:** gleicher `url` = Duplikat, wird abgelehnt/nicht importiert.
+- **Kein Build-Schritt:** Dateien werden direkt ausgeliefert.
+
+## Lizenz & Haftung
+
+- Gesammelte Spiele sind **fremde Werke** — dafür kann keine Lizenz vergeben werden.
+- Eine Repo-Lizenz (falls gewünscht) gilt **nur für den Website-Code**, nicht für Inhalte.
+- **Keine Garantie:** keine Zusicherung fehlerfreier Quellen, rein eine Sammlung.
+
+## Sicherheit
+
+- `.env` enthält Secrets (`HUGGINGFACE_API_KEY`, `GITHUB_API_TOKEN`,
+  `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`).
+  **Werte niemals in Doku, Logs oder Memory übernehmen.**
+- Es fehlt ein `.gitignore` — vor `git init` unbedingt anlegen.
+
+## Tool-Detection (lokal)
+
+- Aufrufendes Tool: **opencode** (Session-ID via `OPENCODE_SESSION_ID`).
+- Passiver Kontext-Watcher schreibt `WORKING/LOGS/watcher.log`
+  (log-only, keine Injektion). Nicht verändern.
+
+## Offene Punkte
+
+Siehe `WORKING/WORKPAPER/WP-2026-12-14-BOOT-INIT-system-check.md`
+(Abschnitte `open_questions` / `next_steps`).

@@ -1,0 +1,91 @@
+# WH-002 — SPEC — Datenmodell `games.js`
+
+- **Status:** abgenommen (2026-12-14)
+- **Stand:** 2026-12-14 (überarbeitet)
+- **Gültig für:** `games.js`, `index.html` (`normalize`, Formular, Export/Import)
+
+## Struktur
+
+`games.js` ist kein JSON, sondern ein ausführbares JS-Assignment:
+
+```js
+window.GAMES = [ { … }, { … } ];
+```
+
+Beim Laden wird `normalize()` auf jeden Datensatz angewandt; Datensätze ohne
+(gültigen) `name` und `url` werden verworfen (`seed()`: `.filter(g => g.name && g.url)`).
+
+## Pflege (Human-Hinweis)
+
+`index.html` wird vom Maintainer **von Hand** bearbeitet (Code/UI) — nicht
+generiert. Die Whitepaper beschreiben den Stand nach diesen manuellen Änderungen
+(verifiziert am 2026-12-14). Spieldaten werden in `games.js` geführt; die
+UI-Pflege läuft über `localStorage` + Export.
+
+## Datensatz-Schema (verifiziert gegen `normalize()`)
+
+| Feld | Typ | Pflicht | Verhalten |
+|---|---|---|---|
+| `id` | string (Slug) | **nein** | fehlt → aus `name` abgeleitet (`slug()`, Fallback `spiel`); Kollision beim Import → Suffix `-2`, `-3`, … |
+| `name` | string | **ja** | getrimmt; Formular `maxlength=80`; leer → Datensatz verworfen |
+| `genre` | `string[]` **oder** Komma-String | nein | `splitComma` + `uniq`; leer → UI „Unsortiert" |
+| `url` | http(s)-URL | **ja** | `safeUrl`: nur `http:`/`https:`; ungültig/anders → leer → **Datensatz verworfen** |
+| `developer.name` | string | nein | getrimmt; Formular `maxlength=60` |
+| `developer.socials` | `string[]` | nein | `safeUrl`-gefiltert; Host wird gelabelt (`socLabel`) |
+| `models` | `string[]` **oder** Komma-String | nein | wie `genre`; leer → UI „Unbekannt" |
+| `code` | http(s)-URL | nein | `safeUrl` |
+| `description` | string | nein | getrimmt; Formular `maxlength=1500` (keine Kürzung in `normalize`) |
+| `videos` | `string[]` | nein | `safeUrl`; YouTube-Erkennung via `ytId` (`youtu.be`, `/watch?v=`, `/shorts|embed|live/`) |
+| `added` | `YYYY-MM-DD` | nein | ungültiges/fehlendes Format → **heutiges Datum** (`today()`) |
+
+**Pflicht im engeren Sinn:** nur `name` + gültige `url` — alles andere ist optional
+und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}`).
+
+## Persistenz & Vorrang
+
+- `localStorage`-Key: `vibearcade.v1`.
+- `load()`: ist der Key vorhanden und ein Array → daraus; sonst `seed()` aus `window.GAMES`.
+- `save()`: schreibt `games` als JSON in `localStorage`.
+- **Browser-Stand hat Vorrang** vor `games.js`, bis „Auf games.js zurücksetzen"
+  (entfernt nur den Key) gedrückt wird.
+
+## Export / Import (verifiziert)
+
+- **Export** erzeugt Datei `games.js`:
+  ```
+  // Vibe Arcade – exportiert am YYYY-MM-DD
+  // Diese Datei als games.js ins Projekt legen und committen.
+  window.GAMES = [ … ];
+  ```
+  (`JSON.stringify(games, null, 2)`, Blob-Download).
+- **Import** akzeptiert `.js` **oder** `.json`: führende `//`-Kommentarzeilen,
+  Präfix `window.GAMES =` und abschließendes `;` werden entfernt, danach `JSON.parse`.
+  Nur echtes Array wird akzeptiert.
+- **Import-Regel:** nur Datensätze mit `name` + `url`, deren `url` **nicht**
+  bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
+- **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
+
+## Aktueller Datenbestand (Stand 2026-12-14)
+- **12 Spiele**
+- **Genres (5):** Arcade, Puzzle, Racing, Sport, Tech-Demo
+- **Modelle (3):** ChatGPT, Claude, Claude Fable 5.2
+- **Entwickler (9):** RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
+  realcodebear, toastydish, tokengremlin, yanjieze
+- **Datenqualität:** 7/12 ohne Genre, 3/12 ohne Modell, 0/12 mit Beschreibung,
+  0/12 mit Video, 2/12 mit Code-Link
+
+> Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
+> sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
+
+## Abgeleitete UI-Semantik
+
+- `genre` leer → „Unsortiert"; `models` leer → „Unbekannt";
+  `developer.name` leer → „Unbekannt".
+- `added` steuert „Neu"-Badge (< 7 Tage, `isNew`) und Monatsfilter/-sortierung.
+- Emoji je Karte aus Genre-Keywords (`emojiFor`, z. B. „puzzle" → 🧩), sonst 🎮.
+
+## Herkunft der Daten (3 Wege)
+
+1. UI-Modal → `localStorage` → Export → `games.js` (Hauptweg)
+2. GitHub-Issue „Spiel einreichen" → manuelle Übernahme durch Maintainer
+3. Manuelle Bearbeitung von `games.js` → danach „Auf games.js zurücksetzen"

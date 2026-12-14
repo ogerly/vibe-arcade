@@ -1,0 +1,59 @@
+name: Spiel einreichen
+description: Ein mit KI gebautes Spiel für den Vibe Arcade vorschlagen
+title: "[Spiel] "
+labels: ["einreichung"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Name des Spiels
+    validations:
+      required: true
+  - type: input
+    id: genre
+    attributes:
+      label: Genre
+      description: Mehrere mit Komma trennen, z. B. Puzzle, Arcade
+  - type: input
+    id: url
+    attributes:
+      label: Link zum Spiel
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: developer
+    attributes:
+      label: Entwickler (Name oder Handle)
+  - type: textarea
+    id: socials
+    attributes:
+      label: Social Links des Entwicklers
+      description: Ein Link pro Zeile (X, GitHub, YouTube, …)
+  - type: input
+    id: model
+    attributes:
+      label: Verwendetes KI-Modell
+      description: Mehrere mit Komma trennen
+  - type: input
+    id: code
+    attributes:
+      label: Link zu GitHub / Code
+      placeholder: https://github.com/
+  - type: textarea
+    id: description
+    attributes:
+      label: Beschreibung
+      description: Worum geht es, was ist das Besondere?
+  - type: textarea
+    id: videos
+    attributes:
+      label: Videos
+      description: Ein Link pro Zeile, YouTube wird eingebettet
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Bestätigung
+      options:
+        - label: Ich bin der Entwickler oder darf das Spiel einreichen.
+          required: true
