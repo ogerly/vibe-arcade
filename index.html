@@ -336,9 +336,45 @@ function normalize(g) {
   };
 }
 const seed = () => (window.GAMES || []).map(normalize).filter(g => g.name && g.url);
+const SEED_SIG = 'vibearcade.seed';
+const sigOf = list => list.map(g => g.id + '|' + g.url).sort().join(';');
+
+/** Neue Spiele aus games.js ergänzen, ohne lokale Änderungen zu verlieren. */
+function mergeSeed(local, base) {
+  const urls = new Set(local.map(g => g.url));
+  const ids = new Set(local.map(g => g.id));
+  let added = 0;
+  for (const g of base) {
+    if (urls.has(g.url)) continue;
+    let id = g.id, n = 2;
+    while (ids.has(id)) id = `${g.id}-${n++}`;
+    local.push({ ...g, id });
+    urls.add(g.url); ids.add(id); added++;
+  }
+  return added;
+}
+
 function load() {
-  try { const r = localStorage.getItem(KEY); if (r) { const a = JSON.parse(r); if (Array.isArray(a)) return a.map(normalize).filter(g => g.name && g.url); } } catch {}
-  return seed();
+  const base = seed();
+  try {
+    const r = localStorage.getItem(KEY);
+    if (r) {
+      const a = JSON.parse(r);
+      if (Array.isArray(a)) {
+        const local = a.map(normalize).filter(g => g.name && g.url);
+        const sig = sigOf(base);
+        // games.js wurde seit dem letzten Besuch geändert → neue Einträge übernehmen.
+        if (localStorage.getItem(SEED_SIG) !== sig) {
+          const added = mergeSeed(local, base);
+          try { localStorage.setItem(SEED_SIG, sig); localStorage.setItem(KEY, JSON.stringify(local)); } catch {}
+          if (added) setTimeout(() => toast(`${added} neue Spiele aus games.js übernommen`), 0);
+        }
+        return local;
+      }
+    }
+  } catch {}
+  try { localStorage.setItem(SEED_SIG, sigOf(base)); } catch {}
+  return base;
 }
 function save() { try { localStorage.setItem(KEY, JSON.stringify(games)); } catch {} }
 
@@ -598,7 +634,9 @@ $('#importFile').addEventListener('change', async e => {
 $('#resetBtn').addEventListener('click', () => {
   if (confirm('Alle lokalen Änderungen verwerfen und die Liste aus games.js neu laden?')) {
     try { localStorage.removeItem(KEY); } catch {}
-    games = seed(); render(); toast('Zurückgesetzt');
+    games = seed();
+    try { localStorage.setItem(SEED_SIG, sigOf(games)); } catch {}
+    render(); toast('Zurückgesetzt');
   }
 });
 

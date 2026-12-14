@@ -52,6 +52,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   nach `games.js` (siehe WH-004) — die Datei bleibt dann automatisch aktuell.
 - **Live:** es wird nur `localStorage` geschrieben; dauerhafte Aufnahme läuft
   über GitHub-Issue oder X (siehe WH-004).
+- **Auto-Merge:** Beim Laden wird die Signatur von `games.js` (id+url) mit
+  `localStorage['vibearcade.seed']` verglichen. Ändert sie sich, werden **neue**
+  Datensätze aus `games.js` ergänzt (per `url` dedupliziert), lokale Einträge
+  bleiben erhalten; lokale Löschungen können dadurch wieder auftauchen. „Reset"
+  setzt die Signatur neu.
 
 ## Export / Import (verifiziert)
 

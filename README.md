@@ -50,6 +50,7 @@ Hinweise:
 - Die Daten im Browser haben Vorrang vor `games.js`. Wer `games.js` von Hand ändert, setzt danach einmal zurück.
 - Der Autosave schreibt **atomar** (`games.js.tmp` → `games.js`), es entsteht keine halbe Datei.
 - Der Dev-Server bindet nur an `127.0.0.1` und liefert weder `.env` noch `WORKING/` aus.
+- Nach Änderungen an `games.js` werden neue Spiele beim nächsten Laden automatisch ergänzt (auch bei altem Browser-Stand).
 
 ## Datenformat
 
