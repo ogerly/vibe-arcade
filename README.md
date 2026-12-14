@@ -63,6 +63,9 @@ public/images/{id}.png
 `{id}` ist die `id` aus `games.js` — z. B. `shuto-edenfall` →
 `public/images/shuto-edenfall.png`.
 
+- Darstellung: **quadratisch** (`aspect-ratio: 1/1`) auf Karte und in der
+  Detailansicht (dort auf `max-height: 340px` begrenzt); Kartenraster ab
+  300 px Spaltenbreite.
 - Reihenfolge: `.png` → `.jpg` → `.jpeg` → `.webp` (die erste vorhandene Datei gewinnt).
 - Fehlt die Datei, bleibt der Emoji-Platzhalter. Es ist **keine** Änderung an
   `games.js` nötig — die Zuordnung läuft ausschließlich über die ID.

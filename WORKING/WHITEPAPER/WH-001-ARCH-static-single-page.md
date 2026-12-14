@@ -67,7 +67,9 @@ public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
   weiter; ist keine Datei vorhanden, wird das `<img>` entfernt und der
   Emoji-Platzhalter bleibt sichtbar.
 - Das Bild liegt absolut im Cover (`object-fit: cover`, `z-index: 2`), Emoji
-  darunter, „NEU"-Badge darüber (`z-index: 3`).
+  darunter, „NEU"-Badge darüber (`z-index: 3`). Cover ist **quadratisch**
+  (`aspect-ratio: 1/1`); Kartenraster ab 300 px Spaltenbreite. In der
+  Detailansicht ebenfalls quadratisch, aber auf `max-height: 340px` begrenzt.
 - Die Datei wird beim Build mit nach `dist/` kopiert (Whitelist in
   `tools/build.mjs`).
 
