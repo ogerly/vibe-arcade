@@ -52,6 +52,22 @@ Hinweise:
 - Der Dev-Server bindet nur an `127.0.0.1` und liefert weder `.env` noch `WORKING/` aus.
 - Nach Änderungen an `games.js` werden neue Spiele beim nächsten Laden automatisch ergänzt (auch bei altem Browser-Stand).
 
+## Vorschaubilder
+
+Karten und Detailansicht zeigen automatisch ein Bild, wenn es hier liegt:
+
+```
+public/images/{id}.png
+```
+
+`{id}` ist die `id` aus `games.js` — z. B. `shuto-edenfall` →
+`public/images/shuto-edenfall.png`.
+
+- Reihenfolge: `.png` → `.jpg` → `.jpeg` → `.webp` (die erste vorhandene Datei gewinnt).
+- Fehlt die Datei, bleibt der Emoji-Platzhalter. Es ist **keine** Änderung an
+  `games.js` nötig — die Zuordnung läuft ausschließlich über die ID.
+- Die Bilder werden beim Build nach `dist/` übernommen und mit deployt.
+
 ## Datenformat
 
 `games.js` setzt `window.GAMES` auf eine Liste von Objekten:
@@ -133,6 +149,7 @@ index.html                    Seite (HTML, CSS, JS in einer Datei)
 games.js                      Spieledaten
 tools/dev-server.mjs          lokaler Server + Autosave (schreibt games.js)
 tools/build.mjs               Build -> dist/ (nur Auslieferungsdateien)
+public/images/                Vorschaubilder, Dateiname = id (z. B. shuto-edenfall.png)
 wrangler.toml                 Cloudflare-Workers-Konfiguration
 package.json                  Scripts: dev, build, deploy, preview
 dist/                         Build-Ausgabe (nicht versioniert)

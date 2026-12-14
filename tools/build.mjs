@@ -13,7 +13,7 @@ const ROOT = resolve(fileURLToPath(new URL('..', import.meta.url)));
 const OUT = join(ROOT, 'dist');
 
 // Whitelist: nur diese Einträge werden ausgeliefert.
-const ENTRIES = ['index.html', 'games.js'];
+const ENTRIES = ['index.html', 'games.js', 'public'];
 
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
@@ -21,7 +21,7 @@ await mkdir(OUT, { recursive: true });
 for (const name of ENTRIES) {
   const src = join(ROOT, name);
   await stat(src); // wirft, wenn eine Pflichtdatei fehlt
-  await cp(src, join(OUT, name));
+  await cp(src, join(OUT, name), { recursive: true });
 }
 
 const files = await readdir(OUT);

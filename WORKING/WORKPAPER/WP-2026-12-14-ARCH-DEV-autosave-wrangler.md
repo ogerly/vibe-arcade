@@ -65,6 +65,18 @@
   Schreibweg.
 - **Kein Auto-Commit.** Autosave schreibt Dateien, Versionierung bleibt bewusst.
 
+## Nachtrag: Vorschaubilder (2026-12-14)
+
+- Konvention `public/images/{id}.png` (+ `.jpg`, `.jpeg`, `.webp`), Zuordnung
+  ausschließlich über die Spiel-ID — keine Änderung an `games.js`.
+- `index.html`: `coverImg()` rendert `<img class="thumb">`, `error`-Listener
+  (Capture) probiert die Endungen durch und entfernt das Bild, wenn keine
+  Datei existiert (Emoji bleibt).
+- `tools/build.mjs`: `public/` in die Whitelist aufgenommen (recursive copy).
+- Verifiziert: Dev-Server liefert `/public/images/shuto-edenfall.png` (200,
+  `image/png`), fehlende Datei → 404; Build enthält `dist/public/images/…`.
+- Deployt: 25 Spiele + Bild live.
+
 ## Offene Punkte
 
 - Abnahme von **WH-004** durch den Owner.

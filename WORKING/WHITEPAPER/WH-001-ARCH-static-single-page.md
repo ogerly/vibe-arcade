@@ -53,8 +53,25 @@ window.GAMES (games.js)
   Import ergänzt nur Einträge mit unbekanntem Link; Reset löscht den
   `localStorage`-Key und lädt `games.js` neu.
 
-## Funktionen (Funktionsübersicht aus `index.html`)
+## Vorschaubilder
 
+Karten und Detailansicht laden ein Bild nach Konvention, ohne Datenfeld:
+
+```
+public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
+```
+
+- `coverImg(id)` erzeugt ein `<img class="thumb">` mit der PNG-URL und einer
+  Fallback-Liste in `data-srcs`.
+- Ein globaler `error`-Listener (Capture-Phase) schaltet auf die nächste Endung
+  weiter; ist keine Datei vorhanden, wird das `<img>` entfernt und der
+  Emoji-Platzhalter bleibt sichtbar.
+- Das Bild liegt absolut im Cover (`object-fit: cover`, `z-index: 2`), Emoji
+  darunter, „NEU"-Badge darüber (`z-index: 3`).
+- Die Datei wird beim Build mit nach `dist/` kopiert (Whitelist in
+  `tools/build.mjs`).
+
+## Funktionen (Funktionsübersicht aus `index.html`)
 | Funktion | Aufgabe |
 |---|---|
 | `ytId(u)` | YouTube-ID aus URL extrahieren |

@@ -28,11 +28,12 @@ README.md                      Doku: Features, Start, Datenformat, Deployment
   ISSUE_TEMPLATE/
     spiel-einreichen.yml       Issue-Formular für Community-Einreichungen
 WORKING/                       AAMS-Arbeitsbereich
+public/images/                 Vorschaubilder, Dateiname = Spiel-ID
 ```
 
-**Git-Status:** Das Verzeichnis ist aktuell **kein Git-Repository** (kein `.git/`).
-Damit existiert keine lokale Commit-Historie; Branch-/Remote-Status ist unbekannt.
-`.github/` deutet auf geplante/externe GitHub-Nutzung hin.
+**Git-Status (2026-12-14):** Repo veröffentlicht unter
+`github.com/ogerly/vibe-arcade`, Branch `master`, Remote `origin`.
+`.gitignore` greift (`.env` nicht getrackt).
 
 ## Secrets (`.env`)
 

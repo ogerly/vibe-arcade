@@ -33,7 +33,7 @@ window.GAMES = [
   {
     id: "bloomfall",
     name: "BLOOMFALL",
-    genre: [],
+    genre: ["Shooter"],
     url: "https://claude.ai/artifact/UB4WqkhxheHg9XiMP8q8FJ",
     developer: { name: "", socials: [] },
     models: ["Claude"],
@@ -45,24 +45,24 @@ window.GAMES = [
   {
     id: "saltline",
     name: "Saltline",
-    genre: [],
+    genre: ["Shooter"],
     url: "https://realcodebear.github.io/saltline-fable-5.2/",
     developer: { name: "realcodebear", socials: ["https://github.com/realcodebear"] },
     models: ["Claude Fable 5.2"],
     code: "",
-    description: "",
+    description: "Sicherheitsabteilung der Hafenbehörde - Das Sicherheitsnetz des Hafens ist außer Kontrolle geraten. Trennen Sie die drei Verbindungen. Erreichen Sie das Boot.",
     videos: [],
     added: "2026-12-14"
   },
   {
     id: "blacktide",
     name: "Blacktide",
-    genre: [],
+    genre: ["Pirate", "Sea", "Shooter"],
     url: "https://blacktide.ododo1981.chatgpt.site/",
     developer: { name: "ododo1981", socials: [] },
     models: ["ChatGPT"],
     code: "",
-    description: "",
+    description: "Ein 3D-Seeschlachtspiel für Einzelspieler, in dem du Ruder und Segel eines Piratenschiffs steuerst und dich durch Inselverstecke navigierst. Unterstützt Tastatur-, Maus- und Touchscreen-Steuerung. Duell der schwarzen Segel. Klicke oder drücke die Leertaste, um den Kampf zu starten. A und D zum Drehen, W und S zum Beschleunigen, Maus und Pfeiltasten zum Zielen. Klicke, um eine Salve abzufeuern. C zum Ändern der Perspektive. 1 ist die normale Ansicht, 2 die Draufsicht, 3 die Ansicht zwischen den Wellen, 4 die Ansicht an Deck.",
     videos: [],
     added: "2026-12-14"
   },
@@ -105,7 +105,7 @@ window.GAMES = [
   {
     id: "blackrain-last-district",
     name: "Blackrain: Last District",
-    genre: [],
+    genre: ["Shooter", "Zombie"],
     url: "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/",
     developer: { name: "tokengremlin", socials: [] },
     models: ["ChatGPT"],
@@ -141,7 +141,7 @@ window.GAMES = [
   {
     id: "shuto-edenfall",
     name: "Shuto Edenfall",
-    genre: [],
+    genre: ["Racing"],
     url: "https://shuto-edenfall.tokengremlin.chatgpt.site/",
     developer: { name: "tokengremlin", socials: [] },
     models: ["ChatGPT"],
@@ -153,12 +153,12 @@ window.GAMES = [
   {
     id: "afterlight-piscine-des-ormes",
     name: "Afterlight: Piscine des Ormes",
-    genre: [],
+    genre: ["Simulation"],
     url: "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
     developer: { name: "openai", socials: [] },
     models: ["ChatGPT"],
     code: "",
-    description: "",
+    description: "Spazieren Sie in der goldenen Stunde durch ein verlassenes städtisches Schwimmbad. Hinter dem Filterraum laufen die Duschen noch immer.",
     videos: [],
     added: "2026-12-14"
   },

@@ -96,6 +96,8 @@ button,select,input,textarea{font:inherit;color:inherit}
     linear-gradient(135deg,hsl(var(--h) 92% 56%),hsl(calc(var(--h) + 70) 90% 42%));
 }
 .cover .emoji{font-size:3.6rem;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35));animation:float 3.6s ease-in-out infinite}
+.cover .thumb{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;background:#14122f}
+.cover .badge{z-index:3}
 @keyframes float{50%{transform:translateY(-8px) rotate(-6deg)}}
 .badge{position:absolute;top:10px;right:10px;background:var(--lime);color:#0d2a09;font-weight:900;font-size:.72rem;
   padding:.15em .6em;border-radius:999px;letter-spacing:.05em;transform:rotate(4deg)}
@@ -297,6 +299,23 @@ const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(
 const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'spiel';
 const hue = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
 
+/* Vorschaubild-Konvention: public/images/{id}.png|jpg|jpeg|webp
+   Existiert keine Datei, bleibt der Emoji-Platzhalter sichtbar. */
+const IMG_DIR = 'public/images/';
+const IMG_EXT = ['jpg', 'jpeg', 'webp'];
+function coverImg(id) {
+  const base = IMG_DIR + encodeURIComponent(id);
+  return `<img class="thumb" src="${esc(base)}.png" alt="" loading="lazy" decoding="async"
+    data-srcs="${esc(IMG_EXT.map(e => base + '.' + e).join('|'))}">`;
+}
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (!(img instanceof HTMLImageElement) || !img.classList.contains('thumb')) return;
+  const rest = (img.dataset.srcs || '').split('|').filter(Boolean);
+  if (rest.length) { img.dataset.srcs = rest.slice(1).join('|'); img.src = rest[0]; }
+  else img.remove(); // kein Bild vorhanden → Emoji-Platzhalter
+}, true);
+
 const EMOJI = [['puzzle','🧩'],['rac','🏎️'],['sport','🛹'],['arcade','🕹️'],['shoot','🔫'],['platform','🏃'],['rpg','⚔️'],
   ['strateg','♟️'],['horror','👻'],['sim','🏗️'],['tech','🧪'],['demo','🧪'],['tower','🏰'],['card','🃏'],['idle','⏳'],
   ['rogue','🗡️'],['advent','🗺️'],['music','🎵'],['rhythm','🎵'],['fight','🥊'],['survival','🏕️'],['city','🏙️']];
@@ -434,7 +453,7 @@ const chip = (type, v, on) => `<button type="button" class="chip ${type === 'mod
 
 function cardHtml(g, i) {
   return `<article class="card" data-id="${esc(g.id)}" style="--h:${hue(g.name)};animation-delay:${Math.min(i, 14) * 30}ms">
-    <div class="cover"><span class="emoji" aria-hidden="true">${emojiFor(g)}</span>${isNew(g) ? '<span class="badge">NEU</span>' : ''}</div>
+    <div class="cover">${coverImg(g.id)}<span class="emoji" aria-hidden="true">${emojiFor(g)}</span>${isNew(g) ? '<span class="badge">NEU</span>' : ''}</div>
     <div class="body">
       <h3>${esc(g.name)}</h3>
       <div class="chips">${genresOf(g).map(v => chip('genre', v, filt.genre === v)).join('')}</div>
@@ -467,7 +486,7 @@ function openDetail(id) {
              : `<a class="btn ghost small" href="${esc(u)}" target="_blank" rel="noopener noreferrer">▶ ${esc(socLabel(u))}</a>`;
   }).join('');
   $('#detail').innerHTML = `
-    <div class="cover" style="--h:${hue(g.name)}"><span class="emoji" aria-hidden="true">${emojiFor(g)}</span></div>
+    <div class="cover" style="--h:${hue(g.name)}">${coverImg(g.id)}<span class="emoji" aria-hidden="true">${emojiFor(g)}</span></div>
     <h2>${esc(g.name)}</h2>
     <div class="chips">${genresOf(g).map(v => chip('genre', v)).join('')}${modelsOf(g).map(v => chip('model', v)).join('')}</div>
     <div class="meta">

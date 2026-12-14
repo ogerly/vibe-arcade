@@ -48,8 +48,8 @@ Formular-Submit / Löschen / Import
 
 ## Build & Deployment (`tools/build.mjs`, `wrangler.toml`)
 
-- `npm run build` löscht `dist/` und kopiert **ausschließlich** `index.html` +
-  `games.js` hinein (Whitelist im Script, Pflichtdateien werden geprüft).
+- `npm run build` löscht `dist/` und kopiert **ausschließlich** `index.html`,
+  `games.js` und `public/` hinein (Whitelist im Script, Pflichtdateien werden geprüft).
 - `wrangler.toml`: `[assets] directory = "./dist"` — Wrangler liest nur `dist/`.
 - `npm run deploy` = `build` + `wrangler deploy`; `npm run preview` = `build` +
   `wrangler dev`.
