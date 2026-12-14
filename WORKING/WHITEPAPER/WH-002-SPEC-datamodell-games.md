@@ -70,13 +70,17 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
 ## Aktueller Datenbestand (Stand 2026-12-14)
-- **12 Spiele**
-- **Genres (5):** Arcade, Puzzle, Racing, Sport, Tech-Demo
-- **Modelle (3):** ChatGPT, Claude, Claude Fable 5.2
-- **Entwickler (9):** RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
-  realcodebear, toastydish, tokengremlin, yanjieze
-- **Datenqualität:** 7/12 ohne Genre, 3/12 ohne Modell, 0/12 mit Beschreibung,
-  0/12 mit Video, 2/12 mit Code-Link
+
+- **18 Spiele**
+- **Genres (13):** Action, Arcade, Heist, MMO, Puzzle, Racing, Rhythm, Sandbox,
+  Shooter, Simulation, Sport, Strategie, Tech-Demo
+- **Modelle (5):** ChatGPT, Claude, Claude Fable 5.2, Eigenes RL-Modell (PPO),
+  GPT Astra 6.3
+- **Entwickler (15):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
+  realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
+  moistjewel16, OMG AI Games, Dhaiwat10
+- **Datenqualität:** 6/18 ohne Genre, 5/18 ohne Modell, 10/18 ohne Beschreibung,
+  1/18 mit Video, 3/18 mit Code-Link
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

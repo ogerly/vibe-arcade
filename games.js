@@ -21,13 +21,13 @@ window.GAMES = [
   {
     id: "breakwater",
     name: "Breakwater",
-    genre: [],
+    genre: ["Shooter"],
     url: "https://rezait00.github.io/breakwater/",
-    developer: { name: "RezAIT00", socials: ["https://github.com/RezAIT00"] },
-    models: [],
+    developer: { name: "RezAIT00", socials: ["https://github.com/RezAIT00", "https://x.com/CompAcademyVFX"] },
+    models: ["GPT Astra 6.3"],
     code: "https://github.com/RezAIT00/breakwater",
-    description: "",
-    videos: [],
+    description: "Ich habe ein paar Stunden mit GPT Astra 6.3 herumexperimentiert, um zu sehen, was möglich ist. Es hat auch die Spiel-Engine von Grund auf neu erstellt.",
+    videos: ["https://x.com/CompAcademyVFX/status/2132295195505168625/video/1"],
     added: "2026-12-14"
   },
   {
@@ -38,7 +38,7 @@ window.GAMES = [
     developer: { name: "", socials: [] },
     models: ["Claude"],
     code: "",
-    description: "",
+    description: "Zur Feier des Tages habe ich eine neue Karte hinzugefügt: Miami. Sie ist noch in Arbeit, aber ihr könnt sie schon jetzt spielen!",
     videos: [],
     added: "2026-12-14"
   },
@@ -159,6 +159,78 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "no-time-limit",
+    name: "No Time Limit",
+    genre: ["Shooter", "Sandbox", "Action"],
+    url: "https://www.spawn.co/@mattshumer/aftershock/@ryben/no-time-limit",
+    developer: { name: "ryben", socials: ["https://www.spawn.co/@ryben", "https://x.com/mattshumer_"] },
+    models: [],
+    code: "",
+    description: "Demolition ohne Fünf-Minuten-Reset: durch Sweet Hollow, Meridian und weitere Maps mit M60, Timber 9, Vulcain und Rempart – solo oder mit Freunden. Remix von mattshumers „Aftershock“.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "shoguns-return",
+    name: "Shoguns Return",
+    genre: ["Strategie", "MMO"],
+    url: "https://www.spawn.co/@gaba/shoguns-return",
+    developer: { name: "gaba", socials: ["https://www.spawn.co/@gaba"] },
+    models: [],
+    code: "",
+    description: "Feudales Japan: Der Thron des Shogun ist leer. Regiere deine Provinz, trainiere Samurai und Ninja, gründe einen Clan – und entscheide, wen du verrätst.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "godspeed",
+    name: "GODSPEED ★",
+    genre: ["Rhythm", "Sport", "Action"],
+    url: "https://www.spawn.co/@aianddesign/godspeed",
+    developer: { name: "aianddesign", socials: ["https://www.spawn.co/@aianddesign"] },
+    models: [],
+    code: "",
+    description: "Skate 24 Songs über sechs World-Tour-Distrikte: durch Verkehr carven, Express grind en, Wände fahren, in den Orbit starten. Groove, Drive oder Fever – oder die Herausforderung annehmen.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "sea-worthy",
+    name: "Sea Worthy",
+    genre: ["Simulation"],
+    url: "https://sea-worthy-marina.moistjewel16.chatgpt.site/",
+    developer: { name: "moistjewel16", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Krabbenfang-Karriere in den Florida Keys: in Islamorada starten, Aufträge annehmen, Field Guide studieren und die eigene Crew aufbauen.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "astra-vice",
+    name: "ASTRA VICE",
+    genre: ["Action", "Heist"],
+    url: "https://omgaigames.com/g/astra-vice",
+    developer: { name: "OMG AI Games", socials: ["https://omgaigames.com/"] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Ein Heist geht laut los: Miami, Strandpromenade, restaurierte Art-Deco-Fassaden und LED-Türme im Dunst nach dem Regen. Inés hat ein Prisma für den Brunnen des Viertels entworfen – die Galerie kaufte es und ließ den Platz dunkel. Heute Nacht holt sie es zurück.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "counter-strike-ai-arena",
+    name: "Counter-Strike AI Arena",
+    genre: ["Shooter"],
+    url: "https://cs.dhaiwat.com/",
+    developer: { name: "Dhaiwat10", socials: ["https://github.com/Dhaiwat10"] },
+    models: ["Eigenes RL-Modell (PPO)"],
+    code: "https://github.com/Dhaiwat10/counterstrike-ai",
+    description: "15 Runden Counter-Strike 1.6 im Browser, 1 gegen 1 gegen ein KI-Modell. Es sieht nur das gerenderte Bild, reagiert mit 160 ms Verzögerung und spielt ohne Zugriff auf Speicher oder Gegnerposition.",
     videos: [],
     added: "2026-12-14"
   }

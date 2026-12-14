@@ -1,73 +1,48 @@
 # WH-003 — ARCH — Auslieferung, Community & Tooling
 
-- **Status:** abgenommen (2026-12-14)
-- **Stand:** 2026-12-14 (überarbeitet, Deployment/Lizenz korrigiert)
+- **Status:** Entwurf — Korrektur nach Review, Abnahme offen
+- **Stand:** 2026-12-14 (überarbeitet)
 - **Gültig für:** `.github/`, `README.md`, `.env`, `WORKING/`, Repo-Setup
 
 ## Auslieferung (Deployment)
 
-- **Hosting: Cloudflare Workers.** Live-URL:
-  **https://vibe-arcade.onlinedemo44.workers.dev/**
-- **Deployment manuell:** `index.html` und `games.js` wurden vom Maintainer
-  selbst in Cloudflare hochgeladen (kein automatischer Deploy, keine CI/CD).
-- **Deployment via Wrangler (neu, optional):** `npm run deploy` baut `dist/`
-  (nur `index.html` + `games.js`) und deployt über `wrangler.toml`
-  (`[assets] directory = "./dist"`). Details: WH-004.
-- **GitHub:** dient **nur als Code-Ablage** — Quellcode plus optional ein Build,
-  falls einer nötig wird. GitHub liefert die Seite nicht aus.
-- **Build:** nur bei Bedarf; ein Build setzt ebenfalls **Cloudflare** voraus.
-- **Aktuell kein Build:** Ausgeliefert werden `index.html`, `games.js` und ggf.
-  Assets direkt — kein Bundler im Repo.
+- **Hosting:** GitHub Pages — laut README: Settings → Pages → Branch `main`,
+  Ordner `/ (root)`.
+- **URL-Muster:**  Vibe Arcade 
+- **Build:** keiner. Ausgeliefert werden `index.html`, `games.js` und ggf.
+  Assets direkt aus dem Repo-Root.
 - **Laufzeit-Abhängigkeiten extern:** three.js r128 (cdnjs), YouTube-Embeds
   (nocookie, lazy), GitHub (Issues). Kein sonstiger Netzwerkzugriff im Code.
-- **`.github/workflows/`:** nicht vorhanden → keine CI/CD-Pipeline.
-
-> ✅ **README angepasst (2026-12-14, auf Human-Freigabe):** Abschnitt
-> „Veröffentlichen mit GitHub Pages" wurde durch „Veröffentlichen (Cloudflare)"
-> ersetzt; Lizenz-Abschnitt um Inhalt/Haftung ergänzt.
+- **`.github/workflows/`:** nicht vorhanden → **keine CI/CD-Pipeline**.
+  Deployment erfolgt rein über Cloudflare.
 
 ## Repository-Inventar
 
 ```
 index.html                     Seite (HTML + CSS + JS inline, ~36 KB)
-games.js                       Spieldaten (window.GAMES, 12 Einträge)
-README.md                      Doku (Deployment Cloudflare, Lizenz/Haftung)
-.env                           4 Secrets — NICHT versionieren (per .gitignore ausgeschlossen)
-.gitignore                     AAMS-Ergänzung 2026-12-14 (schützt .env)
+games.js                       Spieldaten (window.GAMES, 18 Einträge)
+README.md                      Doku: Features, Start, Datenformat, Deployment
+.env                           4 Secrets (siehe „Secrets") — NICHT versionieren
+.gitignore                     (AAMS-Ergänzung 2026-12-14, schützt .env)
 .github/
   ISSUE_TEMPLATE/
     spiel-einreichen.yml       Issue-Formular für Community-Einreichungen
 WORKING/                       AAMS-Arbeitsbereich
 ```
 
-**Git-Status (2026-12-14):** Repo initialisiert und **veröffentlicht** unter
-`github.com/ogerly/vibe-arcade` (Branch `master`, Initial-Commit, Remote `origin`).
-`.gitignore` greift (`.env` erscheint nicht in `git status` und ist nicht auf GitHub).
-
-## Lizenz & Inhalt
-
-- **Keine Lizenz für die gesammelten Werke.** Die Spiele sind fremde Werke
-  (der jeweiligen Entwickler); der Maintainer kann dafür keine Lizenz
-  vergeben.
-- Eine Lizenz würde **nur die Website selbst** (Code/Struktur dieses Repos)
-  betreffen, **nicht den gesammelten Inhalt**.
-- **Keine Garantie:** es werden keinerlei Garantien übernommen; es wird keine
-  Fehlerfreiheit der Quellen zugesichert. Vibe Arcade ist **rein eine Sammlung**
-  und verweist auf externe Spiele.
-
-> Damit ist der README-Punkt „Lizenz noch nicht festgelegt" teilweise beantwortet:
-> Für den **Inhalt** ist keine Lizenz möglich; eine Repo-Lizenz (falls gewünscht)
-> gilt ausschließlich für den Website-Code.
+**Git-Status:** Das Verzeichnis ist aktuell **kein Git-Repository** (kein `.git/`).
+Damit existiert keine lokale Commit-Historie; Branch-/Remote-Status ist unbekannt.
+`.github/` deutet auf geplante/externe GitHub-Nutzung hin.
 
 ## Secrets (`.env`)
 
 Enthält die **Namen**: `HUGGINGFACE_API_KEY`, `GITHUB_API_TOKEN`,
 `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
 
-**Verifiziert:** Weder `index.html` noch `games.js` referenzieren diese Keys —
-der Code macht außer three.js-CDN und YouTube-Embeds keine Netzwerkaufrufe.
-Die Secrets dienen externem Tooling/Deployment (u. a. Cloudflare). Werte werden
-nirgends dokumentiert.
+**Wichtig (verifiziert):** Weder `index.html` noch `games.js` referenzieren diese
+Keys — der Code macht außer three.js-CDN und YouTube-Embeds keine Netzwerkaufrufe.
+Die Secrets dienen also **externem Tooling/Deployment**, nicht der App. Werte
+werden nirgends dokumentiert.
 
 ## Community-Workflow
 
@@ -75,23 +50,29 @@ Issue-Formular `.github/ISSUE_TEMPLATE/spiel-einreichen.yml`:
 
 - Titel-Präfix `[Spiel] `, Label `einreichung`
 - Felder: `name`*, `genre`, `url`*, `developer`, `socials`, `model`, `code`,
-  `description`, `videos`, `consent`* („Ich bin der Entwickler oder darf das Spiel
-  einreichen.")
+  `description`, `videos`, `consent`* (Checkbox „Ich bin der Entwickler oder darf
+  das Spiel einreichen.")
+- `*` = Pflichtfeld
 
-Ablauf: Issue → Prüfung durch Maintainer → Übernahme → Commit/Push → Cloudflare
-liefert neu aus.
+Ablauf: Issue → Prüfung durch Maintainer → Übernahme (Modal oder `games.js`) →
+Export/Commit → Pages liefert neu aus.
 
 ## Tooling im Repo (vorgefunden, nicht von AAMS)
 
 - `WORKING/LOGS/watcher.log`: Protokoll eines passiven opencode-Kontext-Watchers
-  („watcher v1.0 … PASSIVE — log-only, KEINE Injektion/Trigger").
-  Erfasst Session-ID, Modell, Kontextfenster-Füllstand, lokal/cloud-Zuordnung.
-  **Rein loggend.** Bleibt unverändert (per `.gitignore` ausgenommen).
+  (Logzeile: „watcher v1.0 … PASSIVE — log-only, KEINE Injektion/Trigger").
+  Erfasst Session-ID, Modell, genutztes Kontextfenster (`used`/`window`/`fill`),
+  lokal/cloud-Zuordnung und Hinweise auf nicht erreichbare lokale Endpunkte.
+  **Rein loggend.** Bleibt unverändert (Laufzeit-Artefakt, per `.gitignore` ausgenommen).
 
 ## Risiken / Hinweise
 
-- **Secrets:** durch `.gitignore` geschützt. Bei versehentlichem Commit: Keys rotieren.
+- **Secrets:** ohne `.gitignore` wären die `.env`-Keys bei `git init && git add .`
+  committet worden. Mit der neuen `.gitignore` geschützt. Empfehlung: bei
+  versehentlichem Commit Keys rotieren.
+- **Lizenz:** noch nicht festgelegt (README). Vor Veröffentlichung `LICENSE` ergänzen.
 - **Datenqualität:** viele leere Genre-/Modell-/Beschreibungsfelder (siehe WH-002).
-- **Kein Test-/CI-Setup:** Änderungen an `index.html`/`games.js` werden vor dem
-  Deploy nicht automatisch geprüft.
-- **Offline:** three.js kommt vom CDN; Repo enthält es nicht.
+- **Kein Test-/CI-Setup:** Änderungen an `index.html`/`games.js` sind ungetestet;
+  keine automatische Prüfung vor dem Pages-Deploy.
+- **Offline:** three.js kommt vom CDN; für Offline-Betrieb müsste es lokal
+  eingebunden werden (README beschreibt den Weg, Repo enthält es nicht).
