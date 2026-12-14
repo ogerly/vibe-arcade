@@ -47,7 +47,7 @@ WORKING/                       AAMS-Arbeitsbereich
 ## Lizenz & Inhalt
 
 - **Keine Lizenz für die gesammelten Werke.** Die Spiele sind fremde Werke
-  (der jeweiligen Entwickler:innen); der Maintainer kann dafür keine Lizenz
+  (der jeweiligen Entwickler); der Maintainer kann dafür keine Lizenz
   vergeben.
 - Eine Lizenz würde **nur die Website selbst** (Code/Struktur dieses Repos)
   betreffen, **nicht den gesammelten Inhalt**.

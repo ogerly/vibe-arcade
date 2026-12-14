@@ -141,7 +141,7 @@ WORKING/                      AAMS-Dokumentation
 
 ## Lizenz & Inhalt
 
-Die gesammelten Spiele sind Werke ihrer jeweiligen Entwickler:innen. Für diese
+Die gesammelten Spiele sind Werke ihrer jeweiligen Entwickler. Für diese
 Inhalte wird **keine Lizenz** vergeben. Eine Lizenz für dieses Repository würde
 ausschließlich die Website selbst (Code/Struktur) betreffen, nicht die
 gesammelten Inhalte.

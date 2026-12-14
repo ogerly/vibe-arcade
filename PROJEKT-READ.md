@@ -16,7 +16,10 @@ Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
 
 ## Lokale Konventionen
 
-- **Sprache:** Deutsch (UI, README, Doku).
+- **Sprache: Deutsch, ohne Gendern.** Keine Doppelpunkt-, Sternchen- oder
+  Binnen-I-Formen. Normales Deutsch oder neutrale Formulierungen verwenden.
+  Gilt für UI, Doku, Commits und Antworten.
+- **Sprache (Doku):** Deutsch.
 - **Deployment:** **Cloudflare Workers** — live unter
   https://vibe-arcade.onlinedemo44.workers.dev/ (manueller Upload von
   `index.html` + `games.js`). GitHub = Code-Ablage (+ Build bei Bedarf).

@@ -10,6 +10,13 @@ Dieses Projekt folgt **AAMS/2.7.0**. Verbindliche Einstiegspunkte:
 
 Arbeitsbereich: [`WORKING/`](./WORKING/) (Whitepaper, Workpaper, Memory, Diary).
 
+## Sprache
+
+- **Deutsch, ohne Gendern.** Keine Doppelpunkt-, Sternchen- oder Binnen-I-Formen.
+  Stattdessen normales Deutsch („Entwickler", „Nutzer", „Mitarbeiter") bzw.
+  neutrale Formulierungen („die Entwickler", „wer …"). Gilt für alle Texte, UI,
+  Commits und Doku.
+
 ## Kurzregeln
 
 - Vor Schreibzugriffen: Manifest + Entry-Files gelesen, offenes Workpaper vorhanden.
