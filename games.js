@@ -233,5 +233,89 @@ window.GAMES = [
     description: "15 Runden Counter-Strike 1.6 im Browser, 1 gegen 1 gegen ein KI-Modell. Es sieht nur das gerenderte Bild, reagiert mit 160 ms Verzögerung und spielt ohne Zugriff auf Speicher oder Gegnerposition.",
     videos: [],
     added: "2026-12-14"
+  },
+  {
+    id: "cardboard-circuit",
+    name: "Cardboard Circuit",
+    genre: ["Racing", "Arcade"],
+    url: "https://hotwheely.miralst.xyz/",
+    developer: { name: "miralst", socials: [] },
+    models: [],
+    code: "",
+    description: "Rennen auf der Pappkarton-Bahn mit Nitro, drei Runden pro Lauf. Gegen einen Rivalen antreten, im Sprint den eigenen Rekord schlagen oder online 1 gegen 1 mit Freunden über einen Raumlink fahren.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "project-endurance",
+    name: "Project Endurance",
+    genre: ["Racing"],
+    url: "https://endurance-racing.vercel.app/",
+    developer: { name: "Anderson Mancini", socials: [] },
+    models: [],
+    code: "",
+    description: "Kostenloses GT3-Rennen im Browser: auf regennasser Strecke driften, während das Licht wechselt — mit klassischer Musik und echter WebGPU-/Three.js-Grafik.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "glacier-run",
+    name: "Glacier Run",
+    genre: ["Racing", "Arcade"],
+    url: "https://glacier-run.pages.dev/",
+    developer: { name: "BloatMonster", socials: [] },
+    models: [],
+    code: "",
+    description: "Tempojagd über den zugefrorenen See: Strecke, Geschwindigkeit und Distanz im Blick, Levels freischalten und die Bestzeit jagen. Originaltitel 冰湖逐光, spielbar in vier Sprachen.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "bayshift-open-roads",
+    name: "BayShift • Open Roads",
+    genre: ["Racing", "Open World"],
+    url: "https://bayshift-open-roads.someshfengade.chatgpt.site/",
+    developer: { name: "someshfengade", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Offene Küstenwelt mit 23 Fahrzeugen: Free Roam, Rennen, Taxifahrten, Stunts und Drift bei wechselndem Wetter. Alle Upgrades freigeschaltet, endloses Nitro.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "somewhere-in-the-clouds",
+    name: "Somewhere in the Clouds",
+    genre: ["Simulation"],
+    url: "https://georgevibing.github.io/somewhere-in-the-clouds/",
+    developer: { name: "georgevibing", socials: ["https://x.com/georgevibing"] },
+    models: [],
+    code: "",
+    description: "Rundflug über den Old Quay: Schub, Steuer und Trimmung selbst übernehmen, im Autopilot entspannen, reparieren und im Fotomodus Bilder schießen.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "redline-gp",
+    name: "Redline GP",
+    genre: ["Racing"],
+    url: "https://f1.ameeet.dev/",
+    developer: { name: "ameeet", socials: [] },
+    models: [],
+    code: "",
+    description: "Formel-Rennen in Sepang direkt im Browser: solo gegen Computerfahrer oder mit bis zu sieben Freunden. Tastatur, Touch oder Controller.",
+    videos: [],
+    added: "2026-12-14"
+  },
+  {
+    id: "low-tide",
+    name: "LOW TIDE",
+    genre: ["Roguelike", "Shooter"],
+    url: "https://lowtidemech.vercel.app/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Kalte, überflutete Hafenbucht. Mit dem Bergungs-Mech Teile abschießen, rausziehen und verschwinden, bevor die Flut den Hof holt.",
+    videos: [],
+    added: "2026-12-14"
   }
 ];

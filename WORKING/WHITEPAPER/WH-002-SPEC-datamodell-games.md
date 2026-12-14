@@ -71,16 +71,17 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-14)
 
-- **18 Spiele**
-- **Genres (13):** Action, Arcade, Heist, MMO, Puzzle, Racing, Rhythm, Sandbox,
-  Shooter, Simulation, Sport, Strategie, Tech-Demo
+- **25 Spiele**
+- **Genres (15):** Action, Arcade, Heist, MMO, Open World, Puzzle, Racing, Rhythm,
+  Roguelike, Sandbox, Shooter, Simulation, Sport, Strategie, Tech-Demo
 - **Modelle (5):** ChatGPT, Claude, Claude Fable 5.2, Eigenes RL-Modell (PPO),
   GPT Astra 6.3
-- **Entwickler (15):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
+- **Entwickler (21):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
-  moistjewel16, OMG AI Games, Dhaiwat10
-- **Datenqualität:** 6/18 ohne Genre, 5/18 ohne Modell, 10/18 ohne Beschreibung,
-  1/18 mit Video, 3/18 mit Code-Link
+  moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini, BloatMonster,
+  someshfengade, georgevibing, ameeet
+- **Datenqualität:** 6/25 ohne Genre, 11/25 ohne Modell, 10/25 ohne Beschreibung,
+  1/25 mit Video, 3/25 mit Code-Link
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
