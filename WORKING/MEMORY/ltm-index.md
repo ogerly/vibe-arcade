@@ -20,8 +20,9 @@ Auslieferung über Cloudflare.
 **Verschachtelung:** Flache Struktur — 2 Anwendungsdateien im Root plus
 `.github/ISSUE_TEMPLATE/`. Keine Unterprojekte, kein Monorepo, kein `WORKSPACE/`.
 
-**Historie/Repos/Commits:** Git-Repo am 2026-12-14 per `git init` angelegt.
-Branch `master`, **noch keine Commits**, **kein Remote**. Keine Historie auswertbar.
+**Historie/Repos/Commits:** Repo `github.com/ogerly/vibe-arcade`, Branch `master`,
+Initial-Commit 2026-12-14 (AAMS-Struktur + Projektdateien). Deployment davon
+getrennt: manueller Upload auf Cloudflare Workers.
 
 **Werkzeuge:** Passiver opencode-Kontext-Watcher schreibt `WORKING/LOGS/watcher.log`
 (log-only, keine Injektion).

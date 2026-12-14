@@ -37,9 +37,9 @@ README.md                      Doku (Deployment Cloudflare, Lizenz/Haftung)
 WORKING/                       AAMS-Arbeitsbereich
 ```
 
-**Git-Status (2026-12-14):** `git init` wurde ausgeführt. Branch `master`,
-**noch keine Commits**, **kein Remote** konfiguriert. `.gitignore` greift bereits
-(`.env` erscheint nicht in `git status`).
+**Git-Status (2026-12-14):** Repo initialisiert und **veröffentlicht** unter
+`github.com/ogerly/vibe-arcade` (Branch `master`, Initial-Commit, Remote `origin`).
+`.gitignore` greift (`.env` erscheint nicht in `git status` und ist nicht auf GitHub).
 
 ## Lizenz & Inhalt
 
