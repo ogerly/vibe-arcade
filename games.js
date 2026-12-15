@@ -773,5 +773,41 @@ window.GAMES = [
     description: "Isometrischer Freizeitpark-Builder als Minigame im Browser.",
     videos: [],
     added: "2026-12-15"
+  },
+  {
+    id: "wake-rush",
+    name: "Wake Rush",
+    genre: ["Racing", "Action"],
+    url: "https://www.ovrflo.studio/games/wake-rush/",
+    developer: { name: "OVRFLO", socials: ["https://x.com/jarradgrigg"] },
+    models: [],
+    code: "",
+    description: "Speedboot-Rennen über 25 Etappen: flussabwärts rasen, Schwimmer retten und es mit Seeungeheuern aufnehmen – mit Kanone, Raketen und Boost.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "mossmere",
+    name: "Mossmere",
+    genre: ["Simulation", "Cozy"],
+    url: "https://mossmere.netlify.app/",
+    developer: { name: "mossmere", socials: [] },
+    models: [],
+    code: "",
+    description: "Ein lebendiges Miniatur-Tal: Aus einem winzigen Fantasy-Dorf wird mit der Zeit ein Reich mit Geschichten. Bewohner treffen, Abenteurer begleiten und Felder segnen.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "rainforest",
+    name: "Rainforest",
+    genre: ["Tech-Demo", "Simulation"],
+    url: "https://mesq.me/rainforest/",
+    developer: { name: "mesq", socials: ["https://x.com/mesqme"] },
+    models: [],
+    code: "",
+    description: "Lebendiger 3D-Regenwald: Das Wetter von Nebel bis Monsun umschalten, dem Weg des T-Rex folgen und zwischen Licht, Regen und Sturm die Perspektive wechseln.",
+    videos: [],
+    added: "2026-12-15"
   }
 ];

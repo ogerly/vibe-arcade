@@ -17,7 +17,7 @@ aufgebaut: schnell, visuell, ehrlich.
 
 ## Was die Sammlung zeigt
 
-Aktuell versammelt Vibe Arcade **63 Spiele** von **40 Entwicklern**, quer durch
+Aktuell versammelt Vibe Arcade **66 Spiele** von **43 Entwicklern**, quer durch
 **26 Genres** — von Shooter und Racing über Puzzle und Simulation bis zu
 Tech-Demos und Experimenten, für die es noch keinen Genre-Namen gibt.
 
@@ -122,6 +122,6 @@ nicht geben würde.
 ### Kurzfassung für X
 
 > **Vibe Arcade** ist eine kuratierte Sammlung KI-gebauter Spiele, die direkt im
-> Browser laufen. 63 Spiele, 40 Entwickler, 26 Genres — ohne Account, ohne
+> Browser laufen. 66 Spiele, 43 Entwickler, 26 Genres — ohne Account, ohne
 > Installation. Spiel-Links per DM an @online_dem51647 oder mit #vibearcade.
 > https://vibe-arcade.onlinedemo44.workers.dev/
