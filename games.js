@@ -317,5 +317,17 @@ window.GAMES = [
     description: "Kalte, überflutete Hafenbucht. Mit dem Bergungs-Mech Teile abschießen, rausziehen und verschwinden, bevor die Flut den Hof holt.",
     videos: [],
     added: "2026-12-14"
+  },
+  {
+    id: "sunwind",
+    name: "Sunwind",
+    genre: ["Simulation", "Racing"],
+    url: "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
+    developer: { name: "tokengremlin", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Mit dem Rad durch das Aurelia-Tal: pedalieren, lenken, im Cruise-Modus rollen lassen oder die Kino-Fahrt starten. Vier Kameraperspektiven, Trail-Karte und wechselnde Landschaften von Windmill Rise bis Cloudfall Meadow.",
+    videos: [],
+    added: "2026-12-15"
   }
 ];
