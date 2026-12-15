@@ -329,5 +329,65 @@ window.GAMES = [
     description: "Mit dem Rad durch das Aurelia-Tal: pedalieren, lenken, im Cruise-Modus rollen lassen oder die Kino-Fahrt starten. Vier Kameraperspektiven, Trail-Karte und wechselnde Landschaften von Windmill Rise bis Cloudfall Meadow.",
     videos: [],
     added: "2026-12-15"
+  },
+  {
+    id: "runner",
+    name: "Runner",
+    genre: ["Shooter", "Action"],
+    url: "https://foundry-shift.vraserx.chatgpt.site/",
+    developer: { name: "vraserx", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Foundry Shift: 6 gegen 6 mit sechs Roboter-Klassen auf sechs Arenen. Kern schnappen, Zone halten, Drohne eskortieren oder gefallene Zellen bergen — mit Freunden oder Bots im Browser.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "paper-falls",
+    name: "Paper Falls",
+    genre: ["Action", "Shooter", "Adventure"],
+    url: "https://www.spawn.co/@117/paper-falls",
+    developer: { name: "117", socials: ["https://www.spawn.co/@117"] },
+    models: [],
+    code: "",
+    description: "Erste-Person-Papierjagd: mit vier gefalteten Waffen von der Konfetti-Kanone bis zur Tinten-Railgun Quallenherden im Sonnenuntergangstal platzen lassen und den Folded Mantis sowie den Paper Leviathan erledigen.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "orrow",
+    name: "Orrow",
+    genre: ["Adventure", "Sandbox"],
+    url: "https://www.spawn.co/@j/orrow",
+    developer: { name: "j", socials: ["https://www.spawn.co/@j"] },
+    models: [],
+    code: "",
+    description: "Unter schwarzer Sonne hinausreiten. Etwas wartet bereits auf dich.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "fernlight-2",
+    name: "Fernlight 2",
+    genre: ["Puzzle", "Adventure", "Cozy"],
+    url: "https://www.spawn.co/@jure/fernlight-2",
+    developer: { name: "jure", socials: ["https://www.spawn.co/@jure"] },
+    models: [],
+    code: "",
+    description: "Ein kleiner Farn sucht das Licht: vom Waldboden durch dunkles Holz bis ins Herz der Galaxis — Physikrätsel in lebendigem Licht.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "underground-warfare",
+    name: "underground warfare 2",
+    genre: ["Shooter", "Arena-Brawler", "Action"],
+    url: "https://www.spawn.co/@retro/underground-warfare",
+    developer: { name: "retro", socials: ["https://www.spawn.co/@retro"] },
+    models: [],
+    code: "",
+    description: "Untergrund-Rapper als Prügel- und Ballerspiel im Browser: Fäuste, Waffen und ein Finisher für jeden Rapper.",
+    videos: [],
+    added: "2026-12-15"
   }
 ];

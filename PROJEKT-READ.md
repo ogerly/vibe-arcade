@@ -21,12 +21,13 @@ Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
   Gilt für UI, Doku, Commits und Antworten.
 - **Sprache (Doku):** Deutsch.
 - **Deployment:** **Cloudflare Workers** — live unter
-  https://vibe-arcade.onlinedemo44.workers.dev/ (manueller Upload von
-  `index.html` + `games.js`). GitHub = Code-Ablage (+ Build bei Bedarf).
+  https://vibe-arcade.onlinedemo44.workers.dev/. `npm run deploy` baut `dist/`
+  (nur `index.html`, `games.js`, `public/images` als WebP) und lädt hoch.
+  GitHub = Code-Ablage.
 - **Datenfluss:** Modal → `localStorage` (`vibearcade.v1`) → Export
-  `games.js` → Commit. Browser-Stand hat Vorrang vor `games.js`.
+  `games.js` → Commit. Neue Seeds aus `games.js` werden beim Laden ergänzt.
 - **Duplikate:** gleicher `url` = Duplikat, wird abgelehnt/nicht importiert.
-- **Kein Build-Schritt:** Dateien werden direkt ausgeliefert.
+- **Neue Spiele:** Ablauf in `READ-AGENT.md` → „Neue Spiele aufnehmen".
 
 ## Lizenz & Haftung
 
@@ -39,7 +40,7 @@ Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
 - `.env` enthält Secrets (`HUGGINGFACE_API_KEY`, `GITHUB_API_TOKEN`,
   `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`).
   **Werte niemals in Doku, Logs oder Memory übernehmen.**
-- Es fehlt ein `.gitignore` — vor `git init` unbedingt anlegen.
+- `.gitignore` schützt `.env`, `node_modules/`, `dist/` und `.wrangler/`.
 
 ## Tool-Detection (lokal)
 
