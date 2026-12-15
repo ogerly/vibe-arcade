@@ -109,6 +109,8 @@ public/images/{id}.png
 
 - [`social.md`](./social.md) — Blogartikel über die Sammlung inklusive
   X-Kurzfassung, nutzbar für Blog, Newsletter oder Thread.
+- [`PROJEKTE.md`](./PROJEKTE.md) — nicht-spielbare KI-Projekte (z. B. Filme,
+  Rendering-Experimente), bewusst außerhalb von `games.js`.
 
 ## Spiele einreichen (Community)
 

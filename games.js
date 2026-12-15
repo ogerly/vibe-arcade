@@ -809,5 +809,65 @@ window.GAMES = [
     description: "Lebendiger 3D-Regenwald: Das Wetter von Nebel bis Monsun umschalten, dem Weg des T-Rex folgen und zwischen Licht, Regen und Sturm die Perspektive wechseln.",
     videos: [],
     added: "2026-12-15"
+  },
+  {
+    id: "hellrally",
+    name: "HELLRALLY",
+    genre: ["Racing", "Action"],
+    url: "https://hellrally-by-jav.vercel.app/",
+    developer: { name: "jav", socials: [] },
+    models: [],
+    code: "",
+    description: "Combat-Racing: Rennen mit Waffen, Nitro, Drift und Garage – steuerbar per Tastatur, Touch oder Gamepad.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "rain-in-the-rice-valley",
+    name: "Rain in the Rice Valley",
+    genre: ["Adventure", "Simulation"],
+    url: "https://rain-in-the-rice-valley.cheekycress64.chatgpt.site/",
+    developer: { name: "cheekycress64", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Ruhiger First-Person-Spaziergang durch ein japanisches Bauerndorf im Regen. Dem Bewässerungskanal folgen, auf den lokalen Zug warten und über die Reisterrassen zurückblicken – mit geführtem Rundgang und Fotomodus.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "ricewind",
+    name: "Ricewind",
+    genre: ["Simulation", "Cozy", "Adventure"],
+    url: "https://wybaby168.github.io/ricewind/",
+    developer: { name: "wybaby168", socials: [] },
+    models: [],
+    code: "",
+    description: "稻风 · 阳菜子的夏日: Ein Sommer im ländlichen Japan – mit dem Rad über Feldwege fahren, Blumenfelder und das alte Haus erkunden, Kinderheitserinnerungen sammeln, Wetter und Tageszeit wechseln lassen.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "low-sun",
+    name: "Low Sun",
+    genre: ["Racing", "Action"],
+    url: "https://low-sun-five.vercel.app/",
+    developer: { name: "lovisdotio", socials: ["https://github.com/lovisdotio"] },
+    models: [],
+    code: "https://github.com/lovisdotio/low-sun",
+    description: "Mit einem seegrünen Coupé über vier offene Straßen und acht Crash-Kreuzungen: driften, lenken und die Rolle in der Luft kontrollieren. Läuft im Browser-Tab mit rohem WebGL2, ohne Engine (MIT-Lizenz).",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "slop-copter",
+    name: "Slop Copter",
+    genre: ["Arcade", "Action"],
+    url: "https://slop-copter.pages.dev/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Hubschrauber fliegen, den richtigen Moment zum Abwurf timen und im Heu hinter dem Pferd landen. Geht es daneben, ändert sich die Welt.",
+    videos: [],
+    added: "2026-12-15"
   }
 ];
