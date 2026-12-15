@@ -163,8 +163,8 @@ window.GAMES = [
     added: "2026-12-14"
   },
   {
-    id: "no-time-limit",
-    name: "No Time Limit",
+    id: "aftershock",
+    name: "Aftershock",
     genre: ["Shooter", "Sandbox", "Action"],
     url: "https://www.spawn.co/@mattshumer/aftershock/@ryben/no-time-limit",
     developer: { name: "ryben", socials: ["https://www.spawn.co/@ryben", "https://x.com/mattshumer_"] },
