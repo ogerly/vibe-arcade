@@ -34,6 +34,12 @@ Ohne Node geht auch `python3 -m http.server 8000` — dann funktioniert die Seit
 aber **Autosave ist aus** (kein Schreib-Endpunkt). In diesem Fall wie bisher über
 **⬇ Export games.js** speichern.
 
+**Veröffentlichte Version (`npm run build`/`deploy`):** Der Build setzt
+`<meta name="vibe-arcade-mode" content="prod">`. Dadurch ist das
+Aufnehmen-/Bearbeiten-Formular **gesperrt** und zeigt einen Hinweis mit
+Verweis auf X-DM, `#vibearcade` und das GitHub-Issue. Nur lokal (Dev-Server
+oder direktes Öffnen der Repo-Datei) bleiben die Felder editierbar.
+
 Die Seite lädt three.js (r128) von `cdnjs.cloudflare.com`. Für eine komplett offline lauffähige Version die Datei `three.min.js` herunterladen, ins Projekt legen und den `<script>`-Tag in `index.html` anpassen. Ohne three.js funktioniert die Seite weiterhin, nur der Hintergrund fehlt.
 
 ## Neues Spiel aufnehmen

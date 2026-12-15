@@ -93,6 +93,13 @@ public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
 | `scene3d()` | three.js-Partikelhintergrund (500 Punkte, Render-Loop) |
 | `coverImg(id)` | Vorschaubild per ID-Konvention (WebP-first) |
 
+Produktionsmodus: `tools/build.mjs` setzt im Meta-Tag
+`vibe-arcade-mode` den Wert `prod`. Dann sperrt `index.html` alle
+Formularfelder (`lockForm()`), blendet „Speichern"/„Löschen" aus und zeigt im
+Modal den Hinweis „Nur lokal verfügbar" mit X-DM, `#vibearcade` und
+GitHub-Issue. Im Repo/Dev-Server bleibt der Wert `dev`, dort ist alles
+editierbar.
+
 X-Auftritt (statisches Markup, kein JS): Follow-Button im Header, Einreichungs-
 Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 `https://x.com/online_dem51647`, DMs `https://x.com/messages`, Post-Editor

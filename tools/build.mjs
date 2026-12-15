@@ -6,7 +6,7 @@
 // Vorschaubilder aus public/images/ werden auf 600×600 WebP verkleinert.
 // Aufruf: npm run build   (wird von npm run deploy automatisch ausgeführt)
 
-import { cp, mkdir, readdir, rename, rm, stat } from 'node:fs/promises';
+import { cp, mkdir, readdir, readFile, rename, rm, stat, writeFile } from 'node:fs/promises';
 import { extname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
@@ -30,6 +30,18 @@ for (const name of ENTRIES) {
   await stat(src); // wirft, wenn eine Pflichtdatei fehlt
   await cp(src, join(OUT, name), { recursive: true });
 }
+
+// Veröffentlichung: Formular sperren (Aufnehmen/Bearbeiten nur lokal).
+const indexPath = join(OUT, 'index.html');
+const html = await readFile(indexPath, 'utf8');
+const builtHtml = html.replace(
+  'name="vibe-arcade-mode" content="dev"',
+  'name="vibe-arcade-mode" content="prod"'
+);
+if (builtHtml === html) {
+  throw new Error('Build: Modus-Meta-Tag fehlt in index.html');
+}
+await writeFile(indexPath, builtHtml);
 
 // Nach dem Kopieren: Bilder optimieren (nur in dist/, Originale bleiben im Repo).
 const imgDir = join(OUT, 'public', 'images');

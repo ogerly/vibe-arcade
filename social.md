@@ -39,7 +39,9 @@ Abend gebaut hat, weil sie ihm im Kopf herumgingen.
 
 Dazu kommen Rennspiele auf Pappkarton, Flugsimulationen über der alten Werft,
 ein Krabbenfang in den Florida Keys, ein Modell-Roguelike im überfluteten
-Hafen und mehr. Die Liste wächst jede Woche.
+Hafen und mehr. Ein großer Teil der neueren Einträge stammt aus dem
+[OpenAI Showcase](https://developers.openai.com/showcase/games) — inklusive
+Cover-Bildern und Angaben zu Modell und Autor. Die Liste wächst jede Woche.
 
 ## Welche Modelle dahinterstecken
 
@@ -67,6 +69,12 @@ Dazu ein Partikelhintergrund, 3D-Tilt auf den Karten und ein Look, der eher an
 eine Spielhalle als an ein Archiv erinnert. Die Sammlung soll sich nicht wie
 eine Datenbank anfühlen, sondern wie ein Automat, an dem man eine Münze
 einwirft.
+
+Wichtig für alle, die selbst etwas eintragen wollen: **Bearbeiten und
+Aufnehmen funktioniert nur lokal.** In der veröffentlichten Version sind die
+Formularfelder gesperrt und verweisen direkt auf X und GitHub — die Sammlung
+ist bewusst schreibgeschützt, damit niemand versehentlich fremde Einträge
+verändert.
 
 ## Wie die Spiele hier landen
 

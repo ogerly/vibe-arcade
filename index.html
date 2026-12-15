@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vibe Arcade – Sammlung KI-gebauter Spiele</title>
+<meta name="vibe-arcade-mode" content="dev">
 <meta name="description" content="Eine verspielte Sammlung von Spielen, die mit KI gebaut wurden. Filtern, spielen, einreichen.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%B9%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <style>
@@ -158,6 +159,16 @@ form input,form textarea{
 }
 form textarea{min-height:84px;resize:vertical}
 form .full{grid-column:1/-1}
+.prod-hint{display:flex;flex-direction:column;gap:10px;margin:2px 0 18px;padding:14px 16px;border-radius:14px;
+  background:linear-gradient(120deg,rgba(255,61,154,.18),rgba(34,230,255,.12));
+  border:1px solid var(--line)}
+.prod-hint[hidden]{display:none}
+.prod-hint strong{font-size:1rem;letter-spacing:.02em}
+.prod-hint p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5}
+.prod-hint b{color:var(--cyan)}
+.prod-hint a{color:var(--ink);font-weight:800;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
+.prod-hint .prod-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+form :disabled{opacity:.55;cursor:not-allowed}
 .form-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
 .form-actions .spacer{margin-right:auto}
 @media (max-width:620px){form .row{grid-template-columns:1fr}}
@@ -275,6 +286,22 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
     <button class="x" type="button" data-close aria-label="Schließen">✕</button>
   </div>
   <form class="dlg-body" id="form" method="dialog" novalidate>
+    <div class="prod-hint" id="prodHint" hidden>
+      <strong>Nur lokal verfügbar</strong>
+      <p>Diese Seite ist die <b>veröffentlichte Version</b>. Spiele aufnehmen,
+      bearbeiten oder löschen geht nur lokal auf deinem Rechner. Schick uns dein
+      Spiel stattdessen per <b>X-DM</b> an
+      <a href="https://x.com/online_dem51647" target="_blank" rel="noopener">@online_dem51647</a>
+      oder poste den Link mit <b>#vibearcade</b>.</p>
+      <div class="prod-actions">
+        <a class="btn small" href="https://x.com/messages" target="_blank" rel="noopener">
+          <svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          DM senden
+        </a>
+        <a class="btn cyan small" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener">#vibearcade posten</a>
+        <a class="btn ghost small" href="https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml" target="_blank" rel="noopener">GitHub-Issue</a>
+      </div>
+    </div>
     <input type="hidden" id="gid">
     <div class="row">
       <label>Name des Spiels *
@@ -342,6 +369,8 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
 
 /* ================= Helpers ================= */
 const KEY = 'vibearcade.v1';
+/* Prod = Build (dist/): Aufnehmen/Bearbeiten ist dort gesperrt. */
+const PROD = document.querySelector('meta[name="vibe-arcade-mode"]')?.content === 'prod';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const safeUrl = u => { try { const x = new URL(String(u).trim()); return /^https?:$/.test(x.protocol) ? x.href : ''; } catch { return ''; } };
@@ -574,13 +603,25 @@ function openForm(id) {
   $('#gvid').value = g ? g.videos.join('\n') : '';
   $('#gadded').value = g ? g.added : today();
   $('#delBtn').hidden = !g;
+  if (PROD) lockForm(g);
   if ($('#detailDlg').open) $('#detailDlg').close();
   $('#formDlg').showModal();
-  $('#gname').focus();
+  if (!PROD) $('#gname').focus();
+}
+
+/* Veröffentlichte Version: Formular nur lesen, Verweis auf X/GitHub. */
+function lockForm(g) {
+  $('#prodHint').hidden = false;
+  $('#form').querySelectorAll('input,textarea,select').forEach(el => { el.disabled = true; });
+  const submit = $('#form').querySelector('[type=submit]');
+  if (submit) submit.hidden = true;
+  $('#delBtn').hidden = true;
+  $('#formTitle').textContent = g ? 'Spiel bearbeiten' : 'Spiel aufnehmen';
 }
 
 $('#form').addEventListener('submit', e => {
   e.preventDefault();
+  if (PROD) { toast('Aufnehmen geht nur lokal – schick uns den Link per X'); return; }
   const name = $('#gname').value.trim();
   const url = safeUrl($('#gurl').value);
   if (!name) { toast('Name fehlt 🙈'); $('#gname').focus(); return; }
