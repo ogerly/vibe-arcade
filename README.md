@@ -13,6 +13,9 @@ Eine verspielte Sammlung von Spielen, die mit KI gebaut wurden. Eine einzige sta
 - Modal zum Aufnehmen und Bearbeiten (alle Felder siehe unten)
 - Detailansicht mit Beschreibung, Social Links und YouTube-Einbettung (erst nach Klick geladen, über `youtube-nocookie.com`)
 - Export und Import der Daten als `games.js`
+- X-Auftritt sichtbar: Follow-Button im Kopf und Social-Block im Footer;
+  Einreichungen per DM an [@online_dem51647](https://x.com/online_dem51647)
+  oder als Post mit **#vibearcade** (vorbefüllter Post-Button)
 
 ## Lokal starten
 
@@ -98,7 +101,15 @@ public/images/{id}.png
 
 ## Spiele einreichen (Community)
 
-Unter **Issues → New issue → Spiel einreichen** gibt es ein Formular mit denselben Feldern wie das Modal. Eingereichte Spiele werden vom Maintainer geprüft und übernommen.
+Drei Wege, ein Spiel vorzuschlagen:
+
+1. **X-DM** an [@online_dem51647](https://x.com/online_dem51647) — Link zum Spiel genügt.
+2. **X-Post mit #vibearcade** — der Button auf der Seite öffnet den Post-Editor vorbefüllt.
+3. **GitHub-Issue**: Unter **Issues → New issue → Spiel einreichen** gibt es ein
+   Formular mit denselben Feldern wie das Modal.
+
+Eingereichte Spiele werden vom Maintainer geprüft und übernommen. Auf der Seite
+sind diese Wege oben (Banner) und unten (Footer) sichtbar verlinkt.
 
 ## Veröffentlichen (Cloudflare Workers)
 

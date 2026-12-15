@@ -47,6 +47,14 @@ werden nirgends dokumentiert.
 
 ## Community-Workflow
 
+Sichtbare Einreichungswege auf der Seite (Kopf-Banner + Footer):
+
+- **X-DM** an `@online_dem51647` → `https://x.com/messages`
+- **X-Post** mit `#vibearcade` → `https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20`
+- **GitHub-Issue** (siehe unten)
+
+X-Profil: https://x.com/online_dem51647
+
 Issue-Formular `.github/ISSUE_TEMPLATE/spiel-einreichen.yml`:
 
 - Titel-Präfix `[Spiel] `, Label `einreichung`

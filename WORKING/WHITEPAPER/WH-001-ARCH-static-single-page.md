@@ -91,6 +91,12 @@ public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
 | `setFilter()` / `resetFilters()` | Filterzustand setzen/zurücksetzen |
 | `toast(msg)` | Kurzmeldung |
 | `scene3d()` | three.js-Partikelhintergrund (500 Punkte, Render-Loop) |
+| `coverImg(id)` | Vorschaubild per ID-Konvention (WebP-first) |
+
+X-Auftritt (statisches Markup, kein JS): Follow-Button im Header, Einreichungs-
+Banner unter dem Header, Social-Block im Footer. Ziele: Profil
+`https://x.com/online_dem51647`, DMs `https://x.com/messages`, Post-Editor
+`https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20`.
 
 ## Designentscheidungen / Constraints
 
