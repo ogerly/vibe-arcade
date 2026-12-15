@@ -869,5 +869,113 @@ window.GAMES = [
     description: "Hubschrauber fliegen, den richtigen Moment zum Abwurf timen und im Heu hinter dem Pferd landen. Geht es daneben, ändert sich die Welt.",
     videos: [],
     added: "2026-12-15"
+  },
+  {
+    id: "weedsjs",
+    name: "WeedsJS",
+    genre: ["Tech-Demo", "Simulation"],
+    url: "https://maxliebscher.github.io/WeedsJS/",
+    developer: { name: "Max Liebscher", socials: ["https://x.com/maxliebscher", "https://github.com/maxliebscher"] },
+    models: ["GPT Astra 6.3"],
+    code: "https://github.com/maxliebscher/WeedsJS",
+    description: "Open-Source-Pflanzenlabor (MIT) für Three.js mit WebGPU- und WebGL-2-Unterstützung: prozedurales Gras, Nutzpflanzen, Weinreben, Wildblumen und Wald – 95 Arten, 23 Biome, 20 begehbare Habitate mit Wind, Wachstum, Licht, Schnitt und Ernte in Echtzeit.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "admiralty",
+    name: "Admiralty Escape",
+    genre: ["Horror", "Adventure"],
+    url: "https://www.samaote.com/game/admiralty/",
+    developer: { name: "Sam Aoteman", socials: ["https://x.com/samaote"] },
+    models: [],
+    code: "",
+    description: "Drei Minuten, bis der letzte Zug die verlassene Station Admiralty in Hongkong verlässt: Finde den Schlüssel und schaff es zu Gleis 3. Etwas kann dich hören, wenn du rennst.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "flat-1404",
+    name: "Flat 1404",
+    genre: ["Horror", "Adventure"],
+    url: "https://www.samaote.com/game/flat-1404/",
+    developer: { name: "Sam Aoteman", socials: ["https://x.com/samaote"] },
+    models: [],
+    code: "",
+    description: "First-Person-Horror in einem Kowlooner Wohnblock im Jahr 1994: Der Aufzug ist außer Betrieb, du steigst zwei Treppen hinauf – und das Schild sagt immer noch 14.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "woolgathering",
+    name: "Woolgathering",
+    genre: ["Cozy", "Sandbox"],
+    url: "https://woolgathering.charlsyang.com/",
+    developer: { name: "charlsyang", socials: [] },
+    models: [],
+    code: "",
+    description: "Goldene-Stunde-Wiese: Zupf ein Stück von einer Wolke und es verdichtet sich zu einem Schaf. Mit Geräuschen – Schafe lassen sich am Desktop streicheln und zurück in die Wolken ploppen.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "lightning-pong",
+    name: "Lightning Pong",
+    genre: ["Arcade", "Sport"],
+    url: "https://mazepong.metalturtle.net/lightningpong/",
+    developer: { name: "metalturtle", socials: [] },
+    models: [],
+    code: "",
+    description: "Pong mit lebendiger Entladung: Du gegen die CPU, den Ball als zuckenden Blitz über das Netz treiben – mit Online-Räumen gegen Freunde und einer 9-Spiele-Serie.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "wild-aqua-tank",
+    name: "WILD AQUA TANK",
+    genre: ["Simulation", "Cozy"],
+    url: "https://amix-design.com/tl/tool-g-wildtank/",
+    developer: { name: "AMIX", socials: ["https://amix-design.com/tominaga/"] },
+    models: [],
+    code: "",
+    description: "3D-Aquariumsimulation: In neun Weltregionen an 46 Gewässern von Amazonas-Felsbänken bis zu japanischen Bergbächen mit Kescher und Schwimmer über 100 Süßwasserfischarten sammeln, im eigenen Becken pflegen und züchten – inklusive Wasserqualität, Verträglichkeit und Fütterung.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "above-the-forgotten-kingdom",
+    name: "Above the Forgotten Kingdom",
+    genre: ["Adventure"],
+    url: "https://github.com/pradeepXkapoor/above-the-forgotten-kingdom/releases/tag/v2.0.0",
+    developer: { name: "Pradeep Kapoor", socials: ["https://github.com/pradeepxkapoor"] },
+    models: [],
+    code: "https://github.com/pradeepXkapoor/above-the-forgotten-kingdom",
+    description: "Drachenflugspiel für Windows 11: Von einer Klippe über dem Tal fliegst du auf der Reedcrown durch Ahornwälder bis in die Wolken, suchst sechs Windglocken in eigenem Tempo oder folgst einem 43-Sekunden-Führungsritt. Portables ZIP samt C#-Quelle.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "shadow-tide",
+    name: "Shadow Tide",
+    genre: ["Sea", "Arcade"],
+    url: "https://max7.dev/tide",
+    developer: { name: "Max7", socials: [] },
+    models: [],
+    code: "",
+    description: "Drei Leben. Schwimm so weit du kannst durch Meereshöhlen und eine sturmgepeitschte Werft, spring durch Ringe und weich Barrieren aus. Schick einem Freund deine Route und finde heraus, wer weiter kommt.",
+    videos: [],
+    added: "2026-12-15"
+  },
+  {
+    id: "skyline-run",
+    name: "Skyline Run",
+    genre: ["Racing"],
+    url: "https://skyline-run.basicdough1.chatgpt.site/",
+    developer: { name: "Morax", socials: [] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Fahr einen Ford Mustang GT-R über den Akari Expressway: einsteigen, Motor starten, auf die Autobahn auffahren und mit N₂O und Drift durch den Nachtverkehr. Ultrarealistisches 3D-Fahrspiel mit Three.js, komplett in einer einzigen 26-MB-HTML-Datei.",
+    videos: [],
+    added: "2026-12-15"
   }
 ];

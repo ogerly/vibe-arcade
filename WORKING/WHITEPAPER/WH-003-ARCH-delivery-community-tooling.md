@@ -20,7 +20,7 @@
 
 ```
 index.html                     Seite (HTML + CSS + JS inline, ~36 KB)
-games.js                       Spieldaten (window.GAMES, 71 Einträge)
+games.js                       Spieldaten (window.GAMES, 80 Einträge)
 README.md                      Doku: Features, Start, Datenformat, Deployment
 .env                           4 Secrets (siehe „Secrets") — NICHT versionieren
 .gitignore                     (AAMS-Ergänzung 2026-12-14, schützt .env)
