@@ -21,7 +21,7 @@
 ```
 index.html                     Seite (HTML + CSS + JS inline), lokal mit Aufnahme-UI
 i18n.js                        UI-Texte de/en + Begriffs-Zuordnung
-games.js                       Spieldaten (window.GAMES, 80 Einträge, description + descriptionEn)
+games.js                       Spieldaten (window.GAMES, 88 Einträge, description + descriptionEn)
 README.md                      Englische Doku: Features, Start, Datenformat, Deployment
 README.de.md                   Deutsche Doku (Spiegelung)
 .env                           4 Secrets (siehe „Secrets") — NICHT versionieren
