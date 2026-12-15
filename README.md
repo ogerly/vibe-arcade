@@ -2,200 +2,229 @@
 
 **Live:** https://vibe-arcade.onlinedemo44.workers.dev/
 
-Eine verspielte Sammlung von Spielen, die mit KI gebaut wurden. Eine einzige statische Seite mit three.js-Hintergrund, Filtern und einem Modal zum Aufnehmen neuer Spiele. Kein Build, kein Backend, keine Frameworks.
+A playful collection of games built with AI. A single static page with a
+three.js background, filters and a local-only modal for adding new games.
+No backend, no frameworks.
+
+*Deutsch: [README.de.md](./README.de.md)*
 
 ## Features
 
-- Kartenansicht aller Spiele mit 3D-Tilt und three.js-Hintergrund
-- Filter im Kopfbereich: Suche, Genre, KI-Modell, Entwickler, Aufnahmemonat, „Mit Code", „Mit Video"
-- Sortierung: neueste, älteste, Name, Entwickler
-- Klick auf ein Genre-, Modell- oder Entwickler-Label setzt den passenden Filter
-- Modal zum Aufnehmen und Bearbeiten (alle Felder siehe unten)
-- Detailansicht mit Beschreibung, Social Links und YouTube-Einbettung (erst nach Klick geladen, über `youtube-nocookie.com`)
-- Export und Import der Daten als `games.js`
-- X-Auftritt sichtbar: Follow-Button im Kopf und Social-Block im Footer;
-  Einreichungen per DM an [@online_dem51647](https://x.com/online_dem51647)
-  oder als Post mit **#vibearcade** (vorbefüllter Post-Button)
+- Card grid of all games with 3D tilt and a three.js background
+- Filters at the top: search, genre, AI model, developer, month added,
+  "With code", "With video"
+- Sorting: newest, oldest, name, developer
+- Clicking a genre, model or developer chip applies the matching filter
+- Detail view with description, social links and YouTube embedding
+  (loaded only after a click, via `youtube-nocookie.com`)
+- **Bilingual UI (i18n):** English is the default on the published site,
+  German is available via the language switch (`DE` / `EN`). Locally the page
+  defaults to German. UI strings live in `i18n.js`; game descriptions are stored
+  in `games.js` as `description` (German) and `descriptionEn` (English).
+- **X presence:** follow button in the header and social block in the footer;
+  submissions by DM to [@online_dem51647](https://x.com/online_dem51647) or as a
+  post with **#vibearcade** (prefilled post button)
+- **Local authoring only:** the "Add game" modal, edit/delete, export/import
+  and reset are available in local development only. The published Cloudflare
+  site has no form and reads directly from `games.js`.
 
-## Lokal starten
+## Start locally
 
-Voraussetzung: Node.js ≥ 18.
+Requirement: Node.js ≥ 18.
 
 ```bash
-npm install     # einmalig (wrangler als devDependency)
+npm install     # once (wrangler as devDependency)
 npm run dev     # -> http://localhost:8000
 ```
 
-Der Dev-Server (`tools/dev-server.mjs`) liefert die Seite aus **und schreibt
-Änderungen automatisch in `games.js`**. Ein Hinweisbalken unter dem Kopf zeigt
-den Modus an (grün = lokal, Autosave aktiv) inklusive Speicherstatus.
+The dev server (`tools/dev-server.mjs`) serves the page and **persists changes
+directly into `games.js`** via `PUT /api/games` (atomic: `games.js.tmp` →
+`games.js`). The status line in the footer shows `Saved to games.js`. Changes
+are not committed automatically; commit them yourself when you are ready.
 
-Ohne Node geht auch `python3 -m http.server 8000` — dann funktioniert die Seite,
-aber **Autosave ist aus** (kein Schreib-Endpunkt). In diesem Fall wie bisher über
-**⬇ Export games.js** speichern.
+Without Node you can run `python3 -m http.server 8000` — the page works, but
+**autosave is unavailable** (no write endpoint). In that case use
+**⬇ Export games.js** and replace the file manually.
 
-**Veröffentlichte Version (`npm run build`/`deploy`):** Der Build setzt
-`<meta name="vibe-arcade-mode" content="prod">`. Dadurch ist das
-Aufnehmen-/Bearbeiten-Formular **gesperrt** und zeigt einen Hinweis mit
-Verweis auf X-DM, `#vibearcade` und das GitHub-Issue. Nur lokal (Dev-Server
-oder direktes Öffnen der Repo-Datei) bleiben die Felder editierbar.
+**Published version (`npm run build` / `deploy`):** the build sets
+`<meta name="vibe-arcade-mode" content="prod">`. On the live site local tools
+are removed, localStorage is ignored, and every visit shows the current
+`games.js`. The page starts in English and can be switched to German.
 
-Die Seite lädt three.js (r128) von `cdnjs.cloudflare.com`. Für eine komplett offline lauffähige Version die Datei `three.min.js` herunterladen, ins Projekt legen und den `<script>`-Tag in `index.html` anpassen. Ohne three.js funktioniert die Seite weiterhin, nur der Hintergrund fehlt.
+The page loads three.js (r128) from `cdnjs.cloudflare.com`. For a fully offline
+copy, download `three.min.js`, place it in the project and adjust the
+`<script>` tag in `index.html`. Without three.js the page still works, only the
+background is missing.
 
-## Neues Spiel aufnehmen
+## Adding a game (local)
 
-1. **＋ Spiel aufnehmen** klicken und das Modal ausfüllen. Pflichtfelder sind Name und Link zum Spiel.
-2. **Lokal (Dev-Server):** `games.js` wird automatisch aktualisiert — kein Export nötig, danach nur noch committen.
-3. **Live (Cloudflare):** Änderungen bleiben nur im Browser. Dauerhaft aufnehmen über
-   [GitHub-Issues](https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml)
-   oder [X @online_dem51647](https://x.com/online_dem51647).
-4. Fallback ohne Dev-Server: **⬇ Export games.js**, Datei ins Projekt legen, committen.
+1. Click **＋ Spiel aufnehmen**, fill in the modal. Required fields are game
+   name and game URL. The English description is optional (`descriptionEn`),
+   used on the English site.
+2. **Local (dev server):** `games.js` is updated automatically — no export
+   needed; commit afterwards.
+3. Without the dev server: **⬇ Export games.js**, put the file into the
+   project, commit.
+4. **Published site:** no authoring UI. Visitors can suggest games via
+   [GitHub Issues](https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml)
+   or [X @online_dem51647](https://x.com/online_dem51647).
 
-Hinweise:
+Notes:
 
-- Doppelte Spiele (gleicher Link) werden abgelehnt.
-- **⬆ Import** ergänzt nur Spiele, deren Link noch nicht vorhanden ist.
-- **↺ Auf games.js zurücksetzen** verwirft lokale Änderungen und lädt die Liste neu aus `games.js`.
-- Die Daten im Browser haben Vorrang vor `games.js`. Wer `games.js` von Hand ändert, setzt danach einmal zurück.
-- Der Autosave schreibt **atomar** (`games.js.tmp` → `games.js`), es entsteht keine halbe Datei.
-- Der Dev-Server bindet nur an `127.0.0.1` und liefert weder `.env` noch `WORKING/` aus.
-- Nach Änderungen an `games.js` werden neue Spiele beim nächsten Laden automatisch ergänzt (auch bei altem Browser-Stand).
+- Duplicate games (same URL) are rejected.
+- **⬆ Import** only adds games whose URL does not exist yet.
+- **↺ Reset to games.js** discards local browser changes and reloads the list.
+- The dev server binds to `127.0.0.1` only and never serves `.env`, `WORKING/`
+  or `tools/`.
+- When `games.js` changes, new games are merged into an existing browser state
+  automatically (seed signature).
 
-## Vorschaubilder
+## Preview images
 
-Karten und Detailansicht zeigen automatisch ein Bild, wenn es hier liegt:
+Cards and the detail view show an image automatically if it exists here:
 
 ```
 public/images/{id}.png
 ```
 
-`{id}` ist die `id` aus `games.js` — z. B. `shuto-edenfall` →
+`{id}` is the `id` from `games.js` — e.g. `shuto-edenfall` →
 `public/images/shuto-edenfall.png`.
 
-- Darstellung: **quadratisch** (`aspect-ratio: 1/1`) auf Karte und in der
-  Detailansicht (dort auf `max-height: 340px` begrenzt); Kartenraster ab
-  300 px Spaltenbreite.
-- **Optimierung:** `npm run build` erzeugt aus jedem Bild ein
-  `{id}.webp` mit 600×600 px (Cover-Zuschnitt, Qualität 82) und legt nur
-  dieses in `dist/` ab. Beispiel: 19,5 MB Originale → ~0,45 MB im Deploy.
-  Die Originale bleiben unverändert im Repo.
-- Ladereihenfolge im Browser: `.webp` → `.png` → `.jpg` → `.jpeg`
-  (im Dev-Modus greifen die Originale, live das optimierte WebP).
-- Reihenfolge: `.png` → `.jpg` → `.jpeg` → `.webp` (die erste vorhandene Datei gewinnt).
-- Fehlt die Datei, bleibt der Emoji-Platzhalter. Es ist **keine** Änderung an
-  `games.js` nötig — die Zuordnung läuft ausschließlich über die ID.
-- Die Bilder werden beim Build nach `dist/` übernommen und mit deployt.
+- Display: **square** (`aspect-ratio: 1/1`) on cards and in the detail view
+  (there limited to `max-height: 340px`); grid from 300 px card width.
+- **Optimization:** `npm run build` turns every image into `{id}.webp` at
+  600×600 px (cover crop, quality 82) and puts only that file into `dist/`.
+  Originals stay in the repo.
+- Load order in the browser: `.webp` → `.png` → `.jpg` → `.jpeg`
+  (dev uses originals, live uses the optimized WebP).
+- If the file is missing, an emoji placeholder is shown. No change to
+  `games.js` is needed — the mapping uses the ID only.
 
-## Datenformat
+## Data format
 
-`games.js` setzt `window.GAMES` auf eine Liste von Objekten:
+`games.js` sets `window.GAMES` to a list of objects:
 
 ```js
 {
-  id: "breakwater",                 // eindeutiger Slug
+  id: "breakwater",                 // unique slug, matches image filename
   name: "Breakwater",
-  genre: ["Puzzle"],                // leer = "Unsortiert"
-  url: "https://…",                 // Link zum Spiel
+  genre: ["Puzzle"],                // empty = "Unsorted"
+  url: "https://…",                 // game link (required)
   developer: { name: "RezAIT00", socials: ["https://github.com/RezAIT00"] },
-  models: ["Claude Fable 5.2"],     // leer = "Unbekannt"
+  models: ["Claude Fable 5.2"],     // empty = "Unknown"
   code: "https://github.com/…",     // optional
-  description: "…",                 // optional
+  description: "…",                 // German description (optional)
+  descriptionEn: "…",               // English description (optional)
   videos: ["https://www.youtube.com/watch?v=…"],
-  added: "2026-12-14"               // Aufnahmedatum
+  added: "2026-12-14"               // date added
 }
 ```
 
+## Internationalization (i18n)
+
+- `i18n.js` holds all UI strings for `de` and `en` plus display mappings for
+  terms such as `Strategie` → `Strategy`.
+- `index.html` uses `data-i18n*` attributes for static markup and the `t()`
+  helper for dynamic text. The selected language is stored in
+  `localStorage['vibearcade.lang']`.
+- Default language: `en` in the production build, `de` locally.
+- Game descriptions: `description` (German) and `descriptionEn` (English);
+  the English page falls back to the German text if no English description
+  exists.
+- README: English (`README.md`) and German (`README.de.md`).
+
 ## Blog & Social
 
-- [`social.md`](./social.md) — Blogartikel über die Sammlung inklusive
-  X-Kurzfassung, nutzbar für Blog, Newsletter oder Thread.
-- [`PROJEKTE.md`](./PROJEKTE.md) — nicht-spielbare KI-Projekte (z. B. Filme,
-  Rendering-Experimente), bewusst außerhalb von `games.js`.
+- [`social.md`](./social.md) — German blog article about the collection
+  including a short X version, usable for blog, newsletter or thread.
+- [`PROJEKTE.md`](./PROJEKTE.md) — non-game AI projects (e.g. films, rendering
+  experiments), intentionally outside `games.js`.
 
-## Spiele einreichen (Community)
+## Submitting games (community)
 
-Drei Wege, ein Spiel vorzuschlagen:
+Three ways to suggest a game:
 
-1. **X-DM** an [@online_dem51647](https://x.com/online_dem51647) — Link zum Spiel genügt.
-2. **X-Post mit #vibearcade** — der Button auf der Seite öffnet den Post-Editor vorbefüllt.
-3. **GitHub-Issue**: Unter **Issues → New issue → Spiel einreichen** gibt es ein
-   Formular mit denselben Feldern wie das Modal.
+1. **X DM** to [@online_dem51647](https://x.com/online_dem51647) — a link is enough.
+2. **X post with #vibearcade** — the button on the page opens the composer prefilled.
+3. **GitHub issue**: under **Issues → New issue → Spiel einreichen** there is a
+   form with the same fields as the modal.
 
-Eingereichte Spiele werden vom Maintainer geprüft und übernommen. Auf der Seite
-sind diese Wege oben (Banner) und unten (Footer) sichtbar verlinkt.
+Submitted games are reviewed by the maintainer and added to `games.js`.
+The page links these channels at the top (banner) and bottom (footer).
 
-## Veröffentlichen (Cloudflare Workers)
+## Deploying (Cloudflare Workers)
 
 Live: **https://vibe-arcade.onlinedemo44.workers.dev/**
 
-Ausgeliefert wird über **Cloudflare Workers**, nicht über GitHub Pages. GitHub
-dient nur als Code-Ablage.
+Served via **Cloudflare Workers**, not GitHub Pages. GitHub is code storage only.
 
-### Manuell
+### Manual
 
-`index.html` und `games.js` in Cloudflare hochladen. Nach jeder Änderung erneut.
+Upload `index.html`, `i18n.js`, `games.js` and `public/` to Cloudflare.
+Repeat after every change.
 
-### Mit Wrangler (empfohlen)
+### With Wrangler (recommended)
 
 ```bash
-npx wrangler login          # einmalig, oder CLOUDFLARE_API_TOKEN setzen
-npm run deploy              # baut dist/ und deployt
-npm run preview             # lokale Vorschau über wrangler dev
+npx wrangler login          # once, or set CLOUDFLARE_API_TOKEN
+npm run deploy              # builds dist/ and deploys
+npm run preview             # local preview via wrangler dev
 ```
 
-`npm run deploy` führt zuerst `tools/build.mjs` aus. Der Build kopiert
-**nur** `index.html` und `games.js` nach `dist/`; `wrangler.toml` zeigt mit
-`[assets] directory = "./dist"` genau dorthin. Dadurch können `.env`, `WORKING/`
-oder `tools/` nie versehentlich mit hochgeladen werden.
+`npm run deploy` runs `tools/build.mjs` first. The build copies **only**
+`index.html`, `i18n.js`, `games.js` and `public/` into `dist/`; `wrangler.toml`
+points `[assets] directory = "./dist"` there. Therefore `.env`, `WORKING/`
+or `tools/` can never be uploaded accidentally.
 
-Benötigte Umgebungsvariablen (liegen in `.env`, nicht im Repo):
+Required environment variables (in `.env`, not in the repo):
 `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
 
-## Social Media
+## Social media
 
-Hashtag-Vorschläge (Verfügbarkeit vor der Verwendung prüfen):
+Hashtag suggestions (check availability before use):
 
-- `#VibeArcade` (Hauptlabel)
-- `#MadeWithAI`, `#AIGames`, `#VibeCoding` (Reichweite)
+- `#VibeArcade` (main label)
+- `#MadeWithAI`, `#AIGames`, `#VibeCoding` (reach)
 
-Vorlage für einen Post über ein neu aufgenommenes Spiel:
+Template for a post about a new game:
 
 ```
-🕹️ Neu im Vibe Arcade: <Spielname>
-von <@entwickler> · gebaut mit <Modell>
-<Link zum Spiel>
+🕹️ New in Vibe Arcade: <game name>
+by <@developer> · built with <model>
+<game link>
 #VibeArcade #VibeCoding
 ```
 
-Vorlage für den Aufruf an die Community:
+Template for the community call:
 
 ```
-Du hast ein Spiel mit KI gebaut? Schick uns den Link.
-Name, Genre, Link, Modell und ein kurzer Text reichen.
-Antworte mit #VibeArcade oder öffne ein Issue: <Repo-Link>
+Built a game with AI? Send us the link.
+Name, genre, link, model and a short text are enough.
+Reply with #VibeArcade or open an issue: <repo link>
 ```
 
-## Projektstruktur
+## Project structure
 
 ```
-index.html                    Seite (HTML, CSS, JS in einer Datei)
-games.js                      Spieledaten
-tools/dev-server.mjs          lokaler Server + Autosave (schreibt games.js)
-tools/build.mjs               Build -> dist/ (nur Auslieferungsdateien)
-public/images/                Vorschaubilder, Dateiname = id (z. B. shuto-edenfall.png)
-wrangler.toml                 Cloudflare-Workers-Konfiguration
+index.html                    Page (HTML, CSS, JS in one file)
+i18n.js                       UI translations (de/en)
+games.js                      Game data (description + descriptionEn)
+tools/dev-server.mjs          Local server + autosave (writes games.js)
+tools/build.mjs               Build -> dist/ (only delivery files)
+public/images/                Preview images, filename = id (e.g. shuto-edenfall.png)
+wrangler.toml                 Cloudflare Workers configuration
 package.json                  Scripts: dev, build, deploy, preview
-dist/                         Build-Ausgabe (nicht versioniert)
-.github/ISSUE_TEMPLATE/       Formular für Einreichungen
-WORKING/                      AAMS-Dokumentation
+dist/                         Build output (not versioned)
+.github/ISSUE_TEMPLATE/       Submission form
+WORKING/                      AAMS documentation
+README.md / README.de.md      English / German documentation
 ```
 
-## Lizenz & Inhalt
+## License & content
 
-Die gesammelten Spiele sind Werke ihrer jeweiligen Entwickler. Für diese
-Inhalte wird **keine Lizenz** vergeben. Eine Lizenz für dieses Repository würde
-ausschließlich die Website selbst (Code/Struktur) betreffen, nicht die
-gesammelten Inhalte.
+The collected games are works of their respective developers. **No license**
+is granted for this content. A license for this repository would cover only
+the website itself (code/structure), not the collected content.
 
-Es werden **keine Garantien** übernommen; die Fehlerfreiheit der Quellen wird
-nicht zugesichert. Vibe Arcade ist ausschließlich eine Sammlung.
+**No warranty** is given; correctness of external sources is not guaranteed.
+Vibe Arcade is purely a collection.

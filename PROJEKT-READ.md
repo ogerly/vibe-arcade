@@ -5,11 +5,12 @@ Ergänzt [`READ-AGENT.md`](./READ-AGENT.md) (AAMS-Kern).
 
 ## Was ist dieses Projekt?
 
-Statische Single-Page-Sammlung von mit KI gebauten Spielen. Kein Build,
-kein Backend, kein Framework. Zwei Anwendungsdateien:
+Statische Single-Page-Sammlung von mit KI gebauten Spielen. Kein Backend, kein
+Framework. Drei Anwendungsdateien:
 
 - `index.html` — komplette App (HTML + CSS + JS inline)
-- `games.js` — Daten als `window.GAMES`
+- `i18n.js` — UI-Texte für Deutsch/Englisch
+- `games.js` — Daten als `window.GAMES` (inkl. `description` + `descriptionEn`)
 
 Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
 `WH-003` (Deployment/Tooling).
@@ -19,13 +20,17 @@ Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
 - **Sprache: Deutsch, ohne Gendern.** Keine Doppelpunkt-, Sternchen- oder
   Binnen-I-Formen. Normales Deutsch oder neutrale Formulierungen verwenden.
   Gilt für UI, Doku, Commits und Antworten.
-- **Sprache (Doku):** Deutsch.
+- **Sprache (Doku):** Deutsch; README zweisprachig (`README.md` englisch,
+  `README.de.md` deutsch). Öffentliche Seite startet auf Englisch, lokal Deutsch.
 - **Deployment:** **Cloudflare Workers** — live unter
   https://vibe-arcade.onlinedemo44.workers.dev/. `npm run deploy` baut `dist/`
-  (nur `index.html`, `games.js`, `public/images` als WebP) und lädt hoch.
-  GitHub = Code-Ablage.
-- **Datenfluss:** Modal → `localStorage` (`vibearcade.v1`) → Export
-  `games.js` → Commit. Neue Seeds aus `games.js` werden beim Laden ergänzt.
+  (nur `index.html`, `i18n.js`, `games.js`, `public/images` als WebP) und lädt
+  hoch. GitHub = Code-Ablage.
+- **Datenfluss lokal:** Modal → `localStorage` (`vibearcade.v1`) + Autosave per
+  `PUT /api/games` direkt in `games.js` (Dev-Server); ohne Dev-Server Export.
+  Live ist die Seite read-only (kein Modal, kein localStorage).
+- **i18n:** UI-Texte in `i18n.js`; Beschreibungen `description` (deutsch) und
+  `descriptionEn` (englisch).
 - **Duplikate:** gleicher `url` = Duplikat, wird abgelehnt/nicht importiert.
 - **Neue Spiele:** Ablauf in `READ-AGENT.md` → „Neue Spiele aufnehmen".
 

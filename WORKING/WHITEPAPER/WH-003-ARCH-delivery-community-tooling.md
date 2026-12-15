@@ -1,16 +1,16 @@
 # WH-003 — ARCH — Auslieferung, Community & Tooling
 
 - **Status:** Entwurf — Korrektur nach Review, Abnahme offen
-- **Stand:** 2026-12-14 (überarbeitet)
+- **Stand:** 2026-12-15 (überarbeitet)
 - **Gültig für:** `.github/`, `README.md`, `.env`, `WORKING/`, Repo-Setup
 
 ## Auslieferung (Deployment)
 
-- **Hosting:** GitHub Pages — laut README: Settings → Pages → Branch `main`,
-  Ordner `/ (root)`.
-- **URL-Muster:**  Vibe Arcade 
-- **Build:** keiner. Ausgeliefert werden `index.html`, `games.js` und ggf.
-  Assets direkt aus dem Repo-Root.
+- **Hosting:** Cloudflare Workers (statische Assets aus `dist/`), live unter
+  https://vibe-arcade.onlinedemo44.workers.dev/ ; GitHub nur Code-Ablage.
+- **Build:** `npm run build` (`tools/build.mjs`) mit Whitelist `index.html`,
+  `i18n.js`, `games.js`, `public/`; Bilder werden zu 600×600-WebP optimiert.
+  `npm run deploy` = Build + `wrangler deploy`.
 - **Laufzeit-Abhängigkeiten extern:** three.js r128 (cdnjs), YouTube-Embeds
   (nocookie, lazy), GitHub (Issues). Kein sonstiger Netzwerkzugriff im Code.
 - **`.github/workflows/`:** nicht vorhanden → **keine CI/CD-Pipeline**.
@@ -19,9 +19,11 @@
 ## Repository-Inventar
 
 ```
-index.html                     Seite (HTML + CSS + JS inline, ~36 KB)
-games.js                       Spieldaten (window.GAMES, 80 Einträge)
-README.md                      Doku: Features, Start, Datenformat, Deployment
+index.html                     Seite (HTML + CSS + JS inline), lokal mit Aufnahme-UI
+i18n.js                        UI-Texte de/en + Begriffs-Zuordnung
+games.js                       Spieldaten (window.GAMES, 80 Einträge, description + descriptionEn)
+README.md                      Englische Doku: Features, Start, Datenformat, Deployment
+README.de.md                   Deutsche Doku (Spiegelung)
 .env                           4 Secrets (siehe „Secrets") — NICHT versionieren
 .gitignore                     (AAMS-Ergänzung 2026-12-14, schützt .env)
 .github/
@@ -76,12 +78,11 @@ Export/Commit → Pages liefert neu aus.
 
 ## Risiken / Hinweise
 
-- **Secrets:** ohne `.gitignore` wären die `.env`-Keys bei `git init && git add .`
-  committet worden. Mit der neuen `.gitignore` geschützt. Empfehlung: bei
-  versehentlichem Commit Keys rotieren.
+- **Secrets:** `.gitignore` schützt `.env`, `node_modules/`, `dist/` und
+  `.wrangler/`. Bei versehentlichem Commit Keys rotieren.
 - **Lizenz:** noch nicht festgelegt (README). Vor Veröffentlichung `LICENSE` ergänzen.
 - **Datenqualität:** viele leere Genre-/Modell-/Beschreibungsfelder (siehe WH-002).
-- **Kein Test-/CI-Setup:** Änderungen an `index.html`/`games.js` sind ungetestet;
-  keine automatische Prüfung vor dem Pages-Deploy.
+- **Kein Test-/CI-Setup:** Änderungen an `index.html`/`games.js` werden vor dem
+  Deploy manuell geprüft; keine automatische Pipeline.
 - **Offline:** three.js kommt vom CDN; für Offline-Betrieb müsste es lokal
   eingebunden werden (README beschreibt den Weg, Repo enthält es nicht).

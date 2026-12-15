@@ -2,7 +2,7 @@
 
 - **Status:** abgenommen (2026-12-14)
 - **Stand:** 2026-12-14
-- **Gültig für:** `index.html`, `games.js`
+- **Gültig für:** `index.html`, `i18n.js`, `games.js`
 
 ## Zweck
 
@@ -94,11 +94,15 @@ public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
 | `coverImg(id)` | Vorschaubild per ID-Konvention (WebP-first) |
 
 Produktionsmodus: `tools/build.mjs` setzt im Meta-Tag
-`vibe-arcade-mode` den Wert `prod`. Dann sperrt `index.html` alle
-Formularfelder (`lockForm()`), blendet „Speichern"/„Löschen" aus und zeigt im
-Modal den Hinweis „Nur lokal verfügbar" mit X-DM, `#vibearcade` und
-GitHub-Issue. Im Repo/Dev-Server bleibt der Wert `dev`, dort ist alles
-editierbar.
+`vibe-arcade-mode` den Wert `prod`. Dann entfernt `index.html` alle
+`.local-only`-Elemente (Aufnahme-Button, Formular-Modal, Edit-Button,
+Export/Import/Reset) und liest nur `games.js` (kein `localStorage`). Im
+Repo/Dev-Server bleibt der Wert `dev`, dort ist alles editierbar und Autosave
+schreibt über `PUT /api/games` in `games.js`.
+
+i18n: `i18n.js` enthält die UI-Texte für Deutsch/Englisch. Die veröffentlichte
+Seite startet auf Englisch (`en`), lokal auf Deutsch (`de`); Umschalter im Kopf.
+Spielbeschreibungen: `description` (deutsch) und `descriptionEn` (englisch).
 
 X-Auftritt (statisches Markup, kein JS): Follow-Button im Header, Einreichungs-
 Banner unter dem Header, Social-Block im Footer. Ziele: Profil
@@ -112,8 +116,9 @@ Banner unter dem Header, Social-Block im Footer. Ziele: Profil
   nur der Hintergrund entfällt (explizit im README dokumentiert).
 - **Single-File-Frontend:** CSS und JS sind bewusst inline, um Deployment
   auf statisches Hosting zu vereinfachen.
-- **Datenhoheit im Browser:** `localStorage` hat Vorrang vor `games.js`;
-  Änderungen werden per manuellem Export zurück ins Repo gespielt.
+- **Lokale Datenhoheit:** Im Dev-Modus hat `localStorage` Vorrang, wird aber
+  per Autosave direkt mit `games.js` synchronisiert; die Live-Seite ist
+  read-only aus `games.js`.
 
 ## Bekannte Grenzen
 

@@ -85,10 +85,10 @@ function validateGames(input) {
 
 function renderGamesFile(games) {
   const stamp = new Date().toISOString().slice(0, 10);
-  return `// Vibe Arcade – Spiele-Daten
-// Geschrieben vom lokalen Dev-Server (tools/dev-server.mjs) am ${stamp}.
-// Kanonische Quelle ist diese Datei; der Server hält sie beim Speichern aktuell.
-// Felder siehe README.md.
+  return `// Vibe Arcade – game data
+// Written by the local dev server (tools/dev-server.mjs) on ${stamp}.
+// This file is the canonical source; the server updates it on save.
+// Fields: see README.md. description = German, descriptionEn = English.
 
 window.GAMES = ${JSON.stringify(games, null, 2)};
 `;

@@ -1,6 +1,6 @@
 // Vibe Arcade – Spiele-Daten
-// Neue Spiele am einfachsten über den Button "+ Spiel aufnehmen" erfassen,
-// dann unten "Export" klicken und diese Datei durch die exportierte ersetzen.
+// Neue Spiele lokal über den Button "+ Spiel aufnehmen" erfassen (Autosave
+// schreibt direkt in diese Datei). Ohne Dev-Server: Export verwenden.
 //
 // Felder:
 //   id           eindeutiger Slug
@@ -10,7 +10,8 @@
 //   developer    { name, socials: [Links] }
 //   models       Liste der KI-Modelle               (leer = "Unbekannt")
 //   code         Link zu GitHub / Code (optional)
-//   description  Beschreibung (optional)
+//   description  Beschreibung deutsch (optional)
+//   descriptionEn Beschreibung englisch (optional, öffentliche Seite)
 //   videos       Liste von Video-Links, YouTube wird eingebettet
 //   added        Aufnahmedatum (YYYY-MM-DD)
 //
@@ -27,6 +28,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "https://github.com/RezAIT00/breakwater",
     description: "Ich habe ein paar Stunden mit GPT Astra 6.3 herumexperimentiert, um zu sehen, was möglich ist. Es hat auch die Spiel-Engine von Grund auf neu erstellt.",
+    descriptionEn: "I spent a few hours experimenting with GPT Astra 6.3 to see what was possible. It also rebuilt the game engine from scratch.",
     videos: ["https://x.com/CompAcademyVFX/status/2132295195505168625/video/1"],
     added: "2026-12-14"
   },
@@ -39,6 +41,7 @@ window.GAMES = [
     models: ["Claude"],
     code: "",
     description: "Zur Feier des Tages habe ich eine neue Karte hinzugefügt: Miami. Sie ist noch in Arbeit, aber ihr könnt sie schon jetzt spielen!",
+    descriptionEn: "To celebrate the day, I added a new map: Miami. It's still a work in progress, but you can play it right now!",
     videos: [],
     added: "2026-12-14"
   },
@@ -51,6 +54,7 @@ window.GAMES = [
     models: ["Claude Fable 5.2"],
     code: "",
     description: "Sicherheitsabteilung der Hafenbehörde - Das Sicherheitsnetz des Hafens ist außer Kontrolle geraten. Trennen Sie die drei Verbindungen. Erreichen Sie das Boot.",
+    descriptionEn: "Harbor authority security department — the harbor's safety net has gone out of control. Disconnect the three connections. Reach the boat.",
     videos: [],
     added: "2026-12-14"
   },
@@ -63,6 +67,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Ein 3D-Seeschlachtspiel für Einzelspieler, in dem du Ruder und Segel eines Piratenschiffs steuerst und dich durch Inselverstecke navigierst. Unterstützt Tastatur-, Maus- und Touchscreen-Steuerung. Duell der schwarzen Segel. Klicke oder drücke die Leertaste, um den Kampf zu starten. A und D zum Drehen, W und S zum Beschleunigen, Maus und Pfeiltasten zum Zielen. Klicke, um eine Salve abzufeuern. C zum Ändern der Perspektive. 1 ist die normale Ansicht, 2 die Draufsicht, 3 die Ansicht zwischen den Wellen, 4 die Ansicht an Deck.",
+    descriptionEn: "A single-player 3D naval battle game where you steer the rudder and sails of a pirate ship and navigate through island hideouts. Supports keyboard, mouse, and touchscreen controls. Duel of the Black Sails. Click or press Space to start the battle. A and D to turn, W and S to accelerate, mouse and arrow keys to aim. Click to fire a broadside. C to change perspective. 1 is the normal view, 2 the top-down view, 3 the between-the-waves view, 4 the deck view.",
     videos: [],
     added: "2026-12-14"
   },
@@ -159,6 +164,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Spazieren Sie in der goldenen Stunde durch ein verlassenes städtisches Schwimmbad. Hinter dem Filterraum laufen die Duschen noch immer.",
+    descriptionEn: "Stroll through an abandoned municipal swimming pool at golden hour. Behind the filter room, the showers are still running.",
     videos: [],
     added: "2026-12-14"
   },
@@ -171,6 +177,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Demolition ohne Fünf-Minuten-Reset: durch Sweet Hollow, Meridian und weitere Maps mit M60, Timber 9, Vulcain und Rempart – solo oder mit Freunden. Remix von mattshumers „Aftershock“.",
+    descriptionEn: "Demolition without a five-minute reset: through Sweet Hollow, Meridian and more maps with the M60, Timber 9, Vulcain and Rempart — solo or with friends. A remix of mattshumer's “Aftershock”.",
     videos: [],
     added: "2026-12-14"
   },
@@ -183,6 +190,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Feudales Japan: Der Thron des Shogun ist leer. Regiere deine Provinz, trainiere Samurai und Ninja, gründe einen Clan – und entscheide, wen du verrätst.",
+    descriptionEn: "Feudal Japan: the Shogun's throne is empty. Rule your province, train samurai and ninja, found a clan — and decide whom to betray.",
     videos: [],
     added: "2026-12-14"
   },
@@ -195,6 +203,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Skate 24 Songs über sechs World-Tour-Distrikte: durch Verkehr carven, Express grind en, Wände fahren, in den Orbit starten. Groove, Drive oder Fever – oder die Herausforderung annehmen.",
+    descriptionEn: "Skate 24 songs across six World Tour districts: carve through traffic, grind express lines, ride walls, launch into orbit. Groove, Drive or Fever — or take on the challenge.",
     videos: [],
     added: "2026-12-14"
   },
@@ -207,6 +216,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Krabbenfang-Karriere in den Florida Keys: in Islamorada starten, Aufträge annehmen, Field Guide studieren und die eigene Crew aufbauen.",
+    descriptionEn: "A crabbing career in the Florida Keys: start in Islamorada, take on jobs, study the Field Guide and build your own crew.",
     videos: [],
     added: "2026-12-14"
   },
@@ -219,6 +229,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Ein Heist geht laut los: Miami, Strandpromenade, restaurierte Art-Deco-Fassaden und LED-Türme im Dunst nach dem Regen. Inés hat ein Prisma für den Brunnen des Viertels entworfen – die Galerie kaufte es und ließ den Platz dunkel. Heute Nacht holt sie es zurück.",
+    descriptionEn: "A heist starts loud: Miami, the beach promenade, restored Art Deco facades and LED towers in the haze after the rain. Inés designed a prism for the neighborhood fountain — the gallery bought it and left the square dark. Tonight she's taking it back.",
     videos: [],
     added: "2026-12-14"
   },
@@ -231,6 +242,7 @@ window.GAMES = [
     models: ["Eigenes RL-Modell (PPO)"],
     code: "https://github.com/Dhaiwat10/counterstrike-ai",
     description: "15 Runden Counter-Strike 1.6 im Browser, 1 gegen 1 gegen ein KI-Modell. Es sieht nur das gerenderte Bild, reagiert mit 160 ms Verzögerung und spielt ohne Zugriff auf Speicher oder Gegnerposition.",
+    descriptionEn: "15 rounds of Counter-Strike 1.6 in the browser, 1 vs 1 against an AI model. It only sees the rendered image, reacts with a 160 ms delay, and plays without access to memory or the opponent's position.",
     videos: [],
     added: "2026-12-14"
   },
@@ -243,6 +255,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Rennen auf der Pappkarton-Bahn mit Nitro, drei Runden pro Lauf. Gegen einen Rivalen antreten, im Sprint den eigenen Rekord schlagen oder online 1 gegen 1 mit Freunden über einen Raumlink fahren.",
+    descriptionEn: "Racing on a cardboard track with nitro, three laps per run. Take on a rival, beat your own record in a sprint, or race online 1 vs 1 with friends via a room link.",
     videos: [],
     added: "2026-12-14"
   },
@@ -255,6 +268,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Kostenloses GT3-Rennen im Browser: auf regennasser Strecke driften, während das Licht wechselt — mit klassischer Musik und echter WebGPU-/Three.js-Grafik.",
+    descriptionEn: "Free GT3 racing in the browser: drift on a rain-slicked track while the light changes — with classical music and real WebGPU/Three.js graphics.",
     videos: [],
     added: "2026-12-14"
   },
@@ -267,6 +281,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Tempojagd über den zugefrorenen See: Strecke, Geschwindigkeit und Distanz im Blick, Levels freischalten und die Bestzeit jagen. Originaltitel 冰湖逐光, spielbar in vier Sprachen.",
+    descriptionEn: "A race against time across the frozen lake: keep track of course, speed and distance, unlock levels and chase your best time. Original title 冰湖逐光, playable in four languages.",
     videos: [],
     added: "2026-12-14"
   },
@@ -279,6 +294,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Offene Küstenwelt mit 23 Fahrzeugen: Free Roam, Rennen, Taxifahrten, Stunts und Drift bei wechselndem Wetter. Alle Upgrades freigeschaltet, endloses Nitro.",
+    descriptionEn: "Open coastal world with 23 vehicles: free roam, races, taxi rides, stunts and drifting under changing weather. All upgrades unlocked, endless nitro.",
     videos: [],
     added: "2026-12-14"
   },
@@ -291,6 +307,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Rundflug über den Old Quay: Schub, Steuer und Trimmung selbst übernehmen, im Autopilot entspannen, reparieren und im Fotomodus Bilder schießen.",
+    descriptionEn: "Sightseeing flight over the Old Quay: manage thrust, steering and trim yourself, relax on autopilot, repair your plane and take photos in photo mode.",
     videos: [],
     added: "2026-12-14"
   },
@@ -303,6 +320,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Formel-Rennen in Sepang direkt im Browser: solo gegen Computerfahrer oder mit bis zu sieben Freunden. Tastatur, Touch oder Controller.",
+    descriptionEn: "Formula racing in Sepang right in your browser: solo against AI drivers or with up to seven friends. Keyboard, touch or controller.",
     videos: [],
     added: "2026-12-14"
   },
@@ -315,6 +333,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Kalte, überflutete Hafenbucht. Mit dem Bergungs-Mech Teile abschießen, rausziehen und verschwinden, bevor die Flut den Hof holt.",
+    descriptionEn: "A cold, flooded harbor bay. Use the salvage mech to shoot off parts, pull them out and vanish before the tide takes the yard.",
     videos: [],
     added: "2026-12-14"
   },
@@ -327,6 +346,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Mit dem Rad durch das Aurelia-Tal: pedalieren, lenken, im Cruise-Modus rollen lassen oder die Kino-Fahrt starten. Vier Kameraperspektiven, Trail-Karte und wechselnde Landschaften von Windmill Rise bis Cloudfall Meadow.",
+    descriptionEn: "Ride through the Aurelia Valley: pedal, steer, coast in cruise mode or start the cinema ride. Four camera perspectives, a trail map and changing landscapes from Windmill Rise to Cloudfall Meadow.",
     videos: [],
     added: "2026-12-15"
   },
@@ -339,6 +359,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Foundry Shift: 6 gegen 6 mit sechs Roboter-Klassen auf sechs Arenen. Kern schnappen, Zone halten, Drohne eskortieren oder gefallene Zellen bergen — mit Freunden oder Bots im Browser.",
+    descriptionEn: "Foundry Shift: 6 vs 6 with six robot classes across six arenas. Grab the core, hold the zone, escort the drone or recover fallen cells — with friends or bots in the browser.",
     videos: [],
     added: "2026-12-15"
   },
@@ -351,6 +372,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Erste-Person-Papierjagd: mit vier gefalteten Waffen von der Konfetti-Kanone bis zur Tinten-Railgun Quallenherden im Sonnenuntergangstal platzen lassen und den Folded Mantis sowie den Paper Leviathan erledigen.",
+    descriptionEn: "First-person paper hunt: pop jellyfish swarms in the sunset valley with four folded weapons, from the confetti cannon to the ink railgun, and take down the Folded Mantis and the Paper Leviathan.",
     videos: [],
     added: "2026-12-15"
   },
@@ -363,6 +385,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Unter schwarzer Sonne hinausreiten. Etwas wartet bereits auf dich.",
+    descriptionEn: "Ride out beneath the black sun. Something is already waiting for you.",
     videos: [],
     added: "2026-12-15"
   },
@@ -375,6 +398,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Ein kleiner Farn sucht das Licht: vom Waldboden durch dunkles Holz bis ins Herz der Galaxis — Physikrätsel in lebendigem Licht.",
+    descriptionEn: "A little fern seeks the light: from the forest floor through dark wood to the heart of the galaxy — physics puzzles in living light.",
     videos: [],
     added: "2026-12-15"
   },
@@ -387,6 +411,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Untergrund-Rapper als Prügel- und Ballerspiel im Browser: Fäuste, Waffen und ein Finisher für jeden Rapper.",
+    descriptionEn: "Underground rappers as a brawler and shooter in the browser: fists, weapons and a finisher for every rapper.",
     videos: [],
     added: "2026-12-15"
   },
@@ -399,6 +424,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Einer Qualle durch ein lebendiges Riff folgen: Korallengärten, Kelpwälder und Tiere, die wachsen, jagen und Gefahren meiden. Bis hinunter zur einzelnen Schuppe und zum schlagenden Herzen.",
+    descriptionEn: "Follow a jellyfish through a living reef: coral gardens, kelp forests and animals that grow, hunt and avoid danger. All the way down to a single scale and a beating heart.",
     videos: [],
     added: "2026-12-15"
   },
@@ -411,6 +437,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Eine der 16 Pariser Métro-Linien selbst steuern – vom Führerstand aus über das Liniennetz der Stadt.",
+    descriptionEn: "Drive one of Paris's 16 Métro lines yourself — from the driver's cab across the city's transit network.",
     videos: [],
     added: "2026-12-15"
   },
@@ -423,6 +450,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Spiegel drehen und Sonnenlicht zu jeder Lotusblüte leiten – ein stilles Lichträtsel.",
+    descriptionEn: "Turn mirrors and guide sunlight to every lotus blossom — a quiet light puzzle.",
     videos: [],
     added: "2026-12-15"
   },
@@ -435,6 +463,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Prozedurale Weltraum-Erkundung mit Planeten, auf denen man tatsächlich landen kann.",
+    descriptionEn: "Procedural space exploration with planets you can actually land on.",
     videos: [],
     added: "2026-12-15"
   },
@@ -447,6 +476,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Segelspiel über wilde Meere: von Leuchtturm zu Leuchtturm, gegen Wind und Wellen.",
+    descriptionEn: "Sailing game across wild seas: from lighthouse to lighthouse, against wind and waves.",
     videos: [],
     added: "2026-12-15"
   },
@@ -459,6 +489,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "3D-Kaffee-Lieferdienst auf einer kleinen, runden Welt.",
+    descriptionEn: "3D coffee delivery service on a tiny round world.",
     videos: [],
     added: "2026-12-15"
   },
@@ -471,6 +502,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Minimalistisches 3D-Browserspiel: durchscheinende Objekte ausbalancieren und einen Turm in die Höhe stapeln.",
+    descriptionEn: "Minimalist 3D browser game: balance translucent objects and stack a tower into the sky.",
     videos: [],
     added: "2026-12-15"
   },
@@ -483,6 +515,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Kleine lebendige Stadt: Viertel wachsen, Bewohner pendeln zur Arbeit, abends gehen warme Lichter an.",
+    descriptionEn: "A small living town: districts grow, residents commute to work, warm lights come on in the evening.",
     videos: [],
     added: "2026-12-15"
   },
@@ -495,6 +528,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Prozeduraler Dungeon-Crawler, dessen Kämpfe von reagierendem Wasser geformt werden.",
+    descriptionEn: "A procedural dungeon crawler whose combat is shaped by responsive water.",
     videos: [],
     added: "2026-12-15"
   },
@@ -507,6 +541,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Eine Murmelbahn setzt eine mechanische Kettenreaktion in Gang – zusehen und staunen.",
+    descriptionEn: "A marble run sets off a mechanical chain reaction — watch and marvel.",
     videos: [],
     added: "2026-12-15"
   },
@@ -519,6 +554,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Paris zu Fuß oder mit dem Auto erkunden, vom Boulevard bis zur Seitenstraße.",
+    descriptionEn: "Explore Paris on foot or by car, from the boulevard to the side street.",
     videos: [],
     added: "2026-12-15"
   },
@@ -531,6 +567,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Eine 3D-Rekonstruktion von Notre-Dame zum freien Erkunden.",
+    descriptionEn: "A 3D reconstruction of Notre-Dame to explore freely.",
     videos: [],
     added: "2026-12-15"
   },
@@ -543,6 +580,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Derselbe Wald in drei verschiedenen Welten – ein Spaziergang durch Varianten.",
+    descriptionEn: "The same forest in three different worlds — a walk through variations.",
     videos: [],
     added: "2026-12-15"
   },
@@ -555,6 +593,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Ein Museum für Licht und Materialien zum Erkunden.",
+    descriptionEn: "A museum of light and materials to explore.",
     videos: [],
     added: "2026-12-15"
   },
@@ -567,6 +606,7 @@ window.GAMES = [
     models: ["GPT Astra 6.2"],
     code: "",
     description: "Sechs 3D-Plüschkämpfer treten gegeneinander an – niedlich, aber hart im Nehmen.",
+    descriptionEn: "Six 3D plush fighters face off — cute, but tough.",
     videos: [],
     added: "2026-12-15"
   },
@@ -579,6 +619,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "3D-Spielzeugauto-Zeitfahren in Miniaturwerkstätten.",
+    descriptionEn: "3D toy car time trials in miniature workshops.",
     videos: [],
     added: "2026-12-15"
   },
@@ -591,6 +632,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Prozedurale Unterwasserszene mit biolumineszierendem Leben.",
+    descriptionEn: "Procedural underwater scene with bioluminescent life.",
     videos: [],
     added: "2026-12-15"
   },
@@ -603,6 +645,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Interaktive 3D-Szene eines sich verwandelnden mechanischen Observatoriums.",
+    descriptionEn: "Interactive 3D scene of a transforming mechanical observatory.",
     videos: [],
     added: "2026-12-15"
   },
@@ -615,6 +658,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Leuchtender Querschnitt einer lebenden Zelle im Molekülmaßstab.",
+    descriptionEn: "Luminous cross-section of a living cell at molecular scale.",
     videos: [],
     added: "2026-12-15"
   },
@@ -627,6 +671,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "3D-Wissenschaftsmuseum mit fünf interaktiven Exponaten.",
+    descriptionEn: "3D science museum with five interactive exhibits.",
     videos: [],
     added: "2026-12-15"
   },
@@ -639,6 +684,7 @@ window.GAMES = [
     models: ["GPT-6"],
     code: "",
     description: "Tropische Insel mit lebendigem Riff und rollenden Wellen.",
+    descriptionEn: "Tropical island with a living reef and rolling waves.",
     videos: [],
     added: "2026-12-15"
   },
@@ -651,6 +697,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Sternbilder aus einem begrenzten Deck benannter Sterne bauen und die Nacht erhellen.",
+    descriptionEn: "Build constellations from a limited deck of named stars and light up the night.",
     videos: [],
     added: "2026-12-15"
   },
@@ -663,6 +710,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Farbige Plattform-Arena: animierte Haustiere sammeln Tokens, wachsen und rempeln ihre Rivalen an.",
+    descriptionEn: "Colorful platform arena: animated pets collect tokens, grow and bump their rivals.",
     videos: [],
     added: "2026-12-15"
   },
@@ -675,6 +723,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "First-Person-Erkundung eines endlosen Labyrinths nach dem Vorbild der Backrooms.",
+    descriptionEn: "First-person exploration of an endless labyrinth inspired by the Backrooms.",
     videos: [],
     added: "2026-12-15"
   },
@@ -687,6 +736,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Beständiges Retro-Action-RPG mit prozeduralen Welten, Klassen, Bossen und gemeinsamen Ranglisten.",
+    descriptionEn: "Persistent retro action RPG with procedural worlds, classes, bosses and shared leaderboards.",
     videos: [],
     added: "2026-12-15"
   },
@@ -699,6 +749,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Miniatur-Achterbahn mit acht Strecken und direkter Steuerung.",
+    descriptionEn: "Miniature roller coaster with eight tracks and direct controls.",
     videos: [],
     added: "2026-12-15"
   },
@@ -711,6 +762,7 @@ window.GAMES = [
     models: ["GPT-5.6"],
     code: "",
     description: "Papierflieger-Flugspiel im Browser: Gleiten, Kippen und Landen in 3D.",
+    descriptionEn: "Paper airplane flying game in the browser: glide, tilt and land in 3D.",
     videos: [],
     added: "2026-12-15"
   },
@@ -723,6 +775,7 @@ window.GAMES = [
     models: ["GPT-5.5"],
     code: "",
     description: "Kosmisches Logikrätsel um Umlaufbahnen und Rotation.",
+    descriptionEn: "Cosmic logic puzzle about orbits and rotation.",
     videos: [],
     added: "2026-12-15"
   },
@@ -735,6 +788,7 @@ window.GAMES = [
     models: ["GPT-5.5"],
     code: "",
     description: "Side-Scrolling-Plattformspiel über Ziegeldächer.",
+    descriptionEn: "Side-scrolling platformer across brick rooftops.",
     videos: [],
     added: "2026-12-15"
   },
@@ -747,6 +801,7 @@ window.GAMES = [
     models: ["GPT-5.4"],
     code: "",
     description: "Browser-Demo, die GPT-5.4 in ein rundenbasiertes Rollenspiel verwandelt – mit spielbarer Kampfschleife und narrativen Entscheidungen.",
+    descriptionEn: "Browser demo that turns GPT-5.4 into a turn-based role-playing game — with a playable combat loop and narrative choices.",
     videos: [],
     added: "2026-12-15"
   },
@@ -759,6 +814,7 @@ window.GAMES = [
     models: ["GPT-5.5"],
     code: "",
     description: "Voxel-FPS im Cyberpunk-Look.",
+    descriptionEn: "Voxel FPS with a cyberpunk look.",
     videos: [],
     added: "2026-12-15"
   },
@@ -771,6 +827,7 @@ window.GAMES = [
     models: ["GPT-5.5"],
     code: "",
     description: "Isometrischer Freizeitpark-Builder als Minigame im Browser.",
+    descriptionEn: "Isometric theme park builder as a browser minigame.",
     videos: [],
     added: "2026-12-15"
   },
@@ -783,6 +840,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Speedboot-Rennen über 25 Etappen: flussabwärts rasen, Schwimmer retten und es mit Seeungeheuern aufnehmen – mit Kanone, Raketen und Boost.",
+    descriptionEn: "Speedboat racing across 25 stages: race downstream, rescue swimmers and take on sea monsters — with cannon, rockets and boost.",
     videos: [],
     added: "2026-12-15"
   },
@@ -795,6 +853,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Ein lebendiges Miniatur-Tal: Aus einem winzigen Fantasy-Dorf wird mit der Zeit ein Reich mit Geschichten. Bewohner treffen, Abenteurer begleiten und Felder segnen.",
+    descriptionEn: "A living miniature valley: a tiny fantasy village gradually grows into a realm full of stories. Meet residents, accompany adventurers and bless fields.",
     videos: [],
     added: "2026-12-15"
   },
@@ -807,6 +866,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Lebendiger 3D-Regenwald: Das Wetter von Nebel bis Monsun umschalten, dem Weg des T-Rex folgen und zwischen Licht, Regen und Sturm die Perspektive wechseln.",
+    descriptionEn: "Living 3D rainforest: switch the weather from mist to monsoon, follow the T-Rex's path and change perspective between light, rain and storm.",
     videos: [],
     added: "2026-12-15"
   },
@@ -819,6 +879,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Combat-Racing: Rennen mit Waffen, Nitro, Drift und Garage – steuerbar per Tastatur, Touch oder Gamepad.",
+    descriptionEn: "Combat racing: race with weapons, nitro, drift and a garage — playable with keyboard, touch or gamepad.",
     videos: [],
     added: "2026-12-15"
   },
@@ -831,6 +892,7 @@ window.GAMES = [
     models: ["ChatGPT"],
     code: "",
     description: "Ruhiger First-Person-Spaziergang durch ein japanisches Bauerndorf im Regen. Dem Bewässerungskanal folgen, auf den lokalen Zug warten und über die Reisterrassen zurückblicken – mit geführtem Rundgang und Fotomodus.",
+    descriptionEn: "A quiet first-person walk through a Japanese farming village in the rain. Follow the irrigation channel, wait for the local train and look back across the rice terraces — with a guided walk and photo mode.",
     videos: [],
     added: "2026-12-15"
   },
@@ -842,7 +904,8 @@ window.GAMES = [
     developer: { name: "wybaby168", socials: [] },
     models: [],
     code: "",
-    description: "稻风 · 阳菜子的夏日: Ein Sommer im ländlichen Japan – mit dem Rad über Feldwege fahren, Blumenfelder und das alte Haus erkunden, Kinderheitserinnerungen sammeln, Wetter und Tageszeit wechseln lassen.",
+    description: "稻风 · 阳菜子的夏日: Ein Sommer im ländlichen Japan – mit dem Rad über Feldwege fahren, Blumenfelder und das alte Haus erkunden, Kindheitserinnerungen sammeln, Wetter und Tageszeit wechseln lassen.",
+    descriptionEn: "稻风 · 阳菜子的夏日: A summer in rural Japan — ride a bike along field paths, explore flower fields and the old house, collect childhood memories, and switch weather and time of day.",
     videos: [],
     added: "2026-12-15"
   },
@@ -855,6 +918,7 @@ window.GAMES = [
     models: [],
     code: "https://github.com/lovisdotio/low-sun",
     description: "Mit einem seegrünen Coupé über vier offene Straßen und acht Crash-Kreuzungen: driften, lenken und die Rolle in der Luft kontrollieren. Läuft im Browser-Tab mit rohem WebGL2, ohne Engine (MIT-Lizenz).",
+    descriptionEn: "Take a sea-green coupé across four open roads and eight crash junctions: drift, steer and control your roll in mid-air. Runs in a browser tab with raw WebGL2, no engine (MIT license).",
     videos: [],
     added: "2026-12-15"
   },
@@ -867,6 +931,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Hubschrauber fliegen, den richtigen Moment zum Abwurf timen und im Heu hinter dem Pferd landen. Geht es daneben, ändert sich die Welt.",
+    descriptionEn: "Fly a helicopter, time your drop right and land in the hay behind the horse. Miss, and the world changes.",
     videos: [],
     added: "2026-12-15"
   },
@@ -879,6 +944,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "https://github.com/maxliebscher/WeedsJS",
     description: "Open-Source-Pflanzenlabor (MIT) für Three.js mit WebGPU- und WebGL-2-Unterstützung: prozedurales Gras, Nutzpflanzen, Weinreben, Wildblumen und Wald – 95 Arten, 23 Biome, 20 begehbare Habitate mit Wind, Wachstum, Licht, Schnitt und Ernte in Echtzeit.",
+    descriptionEn: "Open-source plant lab (MIT) for Three.js with WebGPU and WebGL 2 support: procedural grass, crops, grapevines, wildflowers and woodland — 95 species, 23 biomes, 20 explorable habitats with wind, growth, light, cutting and harvesting in real time.",
     videos: [],
     added: "2026-12-15"
   },
@@ -891,6 +957,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Drei Minuten, bis der letzte Zug die verlassene Station Admiralty in Hongkong verlässt: Finde den Schlüssel und schaff es zu Gleis 3. Etwas kann dich hören, wenn du rennst.",
+    descriptionEn: "Three minutes until the last train leaves Hong Kong's deserted Admiralty Station: find the key and make it to Platform 3. Something can hear you running.",
     videos: [],
     added: "2026-12-15"
   },
@@ -903,6 +970,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "First-Person-Horror in einem Kowlooner Wohnblock im Jahr 1994: Der Aufzug ist außer Betrieb, du steigst zwei Treppen hinauf – und das Schild sagt immer noch 14.",
+    descriptionEn: "First-person horror set in a Kowloon housing estate in 1994: the lift is out, you climb two flights of stairs — and the sign still says 14.",
     videos: [],
     added: "2026-12-15"
   },
@@ -915,6 +983,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Goldene-Stunde-Wiese: Zupf ein Stück von einer Wolke und es verdichtet sich zu einem Schaf. Mit Geräuschen – Schafe lassen sich am Desktop streicheln und zurück in die Wolken ploppen.",
+    descriptionEn: "Golden-hour meadow: pull a piece off a cloud and it condenses into a sheep. Now with sound — sheep can be petted on desktop and popped back into the clouds.",
     videos: [],
     added: "2026-12-15"
   },
@@ -927,6 +996,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Pong mit lebendiger Entladung: Du gegen die CPU, den Ball als zuckenden Blitz über das Netz treiben – mit Online-Räumen gegen Freunde und einer 9-Spiele-Serie.",
+    descriptionEn: "Pong with a living discharge: you against the CPU, drive the ball across the net like a crackling bolt — with online rooms against friends and a 9-game run.",
     videos: [],
     added: "2026-12-15"
   },
@@ -939,6 +1009,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "3D-Aquariumsimulation: In neun Weltregionen an 46 Gewässern von Amazonas-Felsbänken bis zu japanischen Bergbächen mit Kescher und Schwimmer über 100 Süßwasserfischarten sammeln, im eigenen Becken pflegen und züchten – inklusive Wasserqualität, Verträglichkeit und Fütterung.",
+    descriptionEn: "3D aquarium simulation: collect over 100 freshwater fish species with a net and float across nine world regions and 46 waters, from Amazon rock shelves to Japanese mountain streams, then care for and breed them in your own tank — including water quality, compatibility and feeding.",
     videos: [],
     added: "2026-12-15"
   },
@@ -951,6 +1022,7 @@ window.GAMES = [
     models: [],
     code: "https://github.com/pradeepXkapoor/above-the-forgotten-kingdom",
     description: "Drachenflugspiel für Windows 11: Von einer Klippe über dem Tal fliegst du auf der Reedcrown durch Ahornwälder bis in die Wolken, suchst sechs Windglocken in eigenem Tempo oder folgst einem 43-Sekunden-Führungsritt. Portables ZIP samt C#-Quelle.",
+    descriptionEn: "Dragon flight game for Windows 11: from a cliff above the valley, fly the Reedcrown through maple woods and up into the clouds, find six wind bells at your own pace or follow a 43-second guided ride. Portable ZIP including C# source.",
     videos: [],
     added: "2026-12-15"
   },
@@ -963,6 +1035,7 @@ window.GAMES = [
     models: [],
     code: "",
     description: "Drei Leben. Schwimm so weit du kannst durch Meereshöhlen und eine sturmgepeitschte Werft, spring durch Ringe und weich Barrieren aus. Schick einem Freund deine Route und finde heraus, wer weiter kommt.",
+    descriptionEn: "Three lives. Swim as far as you can through sea caves and a storm-battered shipyard, jump through rings and dodge barriers. Send a friend your route and see who gets farther.",
     videos: [],
     added: "2026-12-15"
   },
@@ -975,6 +1048,7 @@ window.GAMES = [
     models: ["GPT Astra 6.3"],
     code: "",
     description: "Fahr einen Ford Mustang GT-R über den Akari Expressway: einsteigen, Motor starten, auf die Autobahn auffahren und mit N₂O und Drift durch den Nachtverkehr. Ultrarealistisches 3D-Fahrspiel mit Three.js, komplett in einer einzigen 26-MB-HTML-Datei.",
+    descriptionEn: "Drive a Ford Mustang GT-R along the Akari Expressway: get in, start the engine, merge onto the highway and weave through night traffic with N₂O and drift. Ultra-realistic 3D driving game built with Three.js, all in a single 26 MB HTML file.",
     videos: [],
     added: "2026-12-15"
   }

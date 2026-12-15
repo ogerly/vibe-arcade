@@ -1,7 +1,7 @@
 # WH-004 — ARCH — Lokaler Dev-Server, Autosave & Wrangler
 
 - **Status:** Entwurf — Abnahme offen
-- **Stand:** 2026-12-14
+- **Stand:** 2026-12-15
 - **Gültig für:** `tools/dev-server.mjs`, `tools/build.mjs`, `wrangler.toml`,
   `package.json`, `.assetsignore`, Schreibpfad in `index.html`
 
@@ -9,30 +9,33 @@
 
 Zwei Betriebsmodi mit klarer Trennung:
 
-| Modus | Erkennung | Schreiben | Hinweis |
+| Modus | Erkennung | Schreiben | Oberfläche |
 |---|---|---|---|
-| **Lokal** | `location.hostname` ∈ localhost/127.0.0.1/::1 | `localStorage` **+** `games.js` (Autosave) | grüner Balken „Lokaler Modus" |
-| **Datei** | `file://` | nur `localStorage` | „Autosave aus – `npm run dev`" |
-| **Live** | alles andere (Cloudflare) | nur `localStorage` | gelber Balken + Issue-/X-Link |
+| **Lokal (Dev-Server)** | Meta `dev` + Host localhost/127.0.0.1 | `localStorage` **+** `games.js` (Autosave) | Deutsch, Aufnahme-UI/Formular aktiv, Status `#saveStatus` |
+| **Datei** | `file://` oder statischer Server ohne API | nur `localStorage` | Deutsch, Aufnahme-UI aktiv, Export als Rückfall |
+| **Live (Cloudflare)** | Meta `prod` (Build) | kein Schreiben, `localStorage` ignoriert | Englisch als Standard (DE/EN-Umschalter), nur `games.js` lesen, keine lokalen Werkzeuge |
 
-## Schreibpfad (Autosave)
+## Schreibpfad (Autosave, nur lokal)
 
 ```
 Formular-Submit / Löschen / Import
-        └─ persist()
-             ├─ save()            → localStorage['vibearcade.v1']
-             └─ queueWrite()      → 350 ms Debounce
+        └─ save()
+             ├─ localStorage['vibearcade.v1']
+             └─ 350 ms Debounce
                    └─ PUT /api/games  (JSON-Array)
                          └─ validateGames() → games.js.tmp → rename(games.js)
+             └─ pagehide: keepalive-PUT, falls noch nicht gespeichert
 ```
 
 - **Atomar:** Schreiben in `games.js.tmp`, danach `rename` — nie eine halbe Datei.
 - **Validierung serverseitig:** Array von Objekten, `name` nicht leer,
   `url` beginnt mit `http(s)://`. Ungültig → HTTP 400, Datei bleibt unverändert.
-- **Statusanzeige:** `#sync` im Modus-Balken (`speichert…` / `gespeichert ✓` /
-  Fehlertext). Fehlerfall ist typisch: kein Dev-Server (`python -m http.server`).
+- **Statusanzeige:** `#saveStatus` im Footer (lokal), z. B. `In games.js gespeichert`
+  bzw. Fehlerhinweis mit Verweis auf Export.
 - **Kein automatisches Committen:** Autosave schreibt nur die Datei; Versionierung
   bleibt ein bewusster `git commit`.
+- **Datenfelder:** `description` (Deutsch) und `descriptionEn` (Englisch) werden
+  mitgespeichert.
 
 ## Dev-Server (`tools/dev-server.mjs`)
 
@@ -49,7 +52,8 @@ Formular-Submit / Löschen / Import
 ## Build & Deployment (`tools/build.mjs`, `wrangler.toml`)
 
 - `npm run build` löscht `dist/` und kopiert **ausschließlich** `index.html`,
-  `games.js` und `public/` hinein (Whitelist im Script, Pflichtdateien werden geprüft).
+  `i18n.js`, `games.js` und `public/` hinein (Whitelist im Script, Pflichtdateien
+  werden geprüft).
 - Anschließend werden alle Bilder aus `public/images/` per `sharp` auf 600×600 px
   zugeschnitten und als WebP (Qualität 82) nach `dist/public/images/{id}.webp`
   geschrieben; die Originale werden aus `dist/` entfernt und bleiben im Repo.
@@ -60,16 +64,21 @@ Formular-Submit / Löschen / Import
 - **Sicherheitsprinzip:** Es wird nie der Repo-Root als Assets-Verzeichnis
   verwendet. `.env`, `WORKING/`, `tools/` sind damit strukturell ausgeschlossen.
   `.assetsignore` bleibt als zweite Absicherung bestehen.
-- Verifiziert: `wrangler deploy --dry-run` liest **2 Dateien** aus `dist/`.
 
-## Live-Hinweis in der UI
+## Live-Verhalten
 
-Außerhalb von localhost/`file://` erscheint ein Balken mit:
-- Hinweis, dass Änderungen nur im Browser bleiben,
-- Link zum GitHub-Issue-Formular,
-- Link zu X (`https://x.com/online_dem51647`).
-
-Nach dem Speichern im Live-Modus erscheint zusätzlich ein Toast.
+- Build setzt `<meta name="vibe-arcade-mode" content="prod">`.
+- Ein Head-Skript setzt `html.prod`; CSS blendet `.local-only` sofort aus.
+- Beim Start entfernt `index.html` alle `.local-only`-Elemente (Button
+  „Spiel aufnehmen", Formular-Modal, Edit-Button, Export/Import/Reset,
+  Statusanzeige). `openForm()` ist im Prod-Modus zusätzlich gesperrt.
+- `load()` liefert im Prod-Modus immer `seed()` aus `games.js`; `save()` schreibt
+  nicht.
+- X-Hinweise bleiben sichtbar: Banner, Footer und Header-Follow-Button mit
+  X-DM, `#vibearcade` und Profil.
+- Sprache: Englisch als Standard, Umschalter DE/EN (Auswahl in
+  `localStorage['vibearcade.lang']`); Beschreibungen aus `descriptionEn` mit
+  Fallback auf `description`.
 
 ## Bewusste Grenzen
 

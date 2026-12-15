@@ -75,11 +75,13 @@ GitHub-Issue oder direkt vorgegeben.
      models: ["ChatGPT"],               // Array, darf leer sein
      code: "",
      description: "Deutsch, ohne Gendern.",
+     descriptionEn: "English, concise.",  // optional, für die öffentliche Seite
      videos: [],
      added: "2026-12-15"                // YYYY-MM-DD
    }
    ```
-5. **Prüfen** (Datei muss ohne Fehler laden; IDs/URLs eindeutig):
+5. **Prüfen** (Datei muss ohne Fehler laden; IDs/URLs eindeutig; möglichst
+   `descriptionEn` mitpflegen):
 
    ```bash
    node -e "global.window={};require('./games.js');const g=window.GAMES;console.log(g.length,new Set(g.map(x=>x.id)).size,new Set(g.map(x=>x.url)).size)"

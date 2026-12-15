@@ -1,8 +1,8 @@
 # WH-002 — SPEC — Datenmodell `games.js`
 
 - **Status:** abgenommen (2026-12-14)
-- **Stand:** 2026-12-14 (überarbeitet)
-- **Gültig für:** `games.js`, `index.html` (`normalize`, Formular, Export/Import)
+- **Stand:** 2026-12-15 (überarbeitet)
+- **Gültig für:** `games.js`, `index.html` (`normalize`, Formular, Export/Import), `i18n.js`
 
 ## Struktur
 
@@ -19,8 +19,9 @@ Beim Laden wird `normalize()` auf jeden Datensatz angewandt; Datensätze ohne
 
 `index.html` wird vom Maintainer **von Hand** bearbeitet (Code/UI) — nicht
 generiert. Die Whitepaper beschreiben den Stand nach diesen manuellen Änderungen
-(verifiziert am 2026-12-14). Spieldaten werden in `games.js` geführt; die
-UI-Pflege läuft über `localStorage` + Export.
+(verifiziert am 2026-12-15). Spieldaten werden in `games.js` geführt. Lokal
+schreibt der Dev-Server Änderungen per Autosave direkt in `games.js` (Fallback:
+Export). Die veröffentlichte Seite ist read-only und liest nur `games.js`.
 
 ## Datensatz-Schema (verifiziert gegen `normalize()`)
 
@@ -34,7 +35,8 @@ UI-Pflege läuft über `localStorage` + Export.
 | `developer.socials` | `string[]` | nein | `safeUrl`-gefiltert; Host wird gelabelt (`socLabel`) |
 | `models` | `string[]` **oder** Komma-String | nein | wie `genre`; leer → UI „Unbekannt" |
 | `code` | http(s)-URL | nein | `safeUrl` |
-| `description` | string | nein | getrimmt; Formular `maxlength=1500` (keine Kürzung in `normalize`) |
+| `description` | string | nein | deutsche Beschreibung; getrimmt; Formular `maxlength=1500` (keine Kürzung in `normalize`) |
+| `descriptionEn` | string | nein | englische Beschreibung (öffentliche Seite); Fallback auf `description` |
 | `videos` | `string[]` | nein | `safeUrl`; YouTube-Erkennung via `ytId` (`youtu.be`, `/watch?v=`, `/shorts|embed|live/`) |
 | `added` | `YYYY-MM-DD` | nein | ungültiges/fehlendes Format → **heutiges Datum** (`today()`) |
 
@@ -43,24 +45,26 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Persistenz & Vorrang
 
-- `localStorage`-Key: `vibearcade.v1`.
-- `load()`: ist der Key vorhanden und ein Array → daraus; sonst `seed()` aus `window.GAMES`.
-- `save()`: schreibt `games` als JSON in `localStorage`.
-- **Browser-Stand hat Vorrang** vor `games.js`, bis „Auf games.js zurücksetzen"
-  (entfernt nur den Key) gedrückt wird.
-- **Lokal (Dev-Server):** `persist()` schreibt zusätzlich per `PUT /api/games`
-  nach `games.js` (siehe WH-004) — die Datei bleibt dann automatisch aktuell.
-- **Live:** es wird nur `localStorage` geschrieben; dauerhafte Aufnahme läuft
-  über GitHub-Issue oder X (siehe WH-004).
-- **Auto-Merge:** Beim Laden wird die Signatur von `games.js` (id+url) mit
-  `localStorage['vibearcade.seed']` verglichen. Ändert sie sich, werden **neue**
-  Datensätze aus `games.js` ergänzt (per `url` dedupliziert), lokale Einträge
-  bleiben erhalten; lokale Löschungen können dadurch wieder auftauchen. „Reset"
-  setzt die Signatur neu.
+- `localStorage`-Key: `vibearcade.v1`; Sprachwahl: `vibearcade.lang`.
+- **Live (`PROD`, Build):** `load()` liefert immer `seed()` aus `window.GAMES`
+  (kein `localStorage`-Lesen/Schreiben), lokale Werkzeuge/Formular werden nicht
+  gerendert.
+- **Lokal (Dev):** `load()`: ist der Key vorhanden und ein Array → daraus; sonst
+  `seed()` aus `window.GAMES`.
+- **Lokal (Dev-Server):** `save()` schreibt `localStorage` und zusätzlich per
+  debouncedem `PUT /api/games` (350 ms) nach `games.js` (siehe WH-004), plus
+  `pagehide`-Flush mit `keepalive`. Status im Footer (`#saveStatus`).
+- **Lokal (file:// oder python http.server):** nur `localStorage`; keine
+  automatische Dateischreibung → Export verwenden.
+- **Auto-Merge (nur Dev):** Beim Laden wird die Signatur von `games.js` (id+url)
+  mit `localStorage['vibearcade.seed']` verglichen. Ändert sie sich, werden
+  **neue** Datensätze aus `games.js` ergänzt (per `url` dedupliziert), lokale
+  Einträge bleiben erhalten; lokale Löschungen können dadurch wieder auftauchen.
+  „Reset" setzt die Signatur neu.
 
 ## Export / Import (verifiziert)
 
-- **Export** erzeugt Datei `games.js`:
+- **Export** erzeugt Datei `games.js` (Kopfkommentar sprachabhängig, de/en):
   ```
   // Vibe Arcade – exportiert am YYYY-MM-DD
   // Diese Datei als games.js ins Projekt legen und committen.
@@ -101,13 +105,17 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Abgeleitete UI-Semantik
 
-- `genre` leer → „Unsortiert"; `models` leer → „Unbekannt";
-  `developer.name` leer → „Unbekannt".
+- `genre` leer → „Unsortiert" / „Unsorted"; `models` leer → „Unbekannt" /
+  „Unknown"; `developer.name` leer → „Unbekannt" / „Unknown".
+- UI-Texte über `i18n.js` (`de`/`en`); Standard: `en` im Produktions-Build,
+  `de` lokal. `descriptionEn` wird auf der englischen Seite verwendet, sonst
+  Fallback auf `description`.
 - `added` steuert „Neu"-Badge (< 7 Tage, `isNew`) und Monatsfilter/-sortierung.
 - Emoji je Karte aus Genre-Keywords (`emojiFor`, z. B. „puzzle" → 🧩), sonst 🎮.
 
 ## Herkunft der Daten (3 Wege)
 
-1. UI-Modal → `localStorage` → Export → `games.js` (Hauptweg)
+1. UI-Modal (lokal) → Autosave in `games.js` (Hauptweg); ohne Dev-Server
+   `localStorage` → Export → `games.js`
 2. GitHub-Issue „Spiel einreichen" → manuelle Übernahme durch Maintainer
-3. Manuelle Bearbeitung von `games.js` → danach „Auf games.js zurücksetzen"
+3. Manuelle Bearbeitung von `games.js` → danach ggf. „Auf games.js zurücksetzen"

@@ -20,7 +20,7 @@ const THUMB_QUALITY = 82;
 const IMAGE_EXT = new Set(['.png', '.jpg', '.jpeg', '.webp']);
 
 // Whitelist: nur diese Einträge werden ausgeliefert.
-const ENTRIES = ['index.html', 'games.js', 'public'];
+const ENTRIES = ['index.html', 'i18n.js', 'games.js', 'public'];
 
 await rm(OUT, { recursive: true, force: true });
 await mkdir(OUT, { recursive: true });
@@ -31,7 +31,7 @@ for (const name of ENTRIES) {
   await cp(src, join(OUT, name), { recursive: true });
 }
 
-// Veröffentlichung: Formular sperren (Aufnehmen/Bearbeiten nur lokal).
+// Veröffentlichung: Modus auf prod setzen (lokale Werkzeuge/Formular nur lokal).
 const indexPath = join(OUT, 'index.html');
 const html = await readFile(indexPath, 'utf8');
 const builtHtml = html.replace(

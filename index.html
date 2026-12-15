@@ -6,8 +6,10 @@
 <title>Vibe Arcade – Sammlung KI-gebauter Spiele</title>
 <meta name="vibe-arcade-mode" content="dev">
 <meta name="description" content="Eine verspielte Sammlung von Spielen, die mit KI gebaut wurden. Filtern, spielen, einreichen.">
+<script>if(document.querySelector('meta[name="vibe-arcade-mode"]')?.content==='prod')document.documentElement.classList.add('prod');</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%95%B9%EF%B8%8F%3C/text%3E%3C/svg%3E">
 <style>
+html.prod .local-only{display:none!important}
 :root{
   --bg:#0b0b1a; --ink:#f4f3ff; --mut:#a9a6d6;
   --pink:#ff3d9a; --cyan:#22e6ff; --yel:#ffd23f; --lime:#7dff6b; --vio:#8b5cff;
@@ -39,6 +41,8 @@ button,select,input,textarea{font:inherit;color:inherit}
 .brand p{margin:.5rem 0 0;color:var(--mut);max-width:34ch}
 @keyframes slide{to{background-position:300% 0}}
 .hero-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.lang-select{background:rgba(255,255,255,.08);border:1px solid var(--line);border-radius:999px;padding:.5em .8em;font-weight:800;cursor:pointer}
+.lang-select option{background:#14122f}
 
 /* ---------- X / Spiele einreichen ---------- */
 .btn.xbtn{background:#0b0b16;color:#fff;
@@ -159,16 +163,6 @@ form input,form textarea{
 }
 form textarea{min-height:84px;resize:vertical}
 form .full{grid-column:1/-1}
-.prod-hint{display:flex;flex-direction:column;gap:10px;margin:2px 0 18px;padding:14px 16px;border-radius:14px;
-  background:linear-gradient(120deg,rgba(255,61,154,.18),rgba(34,230,255,.12));
-  border:1px solid var(--line)}
-.prod-hint[hidden]{display:none}
-.prod-hint strong{font-size:1rem;letter-spacing:.02em}
-.prod-hint p{margin:0;color:var(--mut);font-size:.92rem;line-height:1.5}
-.prod-hint b{color:var(--cyan)}
-.prod-hint a{color:var(--ink);font-weight:800;text-decoration:underline;text-decoration-color:var(--cyan);text-underline-offset:3px}
-.prod-hint .prod-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
-form :disabled{opacity:.55;cursor:not-allowed}
 .form-actions{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:6px}
 .form-actions .spacer{margin-right:auto}
 @media (max-width:620px){form .row{grid-template-columns:1fr}}
@@ -195,6 +189,7 @@ footer .foot-social{display:flex;flex-direction:column;gap:12px;align-items:flex
 footer .foot-social .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 footer .foot-note{margin:0;line-height:1.5}
 footer .foot-note b{color:var(--cyan);font-weight:900}
+.save-status{color:var(--cyan);font-size:.82rem}
 footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1px dashed var(--line)}
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);opacity:0;z-index:50;pointer-events:none;
   background:var(--ink);color:#150f33;font-weight:800;padding:.6em 1.2em;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.5);
@@ -211,47 +206,51 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
   <header class="hero">
     <div class="brand">
       <h1>VIBE<br>ARCADE</h1>
-      <p>Sammlung von Spielen, die mit KI gebaut wurden. Klick dich durch, spiel sie an.</p>
+      <p data-i18n="heroTagline">Sammlung von Spielen, die mit KI gebaut wurden. Klick dich durch, spiel sie an.</p>
     </div>
     <div class="hero-actions">
-      <a class="btn xbtn" href="https://x.com/online_dem51647" target="_blank" rel="noopener" title="Vibe Arcade auf X folgen">
+      <a class="btn xbtn" href="https://x.com/online_dem51647" target="_blank" rel="noopener" title="Vibe Arcade auf X folgen" data-i18n-title="followTitle">
         <svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
         @online_dem51647
       </a>
-      <button class="btn" id="addBtn" type="button">＋ Spiel aufnehmen</button>
+      <select class="lang-select" id="langSel" aria-label="Sprache" data-i18n-aria-label="langLabel">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+      </select>
+      <button class="btn local-only" id="addBtn" type="button" data-i18n="addGame">＋ Spiel aufnehmen</button>
     </div>
   </header>
 
-  <section class="submit-bar" aria-label="Spiel einreichen">
+  <section class="submit-bar" aria-label="Spiel einreichen" data-i18n-aria-label="submitAria">
     <div class="submit-copy">
-      <strong>Dein Spiel fehlt? Schick es uns.</strong>
-      <span>Link zum Spiel per <b>DM</b> an <a href="https://x.com/online_dem51647" target="_blank" rel="noopener">@online_dem51647</a> oder als Post mit <b>#vibearcade</b> — wir schauen es uns an und nehmen es in die Sammlung auf.</span>
+      <strong data-i18n="submitTitle">Dein Spiel fehlt? Schick es uns.</strong>
+      <span data-i18n-html="submitText">Link zum Spiel per <b>DM</b> an <a href="https://x.com/online_dem51647" target="_blank" rel="noopener">@online_dem51647</a> oder als Post mit <b>#vibearcade</b> — wir schauen es uns an und nehmen es in die Sammlung auf.</span>
     </div>
     <div class="submit-actions">
       <a class="btn" href="https://x.com/messages" target="_blank" rel="noopener">
         <svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-        DM senden
+        <span data-i18n="dmSend">DM senden</span>
       </a>
-      <a class="btn cyan" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener">Mit #vibearcade posten</a>
+      <a class="btn cyan" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener" data-i18n="postWith">Mit #vibearcade posten</a>
     </div>
   </section>
 
-  <section class="filters" aria-label="Filter">
-    <label class="sr" for="fq">Suche</label>
-    <input type="search" id="fq" placeholder="Suchen… (Taste /)" autocomplete="off">
-    <select id="fgenre" aria-label="Genre"></select>
-    <select id="fmodel" aria-label="KI-Modell"></select>
-    <select id="fdev" aria-label="Entwickler"></select>
-    <select id="fmonth" aria-label="Aufnahme"></select>
-    <label class="toggle"><input type="checkbox" id="fcode"> Mit Code</label>
-    <label class="toggle"><input type="checkbox" id="fvideo"> Mit Video</label>
-    <select id="fsort" aria-label="Sortierung">
-      <option value="new">Neueste zuerst</option>
-      <option value="old">Älteste zuerst</option>
-      <option value="az">Name A–Z</option>
-      <option value="dev">Entwickler A–Z</option>
+  <section class="filters" aria-label="Filter" data-i18n-aria-label="filtersAria">
+    <label class="sr" for="fq" data-i18n="searchLabel">Suche</label>
+    <input type="search" id="fq" placeholder="Suchen… (Taste /)" autocomplete="off" data-i18n-placeholder="searchPlaceholder">
+    <select id="fgenre" aria-label="Genre" data-i18n-aria-label="genreAria"></select>
+    <select id="fmodel" aria-label="KI-Modell" data-i18n-aria-label="modelAria"></select>
+    <select id="fdev" aria-label="Entwickler" data-i18n-aria-label="devAria"></select>
+    <select id="fmonth" aria-label="Aufnahme" data-i18n-aria-label="monthAria"></select>
+    <label class="toggle"><input type="checkbox" id="fcode"> <span data-i18n="withCode">Mit Code</span></label>
+    <label class="toggle"><input type="checkbox" id="fvideo"> <span data-i18n="withVideo">Mit Video</span></label>
+    <select id="fsort" aria-label="Sortierung" data-i18n-aria-label="sortAria">
+      <option value="new" data-i18n="sortNew">Neueste zuerst</option>
+      <option value="old" data-i18n="sortOld">Älteste zuerst</option>
+      <option value="az" data-i18n="sortAz">Name A–Z</option>
+      <option value="dev" data-i18n="sortDev">Entwickler A–Z</option>
     </select>
-    <button class="btn ghost small" id="freset" type="button">Zurücksetzen</button>
+    <button class="btn ghost small" id="freset" type="button" data-i18n="resetFilters">Zurücksetzen</button>
     <span class="count" id="count" aria-live="polite"></span>
   </section>
 
@@ -264,85 +263,73 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
           <svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
           @online_dem51647
         </a>
-        <a class="btn ghost small" href="https://x.com/messages" target="_blank" rel="noopener">DM senden</a>
-        <a class="btn ghost small" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener">#vibearcade posten</a>
+        <a class="btn ghost small" href="https://x.com/messages" target="_blank" rel="noopener" data-i18n="dmSend">DM senden</a>
+        <a class="btn ghost small" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener" data-i18n="postWith">Mit #vibearcade posten</a>
       </div>
-      <p class="foot-note">Du hast ein Spiel gebaut? <b>Schick den Link per DM</b> oder poste ihn mit <b>#vibearcade</b> — wir nehmen es in die Sammlung auf.</p>
+      <p class="foot-note" data-i18n-html="footNote">Du hast ein Spiel gebaut? <b>Schick den Link per DM</b> oder poste ihn mit <b>#vibearcade</b> — wir nehmen es in die Sammlung auf.</p>
     </div>
-    <span>Vibe Arcade · Daten liegen in <code>games.js</code>, Änderungen im Browser werden lokal gemerkt.</span>
-    <div class="tools">
-      <button class="btn ghost small" id="exportBtn" type="button">⬇ Export games.js</button>
-      <button class="btn ghost small" id="importBtn" type="button">⬆ Import</button>
-      <button class="btn ghost small" id="resetBtn" type="button">↺ Auf games.js zurücksetzen</button>
+    <span data-i18n-html="footerInfo">Vibe Arcade · Daten liegen in <code>games.js</code>.</span>
+    <span class="save-status local-only" id="saveStatus" aria-live="polite"></span>
+    <div class="tools local-only" id="tools">
+      <button class="btn ghost small" id="exportBtn" type="button" data-i18n="exportBtn">⬇ Export games.js</button>
+      <button class="btn ghost small" id="importBtn" type="button" data-i18n="importBtn">⬆ Import</button>
+      <button class="btn ghost small" id="resetBtn" type="button" data-i18n="resetBtn">↺ Auf games.js zurücksetzen</button>
       <input type="file" id="importFile" accept=".js,.json,application/json" hidden>
     </div>
   </footer>
 </div>
 
-<!-- Modal: Spiel aufnehmen / bearbeiten -->
-<dialog id="formDlg" aria-labelledby="formTitle">
+<!-- Modal: Spiel aufnehmen / bearbeiten (nur lokal) -->
+<dialog id="formDlg" class="local-only" aria-labelledby="formTitle">
   <div class="dlg-head">
-    <h2 id="formTitle">Neues Spiel aufnehmen</h2>
-    <button class="x" type="button" data-close aria-label="Schließen">✕</button>
+    <h2 id="formTitle" data-i18n="formNewTitle">Neues Spiel aufnehmen</h2>
+    <button class="x" type="button" data-close aria-label="Schließen" data-i18n-aria-label="closeAria">✕</button>
   </div>
   <form class="dlg-body" id="form" method="dialog" novalidate>
-    <div class="prod-hint" id="prodHint" hidden>
-      <strong>Nur lokal verfügbar</strong>
-      <p>Diese Seite ist die <b>veröffentlichte Version</b>. Spiele aufnehmen,
-      bearbeiten oder löschen geht nur lokal auf deinem Rechner. Schick uns dein
-      Spiel stattdessen per <b>X-DM</b> an
-      <a href="https://x.com/online_dem51647" target="_blank" rel="noopener">@online_dem51647</a>
-      oder poste den Link mit <b>#vibearcade</b>.</p>
-      <div class="prod-actions">
-        <a class="btn small" href="https://x.com/messages" target="_blank" rel="noopener">
-          <svg class="xlogo" viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
-          DM senden
-        </a>
-        <a class="btn cyan small" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener">#vibearcade posten</a>
-        <a class="btn ghost small" href="https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml" target="_blank" rel="noopener">GitHub-Issue</a>
-      </div>
-    </div>
     <input type="hidden" id="gid">
     <div class="row">
-      <label>Name des Spiels *
-        <input id="gname" required maxlength="80" placeholder="z. B. Breakwater">
+      <label><span data-i18n="formName">Name des Spiels *</span>
+        <input id="gname" required maxlength="80" placeholder="z. B. Breakwater" data-i18n-placeholder="formNamePh">
       </label>
-      <label>Genre <small>mehrere mit Komma</small>
-        <input id="ggenre" list="dlGenre" placeholder="Puzzle, Arcade" autocomplete="off">
-      </label>
-    </div>
-    <label>Link zum Spiel *
-      <input id="gurl" type="url" required placeholder="https://…">
-    </label>
-    <div class="row">
-      <label>Entwickler (Name)
-        <input id="gdev" list="dlDev" maxlength="60" placeholder="Handle oder Name" autocomplete="off">
-      </label>
-      <label>KI-Modell <small>mehrere mit Komma</small>
-        <input id="gmodel" list="dlModel" placeholder="Claude Fable 5.2, ChatGPT" autocomplete="off">
+      <label><span data-i18n="formGenre">Genre</span> <small data-i18n="formGenreHint">mehrere mit Komma</small>
+        <input id="ggenre" list="dlGenre" placeholder="Puzzle, Arcade" autocomplete="off" data-i18n-placeholder="formGenrePh">
       </label>
     </div>
-    <label>Social Links des Entwicklers <small>ein Link pro Zeile (X, GitHub, YouTube, …)</small>
-      <textarea id="gsoc" placeholder="https://x.com/…"></textarea>
-    </label>
-    <label>Link zum / Code
-      <input id="gcode" type="url" placeholder="https://github.com/…">
-    </label>
-    <label>Beschreibung
-      <textarea id="gdesc" maxlength="1500" placeholder="Worum geht's, was ist das Besondere?"></textarea>
-    </label>
-    <label>Videos <small>ein Link pro Zeile, YouTube wird eingebettet</small>
-      <textarea id="gvid" placeholder="https://www.youtube.com/watch?v=…"></textarea>
+    <label><span data-i18n="formUrl">Link zum Spiel *</span>
+      <input id="gurl" type="url" required placeholder="https://…" data-i18n-placeholder="formUrlPh">
     </label>
     <div class="row">
-      <label>Aufgenommen am
+      <label><span data-i18n="formDev">Entwickler (Name)</span>
+        <input id="gdev" list="dlDev" maxlength="60" placeholder="Handle oder Name" autocomplete="off" data-i18n-placeholder="formDevPh">
+      </label>
+      <label><span data-i18n="formModel">KI-Modell</span> <small data-i18n="formModelHint">mehrere mit Komma</small>
+        <input id="gmodel" list="dlModel" placeholder="Claude Fable 5.2, ChatGPT" autocomplete="off" data-i18n-placeholder="formModelPh">
+      </label>
+    </div>
+    <label><span data-i18n="formSocial">Social Links des Entwicklers</span> <small data-i18n="formSocialHint">ein Link pro Zeile (X, GitHub, YouTube, …)</small>
+      <textarea id="gsoc" placeholder="https://x.com/…" data-i18n-placeholder="formSocialPh"></textarea>
+    </label>
+    <label><span data-i18n="formCode">Link zum / Code</span>
+      <input id="gcode" type="url" placeholder="https://github.com/…" data-i18n-placeholder="formCodePh">
+    </label>
+    <label><span data-i18n="formDesc">Beschreibung</span>
+      <textarea id="gdesc" maxlength="1500" placeholder="Worum geht's, was ist das Besondere?" data-i18n-placeholder="formDescPh"></textarea>
+    </label>
+    <label><span data-i18n="formDescEn">Beschreibung auf Englisch</span> <small data-i18n="formDescEnHint">optional, für die öffentliche Seite</small>
+      <textarea id="gdescEn" maxlength="1500" placeholder="What is it about, what makes it special?" data-i18n-placeholder="formDescEnPh"></textarea>
+    </label>
+    <label><span data-i18n="formVideos">Videos</span> <small data-i18n="formVideosHint">ein Link pro Zeile, YouTube wird eingebettet</small>
+      <textarea id="gvid" placeholder="https://www.youtube.com/watch?v=…" data-i18n-placeholder="formVideosPh"></textarea>
+    </label>
+    <div class="row">
+      <label><span data-i18n="formAdded">Aufgenommen am</span>
         <input id="gadded" type="date">
       </label>
     </div>
     <div class="form-actions">
-      <button class="btn danger small spacer" type="button" id="delBtn" hidden>Löschen</button>
-      <button class="btn ghost" type="button" data-close>Abbrechen</button>
-      <button class="btn" type="submit">Speichern ✨</button>
+      <button class="btn danger small spacer" type="button" id="delBtn" hidden data-i18n="formDelete">Löschen</button>
+      <button class="btn ghost" type="button" data-close data-i18n="formCancel">Abbrechen</button>
+      <button class="btn" type="submit" data-i18n="formSave">Speichern ✨</button>
     </div>
   </form>
   <datalist id="dlGenre"></datalist>
@@ -351,10 +338,10 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
 </dialog>
 
 <!-- Modal: Details -->
-<dialog id="detailDlg" aria-label="Spieldetails">
+<dialog id="detailDlg" aria-label="Spieldetails" data-i18n-aria-label="detailAria">
   <div class="dlg-head">
     <span></span>
-    <button class="x" type="button" data-close aria-label="Schließen">✕</button>
+    <button class="x" type="button" data-close aria-label="Schließen" data-i18n-aria-label="closeAria">✕</button>
   </div>
   <div class="dlg-body detail" id="detail"></div>
 </dialog>
@@ -362,6 +349,7 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
 <div class="toast" id="toast" role="status"></div>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="i18n.js"></script>
 <script src="games.js"></script>
 <script>
 (() => {
@@ -369,7 +357,8 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
 
 /* ================= Helpers ================= */
 const KEY = 'vibearcade.v1';
-/* Prod = Build (dist/): Aufnehmen/Bearbeiten ist dort gesperrt. */
+const LANG_KEY = 'vibearcade.lang';
+/* Prod = Build (dist/): öffentliche Seite. Aufnehmen/Bearbeiten/Import/Export nur lokal. */
 const PROD = document.querySelector('meta[name="vibe-arcade-mode"]')?.content === 'prod';
 const $ = (s, r = document) => r.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -380,6 +369,36 @@ const uniq = a => [...new Set(a)];
 const today = () => { const d = new Date(); return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`; };
 const slug = s => String(s).toLowerCase().normalize('NFKD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') || 'spiel';
 const hue = s => { let h = 0; for (const c of String(s)) h = (h * 31 + c.charCodeAt(0)) % 360; return h; };
+
+/* Öffentliche Seite: lokale Werkzeuge und Formular werden gar nicht erst angeboten. */
+if (PROD) for (const el of document.querySelectorAll('.local-only')) el.remove();
+
+/* ================= i18n ================= */
+const DICT = window.I18N || { de: {}, en: {} };
+let lang = (() => {
+  try { const saved = localStorage.getItem(LANG_KEY); if (saved && DICT[saved]) return saved; } catch {}
+  return PROD ? 'en' : 'de';
+})();
+const t = (key, vars = {}) => {
+  const s = (DICT[lang] && DICT[lang][key]) ?? (DICT.de && DICT.de[key]) ?? key;
+  return String(s).replace(/\{(\w+)\}/g, (_, k) => vars[k] ?? '');
+};
+const loc = () => lang === 'en' ? 'en-US' : 'de-DE';
+const displayTerm = v => (DICT[lang] && DICT[lang].terms && DICT[lang].terms[v]) || v;
+const monthFmt = k => { const [y, m] = k.split('-').map(Number); return new Date(y, m - 1, 1).toLocaleDateString(loc(), { month:'long', year:'numeric' }); };
+const dateFmt = d => new Date(d + 'T00:00:00').toLocaleDateString(loc(), { day:'numeric', month:'long', year:'numeric' });
+
+function applyI18n() {
+  document.documentElement.lang = lang;
+  document.title = t('metaTitle');
+  const md = document.querySelector('meta[name="description"]'); if (md) md.content = t('metaDescription');
+  for (const el of document.querySelectorAll('[data-i18n]')) el.textContent = t(el.dataset.i18n);
+  for (const el of document.querySelectorAll('[data-i18n-html]')) el.innerHTML = t(el.dataset.i18nHtml);
+  for (const el of document.querySelectorAll('[data-i18n-placeholder]')) el.setAttribute('placeholder', t(el.dataset.i18nPlaceholder));
+  for (const el of document.querySelectorAll('[data-i18n-aria-label]')) el.setAttribute('aria-label', t(el.dataset.i18nAriaLabel));
+  for (const el of document.querySelectorAll('[data-i18n-title]')) el.setAttribute('title', t(el.dataset.i18nTitle));
+  const ls = $('#langSel'); if (ls) ls.value = lang;
+}
 
 /* Vorschaubild-Konvention: public/images/{id}.png|jpg|jpeg|webp
    Existiert keine Datei, bleibt der Emoji-Platzhalter sichtbar. */
@@ -434,6 +453,7 @@ function normalize(g) {
     models: uniq((Array.isArray(g.models) ? g.models : splitComma(g.models)).map(x => String(x).trim()).filter(Boolean)),
     code: safeUrl(g.code),
     description: String(g.description || '').trim(),
+    descriptionEn: String(g.descriptionEn || '').trim(),
     videos: (Array.isArray(g.videos) ? g.videos : []).map(safeUrl).filter(Boolean),
     added: /^\d{4}-\d{2}-\d{2}$/.test(g.added) ? g.added : today()
   };
@@ -459,6 +479,7 @@ function mergeSeed(local, base) {
 
 function load() {
   const base = seed();
+  if (PROD) return base; // öffentliche Seite zeigt immer den Stand aus games.js
   try {
     const r = localStorage.getItem(KEY);
     if (r) {
@@ -470,7 +491,7 @@ function load() {
         if (localStorage.getItem(SEED_SIG) !== sig) {
           const added = mergeSeed(local, base);
           try { localStorage.setItem(SEED_SIG, sig); localStorage.setItem(KEY, JSON.stringify(local)); } catch {}
-          if (added) setTimeout(() => toast(`${added} neue Spiele aus games.js übernommen`), 0);
+          if (added) setTimeout(() => toast(t('addedFromSeed', { n: added })), 0);
         }
         return local;
       }
@@ -479,31 +500,56 @@ function load() {
   try { localStorage.setItem(SEED_SIG, sigOf(base)); } catch {}
   return base;
 }
-function save() { try { localStorage.setItem(KEY, JSON.stringify(games)); } catch {} }
+
+/* Autosave: lokal (Dev-Server) direkt nach games.js, sonst localStorage als Rückfall. */
+const DEV_API = !PROD && /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);
+let saveTimer, saveDirty = false;
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(games)); } catch {}
+  if (!DEV_API) return;
+  saveDirty = true;
+  clearTimeout(saveTimer);
+  saveTimer = setTimeout(async () => {
+    const status = $('#saveStatus');
+    if (status) status.textContent = '…';
+    try {
+      const r = await fetch('/api/games', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(games) });
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      saveDirty = false;
+      if (status) status.textContent = t('localSaved');
+    } catch {
+      if (status) status.textContent = t('serverSaveFailed');
+      toast(t('serverSaveFailed'));
+    }
+  }, 350);
+}
+addEventListener('pagehide', () => {
+  if (!DEV_API || !saveDirty) return;
+  try { fetch('/api/games', { method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(games), keepalive: true }); } catch {}
+});
 
 let games = load();
 const filt = { q:'', genre:'', model:'', dev:'', month:'', code:false, video:false, sort:'new' };
 
-const genresOf = g => g.genre.length ? g.genre : ['Unsortiert'];
-const modelsOf = g => g.models.length ? g.models : ['Unbekannt'];
-const devOf = g => g.developer.name || 'Unbekannt';
+const genresOf = g => g.genre.length ? g.genre : [t('unsorted')];
+const modelsOf = g => g.models.length ? g.models : [t('unknown')];
+const devOf = g => g.developer.name || t('unknown');
+const descOf = g => lang === 'en' ? (g.descriptionEn || g.description || '') : (g.description || '');
 
 /* ================= Filter & Render ================= */
-function monthLabel(k) { const [y, m] = k.split('-').map(Number); return new Date(y, m - 1, 1).toLocaleDateString('de-DE', { month:'long', year:'numeric' }); }
-
 function counts(fn) { const m = new Map(); for (const g of games) for (const k of [].concat(fn(g))) m.set(k, (m.get(k) || 0) + 1); return m; }
-function fillSelect(sel, map, label, current, fmt = x => x, desc = false) {
-  const keys = [...map.keys()].sort((a, b) => desc ? b.localeCompare(a) : a.localeCompare(b, 'de'));
+function fillSelect(sel, map, label, current, fmt = displayTerm, desc = false) {
+  const keys = [...map.keys()].sort((a, b) => desc ? b.localeCompare(a, loc()) : a.localeCompare(b, loc()));
   sel.innerHTML = `<option value="">${esc(label)}</option>` + keys.map(k => `<option value="${esc(k)}">${esc(fmt(k))} (${map.get(k)})</option>`).join('');
   sel.value = keys.includes(current) ? current : '';
   return sel.value;
 }
 function refreshFilters() {
-  filt.genre = fillSelect($('#fgenre'), counts(genresOf), 'Alle Genres', filt.genre);
-  filt.model = fillSelect($('#fmodel'), counts(modelsOf), 'Alle KI-Modelle', filt.model);
-  filt.dev   = fillSelect($('#fdev'), counts(devOf), 'Alle Entwickler', filt.dev);
-  filt.month = fillSelect($('#fmonth'), counts(g => g.added.slice(0, 7)), 'Alle Aufnahmen', filt.month, monthLabel, true);
-  const dl = (id, vals) => { $(id).innerHTML = [...vals].filter(v => !['Unsortiert','Unbekannt'].includes(v)).sort((a,b)=>a.localeCompare(b,'de')).map(v => `<option value="${esc(v)}">`).join(''); };
+  filt.genre = fillSelect($('#fgenre'), counts(genresOf), t('allGenres'), filt.genre, displayTerm);
+  filt.model = fillSelect($('#fmodel'), counts(modelsOf), t('allModels'), filt.model, displayTerm);
+  filt.dev   = fillSelect($('#fdev'), counts(devOf), t('allDevs'), filt.dev, x => x);
+  filt.month = fillSelect($('#fmonth'), counts(g => g.added.slice(0, 7)), t('allMonths'), filt.month, monthFmt, true);
+  const dl = (id, vals) => { const el = $(id); if (el) el.innerHTML = [...vals].filter(v => !['Unsortiert','Unbekannt','Unsorted','Unknown'].includes(v)).sort((a,b)=>a.localeCompare(b, loc())).map(v => `<option value="${esc(v)}">`).join(''); };
   dl('#dlGenre', counts(genresOf).keys()); dl('#dlModel', counts(modelsOf).keys()); dl('#dlDev', counts(devOf).keys());
 }
 
@@ -517,7 +563,7 @@ function visible() {
     if (filt.code && !g.code) return false;
     if (filt.video && !g.videos.length) return false;
     if (q) {
-      const hay = [g.name, g.genre.join(' '), g.models.join(' '), g.developer.name, g.description, g.url].join(' ').toLowerCase();
+      const hay = [g.name, g.genre.join(' '), g.genre.map(displayTerm).join(' '), g.models.join(' '), g.models.map(displayTerm).join(' '), g.developer.name, g.description, g.descriptionEn, g.url].join(' ').toLowerCase();
       if (!hay.includes(q)) return false;
     }
     return true;
@@ -526,27 +572,27 @@ function visible() {
   const by = {
     new: (a, b) => b.added.localeCompare(a.added) || idx.get(b.id) - idx.get(a.id),
     old: (a, b) => a.added.localeCompare(b.added) || idx.get(a.id) - idx.get(b.id),
-    az:  (a, b) => a.name.localeCompare(b.name, 'de'),
-    dev: (a, b) => devOf(a).localeCompare(devOf(b), 'de') || a.name.localeCompare(b.name, 'de')
+    az:  (a, b) => a.name.localeCompare(b.name, loc()),
+    dev: (a, b) => devOf(a).localeCompare(devOf(b), loc()) || a.name.localeCompare(b.name, loc())
   }[filt.sort];
   return list.sort(by);
 }
 
 function isNew(g) { return (Date.now() - new Date(g.added + 'T00:00:00').getTime()) < 7 * 864e5; }
-const chip = (type, v, on) => `<button type="button" class="chip ${type === 'model' ? 'model' : type === 'dev' ? 'dev' : ''} ${on ? 'on' : ''}" data-f="${type}" data-v="${esc(v)}">${esc(v)}</button>`;
+const chip = (type, v, on, label = v) => `<button type="button" class="chip ${type === 'model' ? 'model' : type === 'dev' ? 'dev' : ''} ${on ? 'on' : ''}" data-f="${type}" data-v="${esc(v)}">${esc(label)}</button>`;
 
 function cardHtml(g, i) {
   return `<article class="card" data-id="${esc(g.id)}" style="--h:${hue(g.name)};animation-delay:${Math.min(i, 14) * 30}ms">
-    <div class="cover">${coverImg(g.id)}<span class="emoji" aria-hidden="true">${emojiFor(g)}</span>${isNew(g) ? '<span class="badge">NEU</span>' : ''}</div>
+    <div class="cover">${coverImg(g.id)}<span class="emoji" aria-hidden="true">${emojiFor(g)}</span>${isNew(g) ? `<span class="badge">${esc(t('newBadge'))}</span>` : ''}</div>
     <div class="body">
       <h3>${esc(g.name)}</h3>
-      <div class="chips">${genresOf(g).map(v => chip('genre', v, filt.genre === v)).join('')}</div>
-      <p class="dev">von ${chip('dev', devOf(g), filt.dev === devOf(g))}</p>
-      <div class="chips">${modelsOf(g).map(v => chip('model', v, filt.model === v)).join('')}</div>
+      <div class="chips">${genresOf(g).map(v => chip('genre', v, filt.genre === v, displayTerm(v))).join('')}</div>
+      <p class="dev">${esc(t('by'))} ${chip('dev', devOf(g), filt.dev === devOf(g))}</p>
+      <div class="chips">${modelsOf(g).map(v => chip('model', v, filt.model === v, displayTerm(v))).join('')}</div>
       <div class="actions">
-        <a class="btn small" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">▶ Spielen</a>
-        ${g.code ? `<a class="btn cyan small" href="${esc(g.code)}" target="_blank" rel="noopener noreferrer">&lt;/&gt; Code</a>` : ''}
-        <button class="btn ghost small" type="button" data-open>Details</button>
+        <a class="btn small" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(t('play'))}</a>
+        ${g.code ? `<a class="btn cyan small" href="${esc(g.code)}" target="_blank" rel="noopener noreferrer">${esc(t('codeBtn'))}</a>` : ''}
+        <button class="btn ghost small" type="button" data-open>${esc(t('detailsBtn'))}</button>
       </div>
     </div>
   </article>`;
@@ -555,9 +601,9 @@ function cardHtml(g, i) {
 function render() {
   refreshFilters();
   const list = visible();
-  $('#count').textContent = `${list.length} von ${games.length} Spielen`;
+  $('#count').textContent = t('countOf', { shown: list.length, total: games.length });
   $('#grid').innerHTML = list.length ? list.map(cardHtml).join('') :
-    `<div class="empty"><div class="big">👻</div><p>Nichts gefunden.</p><button class="btn small" type="button" data-reset>Filter zurücksetzen</button></div>`;
+    `<div class="empty"><div class="big">👻</div><p>${esc(t('empty'))}</p><button class="btn small" type="button" data-reset>${esc(t('resetFiltersBtn'))}</button></div>`;
 }
 
 /* ================= Detail ================= */
@@ -566,31 +612,33 @@ function openDetail(id) {
   const socials = g.developer.socials.map(u => `<a class="soc" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(socLabel(u))}</a>`).join('');
   const vids = g.videos.map(u => {
     const y = ytId(u);
-    return y ? `<button class="vid" type="button" data-yt="${esc(y)}" style="background-image:url(https://i.ytimg.com/vi/${esc(y)}/hqdefault.jpg)" aria-label="Video abspielen"></button>`
+    return y ? `<button class="vid" type="button" data-yt="${esc(y)}" style="background-image:url(https://i.ytimg.com/vi/${esc(y)}/hqdefault.jpg)" aria-label="${esc(t('videoPlayAria'))}"></button>`
              : `<a class="btn ghost small" href="${esc(u)}" target="_blank" rel="noopener noreferrer">▶ ${esc(socLabel(u))}</a>`;
   }).join('');
+  const desc = descOf(g);
   $('#detail').innerHTML = `
     <div class="cover" style="--h:${hue(g.name)}">${coverImg(g.id)}<span class="emoji" aria-hidden="true">${emojiFor(g)}</span></div>
     <h2>${esc(g.name)}</h2>
-    <div class="chips">${genresOf(g).map(v => chip('genre', v)).join('')}${modelsOf(g).map(v => chip('model', v)).join('')}</div>
+    <div class="chips">${genresOf(g).map(v => chip('genre', v, false, displayTerm(v))).join('')}${modelsOf(g).map(v => chip('model', v, false, displayTerm(v))).join('')}</div>
     <div class="meta">
-      <div><b>Entwickler</b>${esc(devOf(g))} ${socials}</div>
-      <div><b>Aufgenommen</b>${esc(new Date(g.added + 'T00:00:00').toLocaleDateString('de-DE', { day:'numeric', month:'long', year:'numeric' }))}</div>
+      <div><b>${esc(t('developerLabel'))}</b>${esc(devOf(g))} ${socials}</div>
+      <div><b>${esc(t('addedLabel'))}</b>${esc(dateFmt(g.added))}</div>
     </div>
-    ${g.description ? `<p class="desc">${esc(g.description)}</p>` : '<p class="desc" style="color:var(--mut)">Noch keine Beschreibung.</p>'}
-    ${vids ? `<div class="meta"><div><b>Videos</b><div class="videos">${vids}</div></div></div>` : ''}
+    ${desc ? `<p class="desc">${esc(desc)}</p>` : `<p class="desc" style="color:var(--mut)">${esc(t('noDescription'))}</p>`}
+    ${vids ? `<div class="meta"><div><b>${esc(t('videosLabel'))}</b><div class="videos">${vids}</div></div></div>` : ''}
     <div class="form-actions">
-      <button class="btn ghost small" type="button" data-edit="${esc(g.id)}">✎ Bearbeiten</button>
-      ${g.code ? `<a class="btn cyan" href="${esc(g.code)}" target="_blank" rel="noopener noreferrer">&lt;/&gt; Code</a>` : ''}
-      <a class="btn" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">▶ Spielen</a>
+      ${PROD ? '' : `<button class="btn ghost small" type="button" data-edit="${esc(g.id)}">${esc(t('editBtn'))}</button>`}
+      ${g.code ? `<a class="btn cyan" href="${esc(g.code)}" target="_blank" rel="noopener noreferrer">${esc(t('codeBtn'))}</a>` : ''}
+      <a class="btn" href="${esc(g.url)}" target="_blank" rel="noopener noreferrer">${esc(t('play'))}</a>
     </div>`;
   $('#detailDlg').showModal();
 }
 
-/* ================= Formular ================= */
+/* ================= Formular (nur lokal) ================= */
 function openForm(id) {
+  if (PROD || !$('#formDlg')) return;
   const g = id ? games.find(x => x.id === id) : null;
-  $('#formTitle').textContent = g ? 'Spiel bearbeiten' : 'Neues Spiel aufnehmen';
+  $('#formTitle').textContent = g ? t('formEditTitle') : t('formNewTitle');
   $('#gid').value = g ? g.id : '';
   $('#gname').value = g ? g.name : '';
   $('#ggenre').value = g ? g.genre.join(', ') : '';
@@ -600,59 +648,51 @@ function openForm(id) {
   $('#gsoc').value = g ? g.developer.socials.join('\n') : '';
   $('#gcode').value = g ? g.code : '';
   $('#gdesc').value = g ? g.description : '';
+  $('#gdescEn').value = g ? (g.descriptionEn || '') : '';
   $('#gvid').value = g ? g.videos.join('\n') : '';
   $('#gadded').value = g ? g.added : today();
   $('#delBtn').hidden = !g;
-  if (PROD) lockForm(g);
   if ($('#detailDlg').open) $('#detailDlg').close();
   $('#formDlg').showModal();
-  if (!PROD) $('#gname').focus();
+  $('#gname').focus();
 }
 
-/* Veröffentlichte Version: Formular nur lesen, Verweis auf X/GitHub. */
-function lockForm(g) {
-  $('#prodHint').hidden = false;
-  $('#form').querySelectorAll('input,textarea,select').forEach(el => { el.disabled = true; });
-  const submit = $('#form').querySelector('[type=submit]');
-  if (submit) submit.hidden = true;
-  $('#delBtn').hidden = true;
-  $('#formTitle').textContent = g ? 'Spiel bearbeiten' : 'Spiel aufnehmen';
-}
+if (!PROD) {
+  $('#form').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = $('#gname').value.trim();
+    const url = safeUrl($('#gurl').value);
+    if (!name) { toast(t('nameMissing')); $('#gname').focus(); return; }
+    if (!url) { toast(t('urlMissing')); $('#gurl').focus(); return; }
+    const codeRaw = $('#gcode').value.trim();
+    if (codeRaw && !safeUrl(codeRaw)) { toast(t('codeInvalid')); $('#gcode').focus(); return; }
 
-$('#form').addEventListener('submit', e => {
-  e.preventDefault();
-  if (PROD) { toast('Aufnehmen geht nur lokal – schick uns den Link per X'); return; }
-  const name = $('#gname').value.trim();
-  const url = safeUrl($('#gurl').value);
-  if (!name) { toast('Name fehlt 🙈'); $('#gname').focus(); return; }
-  if (!url) { toast('Link zum Spiel fehlt oder ist ungültig 🔗'); $('#gurl').focus(); return; }
-  const codeRaw = $('#gcode').value.trim();
-  if (codeRaw && !safeUrl(codeRaw)) { toast('Code-Link ist ungültig'); $('#gcode').focus(); return; }
+    const editing = $('#gid').value;
+    const dupe = games.find(x => x.url === url && x.id !== editing);
+    if (dupe) { toast(t('duplicate', { name: dupe.name })); return; }
 
-  const editing = $('#gid').value;
-  const dupe = games.find(x => x.url === url && x.id !== editing);
-  if (dupe) { toast(`Gibt's schon: ${dupe.name}`); return; }
-
-  let id = editing;
-  if (!id) { id = slug(name); let n = 2; while (games.some(x => x.id === id)) id = `${slug(name)}-${n++}`; }
-  const g = normalize({
-    id, name, url,
-    genre: splitComma($('#ggenre').value),
-    models: splitComma($('#gmodel').value),
-    developer: { name: $('#gdev').value, socials: splitLinks($('#gsoc').value) },
-    code: codeRaw, description: $('#gdesc').value, videos: splitLinks($('#gvid').value), added: $('#gadded').value
+    let id = editing;
+    if (!id) { id = slug(name); let n = 2; while (games.some(x => x.id === id)) id = `${slug(name)}-${n++}`; }
+    const g = normalize({
+      id, name, url,
+      genre: splitComma($('#ggenre').value),
+      models: splitComma($('#gmodel').value),
+      developer: { name: $('#gdev').value, socials: splitLinks($('#gsoc').value) },
+      code: codeRaw, description: $('#gdesc').value, descriptionEn: $('#gdescEn').value,
+      videos: splitLinks($('#gvid').value), added: $('#gadded').value
+    });
+    const i = games.findIndex(x => x.id === id);
+    if (i >= 0) games[i] = g; else games.push(g);
+    save(); render();
+    $('#formDlg').close();
+    toast(editing ? t('savedToast') : t('addedToast'));
   });
-  const i = games.findIndex(x => x.id === id);
-  if (i >= 0) games[i] = g; else games.push(g);
-  save(); render();
-  $('#formDlg').close();
-  toast(editing ? 'Gespeichert ✔' : 'Aufgenommen ✨');
-});
 
-$('#delBtn').addEventListener('click', () => {
-  const id = $('#gid').value; const g = games.find(x => x.id === id);
-  if (g && confirm(`„${g.name}“ wirklich löschen?`)) { games = games.filter(x => x.id !== id); save(); render(); $('#formDlg').close(); toast('Gelöscht'); }
-});
+  $('#delBtn').addEventListener('click', () => {
+    const id = $('#gid').value; const g = games.find(x => x.id === id);
+    if (g && confirm(t('confirmDelete', { name: g.name }))) { games = games.filter(x => x.id !== id); save(); render(); $('#formDlg').close(); toast(t('deletedToast')); }
+  });
+}
 
 /* ================= Events ================= */
 function setFilter(type, v) {
@@ -709,7 +749,15 @@ $('#fcode').addEventListener('change', e => { filt.code = e.target.checked; rend
 $('#fvideo').addEventListener('change', e => { filt.video = e.target.checked; render(); });
 $('#fsort').addEventListener('change', e => { filt.sort = e.target.value; render(); });
 $('#freset').addEventListener('click', resetFilters);
-$('#addBtn').addEventListener('click', () => openForm());
+if (!PROD) $('#addBtn').addEventListener('click', () => openForm());
+$('#langSel').addEventListener('change', e => {
+  lang = DICT[e.target.value] ? e.target.value : 'de';
+  try { localStorage.setItem(LANG_KEY, lang); } catch {}
+  applyI18n();
+  resetFilters();
+  if ($('#detailDlg').open) $('#detailDlg').close();
+  if ($('#formDlg')?.open) $('#formDlg').close();
+});
 
 document.addEventListener('click', e => {
   if (e.target.closest('[data-close]')) { e.target.closest('dialog').close(); return; }
@@ -719,43 +767,45 @@ document.addEventListener('keydown', e => {
   if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName) && !document.querySelector('dialog[open]')) { e.preventDefault(); $('#fq').focus(); }
 });
 
-/* ================= Export / Import / Reset ================= */
-$('#exportBtn').addEventListener('click', () => {
-  const body = `// Vibe Arcade – exportiert am ${today()}\n// Diese Datei als games.js ins Projekt legen und committen.\nwindow.GAMES = ${JSON.stringify(games, null, 2)};\n`;
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([body], { type: 'text/javascript' }));
-  a.download = 'games.js'; document.body.appendChild(a); a.click(); a.remove();
-  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-  toast('games.js exportiert ⬇');
-});
-$('#importBtn').addEventListener('click', () => $('#importFile').click());
-$('#importFile').addEventListener('change', async e => {
-  const f = e.target.files[0]; e.target.value = ''; if (!f) return;
-  try {
-    let t = (await f.text()).trim();
-    t = t.replace(/^\s*(\/\/[^\n]*\n)+/, '').replace(/^window\.GAMES\s*=\s*/, '').replace(/;\s*$/, '');
-    const arr = JSON.parse(t);
-    if (!Array.isArray(arr)) throw new Error('kein Array');
-    let added = 0;
-    for (const raw of arr) {
-      const g = normalize(raw);
-      if (!g.name || !g.url || games.some(x => x.url === g.url)) continue;
-      let id = g.id, n = 2; while (games.some(x => x.id === id)) id = `${g.id}-${n++}`;
-      g.id = id; games.push(g); added++;
+/* ================= Export / Import / Reset (nur lokal) ================= */
+if (!PROD) {
+  $('#exportBtn').addEventListener('click', () => {
+    const body = `${t('exportHeader', { date: today() })}\nwindow.GAMES = ${JSON.stringify(games, null, 2)};\n`;
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([body], { type: 'text/javascript' }));
+    a.download = 'games.js'; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+    toast(t('exportedToast'));
+  });
+  $('#importBtn').addEventListener('click', () => $('#importFile').click());
+  $('#importFile').addEventListener('change', async e => {
+    const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+    try {
+      let txt = (await f.text()).trim();
+      txt = txt.replace(/^\s*(\/\/[^\n]*\n)+/, '').replace(/^window\.GAMES\s*=\s*/, '').replace(/;\s*$/, '');
+      const arr = JSON.parse(txt);
+      if (!Array.isArray(arr)) throw new Error('kein Array');
+      let added = 0;
+      for (const raw of arr) {
+        const g = normalize(raw);
+        if (!g.name || !g.url || games.some(x => x.url === g.url)) continue;
+        let id = g.id, n = 2; while (games.some(x => x.id === id)) id = `${g.id}-${n++}`;
+        g.id = id; games.push(g); added++;
+      }
+      save(); render(); toast(t('importedToast', { n: added }));
+    } catch { toast(t('importFailed')); }
+  });
+  $('#resetBtn').addEventListener('click', () => {
+    if (confirm(t('confirmReset'))) {
+      try { localStorage.removeItem(KEY); } catch {}
+      games = seed();
+      try { localStorage.setItem(SEED_SIG, sigOf(games)); } catch {}
+      render(); toast(t('resetDone'));
     }
-    save(); render(); toast(`${added} neue Spiele importiert`);
-  } catch { toast('Import fehlgeschlagen – Datei prüfen'); }
-});
-$('#resetBtn').addEventListener('click', () => {
-  if (confirm('Alle lokalen Änderungen verwerfen und die Liste aus games.js neu laden?')) {
-    try { localStorage.removeItem(KEY); } catch {}
-    games = seed();
-    try { localStorage.setItem(SEED_SIG, sigOf(games)); } catch {}
-    render(); toast('Zurückgesetzt');
-  }
-});
+  });
+}
 
-let tt; function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => t.classList.remove('show'), 2200); }
+let tt; function toast(msg) { const el = $('#toast'); el.textContent = msg; el.classList.add('show'); clearTimeout(tt); tt = setTimeout(() => el.classList.remove('show'), 2200); }
 
 /* ================= three.js Hintergrund ================= */
 function scene3d() {
@@ -818,6 +868,7 @@ function scene3d() {
 }
 
 /* ================= Start ================= */
+applyI18n();
 render();
 scene3d();
 })();
