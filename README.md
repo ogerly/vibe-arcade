@@ -99,6 +99,11 @@ public/images/{id}.png
 }
 ```
 
+## Blog & Social
+
+- [`social.md`](./social.md) — Blogartikel über die Sammlung inklusive
+  X-Kurzfassung, nutzbar für Blog, Newsletter oder Thread.
+
 ## Spiele einreichen (Community)
 
 Drei Wege, ein Spiel vorzuschlagen:
