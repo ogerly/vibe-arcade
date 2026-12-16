@@ -3,6 +3,7 @@
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
 | WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | open | ARCH | 2026-12-14 |
+| WP-2026-12-16-FLD-DATA-5spiele.md | open | FLD | 2026-12-16 |
 
 ## Geschlossen
 

@@ -1155,5 +1155,70 @@ window.GAMES = [
     descriptionEn: "Mini Moto is a racing game with solo and optional room-based multiplayer racing.",
     videos: [],
     added: "2026-12-15"
+  },
+  {
+    id: "fayfa-rush",
+    name: "Fayfa Rush",
+    genre: ["Racing"],
+    url: "https://fayfa-rush.n200n.chatgpt.site/",
+    developer: { name: "n200n", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Arabisches Rennspiel: Rase durch die Bergstraße von Fayfa in Jazan, Saudi-Arabien. Steuerung WASD, Space/Shift für Nitro, C wechselt die Kameraperspektive.",
+    descriptionEn: "Arabic racing game: speed through the mountain road of Fayfa in Jazan, Saudi Arabia. Controls WASD, Space/Shift for nitro, C toggles the camera view.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "royal-letter",
+    name: "The Royal Letter",
+    genre: ["Action", "Adventure"],
+    url: "https://willowy-crisp-d72370.netlify.app/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Pixel-Art-Action-Abenteuer: Ein Bote sammelt drei Siegel (Lantern Oni, Lotus Lord, Autumn Mask), besiegt den Tinten-Drachen und liefert den königlichen Brief. WASD für Bewegung, J für Angriff, K für Koi, Space zum Ausweichen, M für Karte, E zum Sprechen und Liefern.",
+    descriptionEn: "Pixel-art action adventure: a courier collects three seals (Lantern Oni, Lotus Lord, Autumn Mask), defeats the Ink Dragon and delivers the royal letter. WASD to move, J to attack, K for koi, Space to dodge, M for map, E to talk and deliver.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "maximum-suspension",
+    name: "Maximum Suspension",
+    genre: ["Racing", "Multiplayer"],
+    url: "https://www.echohive.ai/experiments/maximum-suspension",
+    developer: { name: "Echohive", socials: ["https://www.echohive.ai"] },
+    models: [],
+    code: "",
+    description: "Mehrspieler-Rennspiel mit freier Fahrt: sechs Bergstrecken, bis zu 24 Fahrer inklusive CPU, Drift-Physik mit einstellbarer Federung. Live-Rangliste und Replay-Teiler.",
+    descriptionEn: "Multiplayer racing with free roam: six mountain circuits, up to 24 drivers including CPU, drift physics with adjustable suspension. Live leaderboard and split replays.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "colossus",
+    name: "Colossus",
+    genre: ["Action", "Multiplayer"],
+    url: "https://www.echohive.ai/experiments/colossus",
+    developer: { name: "Echohive", socials: ["https://www.echohive.ai"] },
+    models: [],
+    code: "",
+    description: "Mehrspieler-Roboter-Zerstörung: ein bis vier Spieler stürzen 24 Türme in drei Minuten. Roboterkollision, Sturz-Kettenreaktionen und Live-Rangliste.",
+    descriptionEn: "Multiplayer robot destruction: one to four players topple 24 towers in three minutes. Robot collisions, collapse chain reactions and a live leaderboard.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "astra-6-3-creations",
+    name: "Astra 6.3 Creations",
+    genre: ["Adventure", "Exploration"],
+    url: "https://www.echohive.ai/experiments/astra-6-3",
+    developer: { name: "Echohive", socials: ["https://www.echohive.ai"] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Zehn interaktive 3D-Welten zum Erkunden — jede mit eigener Mechanik: Nocturne, Citadel, Strider, Salt Meridian, Steamport, Meridian, Pale Giant, Icegate, Inkworks und Quarry.",
+    descriptionEn: "Ten interactive 3D worlds to explore — each with its own mechanic: Nocturne, Citadel, Strider, Salt Meridian, Steamport, Meridian, Pale Giant, Icegate, Inkworks and Quarry.",
+    videos: [],
+    added: "2026-12-16"
   }
 ];
