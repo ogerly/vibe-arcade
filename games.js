@@ -1220,5 +1220,44 @@ window.GAMES = [
     descriptionEn: "Ten interactive 3D worlds to explore — each with its own mechanic: Nocturne, Citadel, Strider, Salt Meridian, Steamport, Meridian, Pale Giant, Icegate, Inkworks and Quarry.",
     videos: [],
     added: "2026-12-16"
+  },
+  {
+    id: "atlas",
+    name: "Atlas",
+    genre: ["Open World", "Exploration"],
+    url: "https://atlas-by-talkaboutdesign.designhunt.chatgpt.site/",
+    developer: { name: "talkaboutdesign", socials: ["https://x.com/talkaboutdesign"] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Was wäre, wenn Google Earth ein Videospiel wäre: Eine illustrierte, comic-book-artige Erde in der Größe der Welt — zu Fuß, mit dem Rad, Auto oder Flugzeug an jedem Ort erkunden, direkt im Browser.",
+    descriptionEn: "What if Google Earth was a video game: an illustrated, comic-book Earth the size of the world — explore anywhere on foot, by bike, car or plane, all in your browser.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "cdmx-eagle",
+    name: "Tenochtitlan: Flight of the Eagle",
+    genre: ["Flight", "Exploration"],
+    url: "https://nim442.github.io/cdmx-eagle/",
+    developer: { name: "nim442", socials: ["https://github.com/nim442"] },
+    models: [],
+    code: "https://github.com/nim442/cdmx-eagle",
+    description: "WebGPU-Flugspiel über einer imaginären Tenochtitlan im Jahr 1519: Gleiten über den Hauptkanal, durch Gassen schlängeln, von Mauern abheben — mit Kursen, Herausforderungen, Replay- und Foto-Modus.",
+    descriptionEn: "WebGPU flight game over an imagined Tenochtitlan in 1519: skim the main canal, thread the alleys and launch off walls with your talons — with courses, challenges, replay and photo mode.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "citadel-downhill",
+    name: "Citadel Downhill",
+    genre: ["Sport"],
+    url: "https://bike.daracloud.uk/",
+    developer: { name: "daracloud", socials: [] },
+    models: [],
+    code: "",
+    description: "WebGPU-Downhill-Bike-Spiel: Ein manteltragender Fahrer rast über Alpenwiesen an einer weißen Zitadelle vorbei, schrubbt an Wehrtürmen und fährt Tricks — direkt im Browser.",
+    descriptionEn: "A WebGPU downhill bike game: ride a caped rider down alpine meadows, past a white citadel, grinding ramparts and throwing tricks — all in your browser.",
+    videos: [],
+    added: "2026-12-16"
   }
 ];
