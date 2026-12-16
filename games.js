@@ -1285,5 +1285,31 @@ window.GAMES = [
     descriptionEn: "A quiet 3D Japanese village in your browser: fish for 12 species from the bridge, help five neighbours and pet Mugi the cat — no download or signup.",
     videos: [],
     added: "2026-12-16"
+  },
+  {
+    id: "strada-passo-sera",
+    name: "Strada: Passo Sera",
+    genre: ["Racing"],
+    url: "https://strada-passo-sera.lexn8.chatgpt.site/",
+    developer: { name: "lexn8", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "24-Kilometer-Fahrt von einem Alpensee an die italienische Küste: Drei Sportwagen, sechs Etappen, Zeitfahren und Rennen — direkt im Browser.",
+    descriptionEn: "Take the wheel on a 24 km drive from an alpine lake to the Italian coast: three sports cars, six stages, time trials and racing — in your browser.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "wishcraft",
+    name: "Wishcraft",
+    genre: ["Sandbox", "Builder"],
+    url: "https://wishcraft.world/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Sandbox-Builder mit KI: Wunsche äußern und die Welt baut mit — z. B. „Baue ein kleines Dorf um mich herum“, dann „Mach dieses Haus höher“. WASD zum Bewegen, T zum Bauen, mit Wetter, Tieren, Weltkarte und Save-Slots.",
+    descriptionEn: "Sandbox builder with AI: make a wish and the world builds it — try \"build a small village around me\", then \"make this taller\". WASD to move, T to build, with weather, animals, world map and save slots.",
+    videos: [],
+    added: "2026-12-16"
   }
 ];
