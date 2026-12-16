@@ -1259,5 +1259,31 @@ window.GAMES = [
     descriptionEn: "A WebGPU downhill bike game: ride a caped rider down alpine meadows, past a white citadel, grinding ramparts and throwing tricks — all in your browser.",
     videos: [],
     added: "2026-12-16"
+  },
+  {
+    id: "revelation",
+    name: "Revelation: The Seven Seals",
+    genre: ["Action", "Roguelike"],
+    url: "https://play-revelation.pages.dev/",
+    developer: { name: "stcgames", socials: ["https://buymeacoffee.com/stcgames"] },
+    models: [],
+    code: "",
+    description: "Biblisches Action-Abenteuer nach den sieben Siegeln der Offenbarung: WASD für Bewegung, Space zum Angreifen, Dash und Schild des Glaubens gegen das Heer des Großen Roten Drachens — mit Relikten, Tränken und Level-Progression. Landing-Page bietet zusätzlich einen Windows-Download.",
+    descriptionEn: "Biblical action adventure based on the seven seals of Revelation: move with WASD, hold Space to attack, use Dash and Shield of Faith against the host of the Great Red Dragon — with relics, flasks and level progression. The landing page also offers a Windows download.",
+    videos: [],
+    added: "2026-12-16"
+  },
+  {
+    id: "koharu-village",
+    name: "Koharu Village",
+    genre: ["Cozy", "Simulation"],
+    url: "https://playkoharu.online/",
+    developer: { name: "Paarangat", socials: ["https://x.com/paarangatrai", "https://www.youtube.com/@paarangatrai"] },
+    models: [],
+    code: "",
+    description: "Ruhiges 3D-Dorf im Browser: Besuche das japanische Koharu-Dorf, fische zwölf Arten an der Brücke, helfe fünf Nachbarn und streichle Mugi, die Katze — ohne Download oder Account.",
+    descriptionEn: "A quiet 3D Japanese village in your browser: fish for 12 species from the bridge, help five neighbours and pet Mugi the cat — no download or signup.",
+    videos: [],
+    added: "2026-12-16"
   }
 ];

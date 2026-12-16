@@ -80,23 +80,23 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-16)
 
-- **96 Spiele**
+- **98 Spiele**
 - **Genres (29):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, Multiplayer, Open World,
   Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike, Sandbox, Sea,
   Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
 - **Modelle (10):** ChatGPT, Claude, Claude Fable 5.2, Eigenes RL-Modell (PPO),
   GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6
-- **Entwickler (66):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
+- **Entwickler (68):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
   moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini, BloatMonster,
   someshfengade, georgevibing, ameeet, vraserx, 117, j, jure, retro, sakidev,
   johna, izkimar, chucky, medivhus, Thinklet.io, n200n, Echohive,
-  talkaboutdesign, nim442, daracloud sowie die
+  talkaboutdesign, nim442, daracloud, stcgames, Paarangat sowie die
   OpenAI-Showcase-Autoren (u. a. Peter Vidani, Thomas Ricouard, Eric Provencher,
   Katia Gil Guzman, VB Srivastav, Gabriel Chua, OVRFLO, mossmere, mesq, jav, cheekycress64, wybaby168, lovisdotio, Max Liebscher, Sam Aoteman, AMIX, Pradeep Kapoor, Max7, Morax, charlsyang, metalturtle)
-- **Datenqualität:** 0/96 ohne Genre, 43/96 ohne Modell, 7/96 ohne Beschreibung,
-  1/96 mit Video, 7/96 mit Code-Link
+- **Datenqualität:** 0/98 ohne Genre, 45/98 ohne Modell, 7/98 ohne Beschreibung,
+  1/98 mit Video, 7/98 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
