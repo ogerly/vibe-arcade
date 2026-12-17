@@ -21,7 +21,9 @@ Eine Datei `index.html` (≈ 36 KB) enthält HTML, CSS und JavaScript:
    - `<section class="filters">` mit Suche (`#fq`), Selektoren für Genre/Modell/
      Entwickler/Monat, Checkboxen „Mit Code"/„Mit Video", Sortierung, Reset
    - `<main class="grid" id="grid">` als Kartenraster
-   - `<footer>` mit Export / Import / „Auf games.js zurücksetzen"
+   - `<footer>` mit „Ähnliche Sammlungen" (Vorstellung ähnlicher Plattformen,
+     erster Eintrag VHC.eu mit Kontakt) sowie Export / Import /
+     „Auf games.js zurücksetzen"
    - `<dialog id="formDlg">` Erfassungs-/Bearbeitungsmodal
    - `<dialog id="detailDlg">` Detailansicht
    - `<datalist>`-Elemente als Autovervollständigung für Genre/Modell/Entwickler

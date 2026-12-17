@@ -4600,5 +4600,57 @@ window.GAMES = [
     descriptionEn: "A free coin-pusher RPG (Japanese): drop coins at the edge to summon adventurers and take on the boss with them — Awakening mode rains coins. PC or phone, no download.",
     videos: [],
     added: "2026-12-17"
+  },
+  {
+    id: "yukisawa",
+    name: "Yukisawa",
+    genre: ["Exploration", "Simulation"],
+    url: "https://yu.teddyaisi.chatgpt.site/",
+    developer: { name: "teddyaisi", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Durch die verschneiten Straßen von Yukisawa gehen oder über Laternen, Fluss und Bergschrein fliegen — geführter Spaziergang oder freie Erkundung.",
+    descriptionEn: "Walk the snowy streets of Yukisawa or fly over its lanterns, river and hilltop shrine — a guided walk or free exploration.",
+    videos: [],
+    added: "2026-12-17"
+  },
+  {
+    id: "asia-i-bunker-city",
+    name: "Asia I: Bunker City",
+    genre: ["Flight", "Exploration"],
+    url: "https://asia-i-bunker-city.bensouth.chatgpt.site/",
+    developer: { name: "bensouth", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "亚洲一号 · Asia I: die Bunker-Stadt in der dritten Person erkunden — freie Sicht, Steigen und Sinken, Schub, landen und zurückkehren.",
+    descriptionEn: "亚洲一号 · Asia I: explore Bunker City in third person — free look, rise and descend, boost, land and return.",
+    videos: [],
+    added: "2026-12-17"
+  },
+  {
+    id: "rms-titanic-deck-walk",
+    name: "RMS Titanic: Deck Walk",
+    genre: ["Exploration", "Adventure"],
+    url: "https://rmstitanic.app/explore/",
+    developer: { name: "Lumocraftworks", socials: ["https://github.com/lumocraftworks"] },
+    models: [],
+    code: "https://github.com/lumocraftworks/titanic",
+    description: "Die RMS Titanic im April 1912 begehen: Decks ablaufen, Sichtpunkte ansteuern und das ganze Schiff inspizieren — jede Prüfung ist dokumentiert, begrenzter Beleg bleibt als solcher gekennzeichnet.",
+    descriptionEn: "Walk the RMS Titanic in April 1912: explore the decks, visit viewpoints and inspect the whole ship — every check is documented, and limited evidence stays marked as such.",
+    videos: [],
+    added: "2026-12-17"
+  },
+  {
+    id: "lost-marbles-2",
+    name: "Lost Marbles 2",
+    genre: ["Puzzle", "Arcade", "Racing"],
+    url: "https://opengame.io/g/zunpkg3h46",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "49 Murmeln durch Portale in 16 Welten rennen lassen — Überlebens-Welttournee auf OpenGame.",
+    descriptionEn: "Race 49 marbles through portals to 16 worlds in a survival world tour, on OpenGame.",
+    videos: [],
+    added: "2026-12-17"
   }
 ];

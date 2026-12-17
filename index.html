@@ -190,6 +190,12 @@ footer .foot-social .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center
 footer .foot-note{margin:0;line-height:1.5}
 footer .foot-note b{color:var(--cyan);font-weight:900}
 .save-status{color:var(--cyan);font-size:.82rem}
+footer .foot-collections{margin-top:18px;padding-top:14px;border-top:1px dashed var(--line);display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+footer .foot-collections .col-title{margin:0;font-size:1rem}
+footer .col-list{margin:0;padding:0;list-style:none;display:grid;gap:6px;width:100%}
+footer .col-list li{line-height:1.5;color:var(--mut)}
+footer .col-list a{color:var(--cyan);text-decoration:none}
+footer .col-list a:hover{text-decoration:underline}
 footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1px dashed var(--line)}
 .toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,40px);opacity:0;z-index:50;pointer-events:none;
   background:var(--ink);color:#150f33;font-weight:800;padding:.6em 1.2em;border-radius:999px;box-shadow:0 12px 30px rgba(0,0,0,.5);
@@ -267,6 +273,16 @@ footer .tools{display:flex;gap:8px;flex-wrap:wrap;padding-top:14px;border-top:1p
         <a class="btn ghost small" href="https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20" target="_blank" rel="noopener" data-i18n="postWith">Mit #vibearcade posten</a>
       </div>
       <p class="foot-note" data-i18n-html="footNote">Du hast ein Spiel gebaut? <b>Schick den Link per DM</b> oder poste ihn mit <b>#vibearcade</b> — wir nehmen es in die Sammlung auf.</p>
+    </div>
+    <div class="foot-collections" id="collections">
+      <h2 class="col-title" data-i18n="colTitle">Ähnliche Sammlungen</h2>
+      <ul class="col-list">
+        <li>
+          <a href="https://vhc.eu/" target="_blank" rel="noopener noreferrer"><b>VHC.eu</b></a> — <span data-i18n="colVhc">Retro-Spiele-Sammlung von Michael Hirsing, meist mit Claude Opus gebaut — dazu ein Tool- und Lifehack-Bereich.</span>
+          <a href="https://www.skool.com/@michael-hirsing-5530?g=ki-pionier-community" target="_blank" rel="noopener noreferrer" data-i18n="colVhcContact">Kontakt: KI-Pionier-Community</a>
+        </li>
+      </ul>
+      <p class="foot-note" data-i18n-html="colNote">Du betreibst eine ähnliche Sammlung? Meld dich per <b>DM</b> — wir stellen sie hier vor.</p>
     </div>
     <span data-i18n-html="footerInfo">Vibe Arcade · Daten liegen in <code>games.js</code>.</span>
     <span class="save-status local-only" id="saveStatus" aria-live="polite"></span>
