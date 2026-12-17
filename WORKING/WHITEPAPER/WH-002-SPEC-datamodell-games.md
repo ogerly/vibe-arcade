@@ -78,29 +78,38 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-16)
+## Aktueller Datenbestand (Stand 2026-12-17)
 
-- **100 Spiele**
-- **Genres (29):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
-  Exploration, Fighting, Flight, Heist, Horror, MMO, Multiplayer, Open World,
-  Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike, Sandbox, Sea,
-  Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
-- **Modelle (10):** ChatGPT, Claude, Claude Fable 5.2, Eigenes RL-Modell (PPO),
-  GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6
-- **Entwickler (69):** u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
+- **299 Spiele**
+- **Genres (30):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
+  Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
+  Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
+  Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
+- **Modelle (16):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
+  Claude Opus, Eigenes RL-Modell (PPO), GPT Astra 6.2, GPT Astra 6.3,
+  GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini, Gemini 4 Neon, Grok, Qwen
+- **Entwickler (219):** die volle Liste steckt in `games.js` — sie umfasst die
+  bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
-  moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini, BloatMonster,
-  someshfengade, georgevibing, ameeet, vraserx, 117, j, jure, retro, sakidev,
-  johna, izkimar, chucky, medivhus, Thinklet.io, n200n, Echohive,
-  talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8 sowie die
-  OpenAI-Showcase-Autoren (u. a. Peter Vidani, Thomas Ricouard, Eric Provencher,
-  Katia Gil Guzman, VB Srivastav, Gabriel Chua, OVRFLO, mossmere, mesq, jav, cheekycress64, wybaby168, lovisdotio, Max Liebscher, Sam Aoteman, AMIX, Pradeep Kapoor, Max7, Morax, charlsyang, metalturtle)
-- **Datenqualität:** 0/100 ohne Genre, 46/100 ohne Modell, 7/100 ohne
-  Beschreibung, 1/100 mit Video, 7/100 mit Code-Link
+  moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini,
+  BloatMonster, someshfengade, georgevibing, ameeet, vraserx, 117, j, jure,
+  retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io, n200n,
+  Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8,
+  die OpenAI-Showcase-Autoren sowie alle Autoren aus dem Batch 2026-12-17)
+- **Datenqualität:** 0/299 ohne Genre, 48/299 ohne Modell, 7/299 ohne
+  Beschreibung, 2/299 mit Video, 13/299 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
 > Showcase-Detailseite.
+
+> Quelle des Batch vom 2026-12-17 (+199 Einträge): Abgleich gegen
+> <https://github.com/momozi1996/awesome-gpt-6.3-astra-games> (README +
+> `games.yaml`, Stand 2026-12-15, CC BY 4.0) — Kurzbeschreibungen der Liste
+> übersetzt (DE/EN); dazu 7 Einzel-Zugänge des Owners (Zackson, SlamClay,
+> Nekomu, Iso-RPG-Engine, Meng To Room 07, Summit Valley, Northline).
+> 137 Covers stammen aus dem Screenshot-Bestand der Liste
+> (`assets/screenshots/`). Details: WP-2026-12-17-RES-INTAKE.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
