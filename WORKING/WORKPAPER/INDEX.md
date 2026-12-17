@@ -12,6 +12,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-17-RES-INTAKE-7-x-feed-batch.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-6-skybench-batch.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-5-plattformen.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-4-chirostudio.md | closed | RES | 2026-12-17 |
