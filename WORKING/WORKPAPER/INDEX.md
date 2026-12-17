@@ -3,6 +3,7 @@
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
 | WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | open | ARCH | 2026-12-14 |
+| WP-2026-12-17-MKT-DOCU-readme-sammlung-issues.md | open | MKT | 2026-12-17 |
 
 ## Geschlossen
 
