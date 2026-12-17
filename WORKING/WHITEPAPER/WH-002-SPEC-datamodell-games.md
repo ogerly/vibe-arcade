@@ -80,27 +80,28 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-17)
 
-- **340 Spiele**
+- **353 Spiele**
 - **Genres (30):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
   Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
-- **Modelle (17):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
-  Claude Opus, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO), GPT Astra 6.2,
-  GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini, Gemini 4 Neon,
-  Grok, Qwen
-- **Entwickler (239):** die volle Liste steckt in `games.js` — sie umfasst die
+- **Modelle (19):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
+  Claude Opus, Claude Opus 5, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO),
+  GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini,
+  Gemini 4 Neon, Grok, MiniMax M4, Qwen
+- **Entwickler (242):** die volle Liste steckt in `games.js` — sie umfasst die
   bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
   moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini,
   BloatMonster, someshfengade, georgevibing, ameeet, vraserx, 117, j, jure,
   retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io, n200n,
   Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8,
-  die OpenAI-Showcase-Autoren sowie alle Autoren der Batch 2026-12-17)
-- **Datenqualität:** 0/340 ohne Genre, 83/340 ohne Modell, 7/340 ohne
-  Beschreibung, 2/340 mit Video, 19/340 mit Code-Link
-- **Cover:** 340/340 (Rest über Headless-Chrome-Startseiten-Screenshots
-  ergänzt, siehe WP-2026-12-17-RES-SCRN)
+  die OpenAI-Showcase-Autoren, die Batch-Autoren vom 2026-12-17 sowie
+  Chiro Visuals und Amiro)
+- **Datenqualität:** 1/353 ohne Genre (Lightwire, unbekannt), 86/353 ohne
+  Modell, 7/353 ohne Beschreibung, 2/353 mit Video, 20/353 mit Code-Link
+- **Cover:** 353/353 (Liste-Screenshots + Headless-Chrome-Startseiten-
+  Screenshots, siehe WP-2026-12-17-RES-SCRN)
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die

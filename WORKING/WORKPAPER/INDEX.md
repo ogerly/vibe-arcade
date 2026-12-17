@@ -9,6 +9,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-17-RES-INTAKE-4-chirostudio.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-SCRN-cover-screenshots.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-3-patchgg-batch.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-2-spiele-nachtrag.md | closed | RES | 2026-12-17 |
