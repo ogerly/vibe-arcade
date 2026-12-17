@@ -2,6 +2,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| WP-2026-12-17-ARCH-UI-hintergrund-teilen-deeplink.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-17-ARCH-AUTH-login-x-google-ohne-abo.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-17-ARCH-VOTE-voting-rangliste.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | open | ARCH | 2026-12-14 |
