@@ -24,3 +24,6 @@ dist/
 .DS_Store
 Thumbs.db
 *.swp
+
+# Temporaere Chrome-Screenshots (eigene Aktion)
+.shots/
