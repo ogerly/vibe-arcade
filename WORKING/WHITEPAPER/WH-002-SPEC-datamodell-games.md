@@ -80,28 +80,32 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-17)
 
-- **357 Spiele**
-- **Genres (30):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
+- **407 Spiele**
+- **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
-  Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
-- **Modelle (19):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
-  Claude Opus, Claude Opus 5, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO),
-  GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini,
-  Gemini 4 Neon, Grok, MiniMax M4, Qwen
-- **Entwickler (245):** die volle Liste steckt in `games.js` — sie umfasst die
+  Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Survival, Tech-Demo,
+  Zombie
+- **Modelle (29):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
+  Claude Opus, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6,
+  Claude Sonnet 5.6, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO),
+  Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
+  GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
+  MiniMax M4, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
+- **Entwickler (268):** die volle Liste steckt in `games.js` — sie umfasst die
   bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
   moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini,
   BloatMonster, someshfengade, georgevibing, ameeet, vraserx, 117, j, jure,
   retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io, n200n,
   Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8,
-  die OpenAI-Showcase-Autoren, die Batch-Autoren vom 2026-12-17 sowie
-  Chiro Visuals und Amiro)
-- **Datenqualität:** 1/357 ohne Genre (Lightwire, unbekannt), 88/357 ohne
-  Modell, 7/357 ohne Beschreibung, 2/357 mit Video, 20/357 mit Code-Link
-- **Cover:** 357/357 (Liste-Screenshots + Headless-Chrome-Startseiten-
-  Screenshots, siehe WP-2026-12-17-RES-SCRN)
+  die OpenAI-Showcase-Autoren, die Batch-Autoren vom 2026-12-17, Chiro
+  Visuals, Amiro, Matthew Berman und die SkyBench-Bauer)
+- **Datenqualität:** 1/407 ohne Genre (Lightwire, unbekannt), 103/407 ohne
+  Modell, 7/407 ohne Beschreibung, 2/407 mit Video, 23/407 mit Code-Link
+- **Cover:** 407/407 (Liste-Screenshots, Headless-Chrome-Startseiten-
+  Screenshots und SkyBench-Previews, siehe WP-2026-12-17-RES-SCRN und
+  WP-…-RES-INTAKE-6)
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
