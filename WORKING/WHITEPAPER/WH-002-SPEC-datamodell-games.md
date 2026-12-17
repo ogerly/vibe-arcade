@@ -80,15 +80,16 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-17)
 
-- **299 Spiele**
+- **307 Spiele**
 - **Genres (30):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
   Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Tech-Demo, Zombie
-- **Modelle (16):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
-  Claude Opus, Eigenes RL-Modell (PPO), GPT Astra 6.2, GPT Astra 6.3,
-  GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini, Gemini 4 Neon, Grok, Qwen
-- **Entwickler (219):** die volle Liste steckt in `games.js` — sie umfasst die
+- **Modelle (17):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
+  Claude Opus, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO), GPT Astra 6.2,
+  GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6, GPT-6, Gemini, Gemini 4 Neon,
+  Grok, Qwen
+- **Entwickler (225):** die volle Liste steckt in `games.js` — sie umfasst die
   bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
   moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini,
@@ -96,8 +97,8 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io, n200n,
   Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8,
   die OpenAI-Showcase-Autoren sowie alle Autoren aus dem Batch 2026-12-17)
-- **Datenqualität:** 0/299 ohne Genre, 48/299 ohne Modell, 7/299 ohne
-  Beschreibung, 2/299 mit Video, 13/299 mit Code-Link
+- **Datenqualität:** 0/307 ohne Genre, 53/307 ohne Modell, 7/307 ohne
+  Beschreibung, 2/307 mit Video, 17/307 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die

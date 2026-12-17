@@ -9,6 +9,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-17-RES-INTAKE-2-spiele-nachtrag.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-spiele-uebernahme-awesomelist.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-16-FLD-DATA-strada-wishcraft.md | closed | FLD | 2026-12-16 |
 | closed/WP-2026-12-16-FLD-DATA-2spiele.md | closed | FLD | 2026-12-16 |
