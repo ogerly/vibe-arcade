@@ -9,6 +9,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-18-RES-INTAKE-2-webiswild-yc.md | closed | RES | 2026-12-18 |
 | closed/WP-2026-12-17-MKT-DOCU-readme-sammlung-issues.md | closed | MKT | 2026-12-17 |
 | closed/WP-2026-12-17-ARCH-UI-hintergrund-teilen-deeplink.md | closed | ARCH | 2026-12-17 |
 | closed/WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | closed | ARCH | 2026-12-14 |
