@@ -5406,5 +5406,44 @@ window.GAMES = [
     descriptionEn: "A Japanese mecha arena game (GameRush): the aiming circle starts auto-fire, three mecha with transformations — a jet with six homing shots (Reppu), a front shield plus beam (Kongo), a 30-second moon form (Getsuei). 3v3 team battles to 9 kills, 1v1 duels to 3, 120 seconds.",
     videos: [],
     added: "2026-12-17"
+  },
+  {
+    id: "mad-steez",
+    name: "MAD STEEZ",
+    genre: ["Sport", "Arcade"],
+    url: "https://madsteez.lol/",
+    developer: { name: "madsteezgame", socials: ["https://x.com/madsteezgame"] },
+    models: [],
+    code: "",
+    description: "Freestyle-Skifahren im Browser (Desktop und Handy): Corks, Grabs, Rails und Nose-Butters über Blackridge, Japow Forest und Cyberslope — mit Challenges, Score-Fenster, Achievements und Chat.",
+    descriptionEn: "A free 3D browser freestyle ski game: throw corks, grabs, rails and nose butters across Blackridge, Japow Forest and Cyberslope — with challenges, a scoring window, achievements and chat. Desktop or phone, no download.",
+    videos: [],
+    added: "2026-12-18"
+  },
+  {
+    id: "100-men-vs-1-gorilla",
+    name: "100 Men vs 1 Gorilla",
+    genre: ["Action", "Multiplayer"],
+    url: "https://100menvs1gorilla.com/",
+    developer: { name: "maxmej", socials: ["https://x.com/maxmej_gaming"] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Der Meme als Echtzeit-Mehrspieler-Spiel (Modelle mit Blender, laut Entwickler mit Astra 6.3): Seite wählen und Zweiminuten-Runden spielen — als Mensch mit Spielern und Bots den Gorilla ausknocken (Sprung über die Schockwelle, Punch beim Aufkommen), als Gorilla alle 100 erledigen oder die Zeit überstehen. Ohne Account.",
+    descriptionEn: "The meme as a real-time multiplayer game (Blender models, per the developer with Astra 6.3): pick a side and play two-minute rounds — as a human, team up with players and bots to knock out the gorilla (jump over the shockwave, land a punch on the way down); as the gorilla, knock out all 100 or survive until time runs out. No account needed.",
+    videos: [],
+    added: "2026-12-18"
+  },
+  {
+    id: "hoccer",
+    name: "HOCCER",
+    genre: ["Sport", "Multiplayer"],
+    url: "https://hole-in-box-arena.phoenix-murata.chatgpt.site/",
+    developer: { name: "phoenix-murata", socials: [] },
+    models: ["ChatGPT"],
+    code: "",
+    description: "Soccer trifft Hockey als 3-gegen-3 in der Arena (japanisch/englisch, Pixel- und Realismus-Ansicht): Bälle passen und von den Wänden abfälschen, um aus der eigenen Hälfte zu treffen — 90 Sekunden, erstes Tor zum 3:3-Sieg, Online-Matches mit Einladungslink, CPU-Stufen und Zweispieler am selben Bildschirm.",
+    descriptionEn: "Soccer meets hockey as a 3v3 arena game (Japanese/English, pixel and realistic views): pass and bank shots off walls to score from your own half — 90 seconds, first to three, online matches with invite links, CPU levels and two players on one screen.",
+    videos: [],
+    added: "2026-12-18"
   }
 ];

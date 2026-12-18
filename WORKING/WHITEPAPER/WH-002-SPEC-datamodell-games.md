@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-17)
+## Aktueller Datenbestand (Stand 2026-12-18)
 
-- **407 Spiele**
+- **418 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,20 +92,20 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (268):** die volle Liste steckt in `games.js` — sie umfasst die
+- **Entwickler (279):** die volle Liste steckt in `games.js` — sie umfasst die
   bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981, openai,
   realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba, aianddesign,
   moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson Mancini,
   BloatMonster, someshfengade, georgevibing, ameeet, vraserx, 117, j, jure,
   retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io, n200n,
   Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat, lexn8,
-  die OpenAI-Showcase-Autoren, die Batch-Autoren vom 2026-12-17, Chiro
+  die OpenAI-Showcase-Autoren, die Batch-Autoren vom 2026-12-17/18, Chiro
   Visuals, Amiro, Matthew Berman und die SkyBench-Bauer)
-- **Datenqualität:** 1/407 ohne Genre (Lightwire, unbekannt), 103/407 ohne
-  Modell, 7/407 ohne Beschreibung, 2/407 mit Video, 23/407 mit Code-Link
-- **Cover:** 407/407 (Liste-Screenshots, Headless-Chrome-Startseiten-
-  Screenshots und SkyBench-Previews, siehe WP-2026-12-17-RES-SCRN und
-  WP-…-RES-INTAKE-6)
+- **Datenqualität:** 1/418 ohne Genre (Lightwire, unbekannt), 103/418 ohne
+  Modell, 7/418 ohne Beschreibung, 2/418 mit Video, 23/418 mit Code-Link
+- **Cover:** 418/418 (Liste-Screenshots, Headless-Chrome-Startseiten-
+  Screenshots, SkyBench-Previews und ein Owner-Cover, siehe
+  WP-2026-12-17-RES-SCRN und RES-INTAKE-Workpapers)
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
