@@ -28,9 +28,10 @@ Eine Datei `index.html` (≈ 36 KB) enthält HTML, CSS und JavaScript:
    - `<dialog id="detailDlg">` Detailansicht
    - `<datalist>`-Elemente als Autovervollständigung für Genre/Modell/Entwickler
 
-2. **Fremd-Skripte (Zeile 282–283)**
-   - `three.js` r128 von `cdnjs.cloudflare.com` (Hintergrund)
-   - `games.js` — setzt `window.GAMES`
+2. **Fremd-Skripte (Stand 2026-12-18)**
+   - `games.js` — setzt `window.GAMES` (three.js wurde entfernt; der
+     Hintergrund ist jetzt ein reines CSS-Layer-Set, siehe unten).
+   - YouTube-Embeds (`youtube-nocookie.com`, erst nach Klick geladen).
 
 3. **Anwendungs-Skript (ab Zeile 284)** — klassisches IIFE-Skript, kein Modul.
 
@@ -49,8 +50,9 @@ window.GAMES (games.js)
 - **Persistenz:** `localStorage`-Key `vibearcade.v1`. Beim Start liest `load()`
   zuerst `localStorage`, fällt sonst auf `window.GAMES` zurück. `normalize()`
   bereinigt jeden Datensatz und verwirft Einträge ohne `name` und `url`.
-- **Kein Backend, kein Netzwerk außer:** three.js-CDN und YouTube-Embeds
-  (`youtube-nocookie.com`, erst nach Klick geladen).
+- **Kein Backend, kein Netzwerk außer:** YouTube-Embeds
+  (`youtube-nocookie.com`, erst nach Klick geladen). Die Seite lädt seit
+  2026-12-18 ohne Dritt-Ressourcen (three.js-CDN entfernt).
 - **Export/Import:** Export erzeugt `games.js`-Quelltext aus dem Speicher;
   Import ergänzt nur Einträge mit unbekanntem Link; Reset löscht den
   `localStorage`-Key und lädt `games.js` neu.
@@ -92,7 +94,9 @@ public/images/{id}.png   (Fallback: .jpg, .jpeg, .webp)
 | `openForm(id)` | Erfassungs-/Bearbeitungsdialog |
 | `setFilter()` / `resetFilters()` | Filterzustand setzen/zurücksetzen |
 | `toast(msg)` | Kurzmeldung |
-| `scene3d()` | three.js-Partikelhintergrund (500 Punkte, Render-Loop) |
+| `shareUrl(g)` | X-Intent-URL je Spiel (Deep-Link, #VibeArcade, @Entwickler, Genre/Modell, Code-Link; 280-Zeichen-Kürzung) |
+| `xHandle(g)` | X-Handle aus `developer.socials` extrahieren |
+| `deepLink(g)` | `?spiel={id}`-Adresse eines Spiels |
 | `coverImg(id)` | Vorschaubild per ID-Konvention (WebP-first) |
 
 Produktionsmodus: `tools/build.mjs` setzt im Meta-Tag
@@ -114,8 +118,12 @@ Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 ## Designentscheidungen / Constraints
 
 - **Zero-Build:** direkte Auslieferung der Quelldateien, kein Bundler.
-- **Progressive Degradation:** ohne three.js bleibt die Seite funktionsfähig,
-  nur der Hintergrund entfällt (explizit im README dokumentiert).
+- **Progressive Degradation:** ohne CSS-Hintergrund (`.bg-fx`) bleibt die
+  Seite funktionsfähig; der Hintergrund ist seit 2026-12-18 ein reines
+  CSS-Layer-Set (keine Bibliothek, keine externe Datei).
+- **Teilen + Deep-Link:** jeder Spiel-Link `?spiel={id}` öffnet das
+  Detail-Modal automatisch; der X-Teilen-Button verlinkt Entwickler
+  (`@handle` aus `socials`) und immer `#VibeArcade`.
 - **Single-File-Frontend:** CSS und JS sind bewusst inline, um Deployment
   auf statisches Hosting zu vereinfachen.
 - **Lokale Datenhoheit:** Im Dev-Modus hat `localStorage` Vorrang, wird aber
@@ -127,4 +135,6 @@ Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 - Kein automatisiertes Test-/Build-Setup, keine Lint-/Formatkonfiguration.
 - Manueller Export-Schritt: `games.js` kann von `localStorage` abweichen,
   bis exportiert und committet wurde.
-- three.js wird von externem CDN geladen (Offline-Betrieb nur mit lokaler Kopie).
+- X-Cards zeigen die Seiten-Meta statt Spiel-Cover; dynamische `og:`-Tags
+  bei `?spiel=`-Aufrufen (Worker-HTML-Rewrite) sind als Ausbau-Stufe 2
+  geplant (WP-2026-12-17-ARCH-UI).

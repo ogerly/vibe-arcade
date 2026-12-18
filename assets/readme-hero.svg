@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Vibe Arcade">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#160b33"/>
+      <stop offset="1" stop-color="#0b1c3d"/>
+    </linearGradient>
+  </defs>
+  <rect width="880" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="70" y="140" width="26" height="26" rx="4" fill="#ff3d9a"><animate attributeName="y" values="140;112;140" dur="4s" repeatCount="indefinite"/></rect>
+  <rect x="140" y="58" width="22" height="22" rx="4" fill="#22e6ff"><animate attributeName="y" values="58;92;58" dur="5s" repeatCount="indefinite"/></rect>
+  <rect x="726" y="92" width="24" height="24" rx="4" fill="#ffd23f"><animate attributeName="y" values="92;62;92" dur="4.5s" repeatCount="indefinite"/></rect>
+  <rect x="640" y="150" width="20" height="20" rx="4" fill="#7dff6b"><animate attributeName="y" values="150;122;150" dur="5.5s" repeatCount="indefinite"/></rect>
+  <circle cx="252" cy="148" r="7" fill="#8b5cff"><animate attributeName="cy" values="148;118;148" dur="6s" repeatCount="indefinite"/></circle>
+  <circle cx="560" cy="46" r="6" fill="#ff3d9a"><animate attributeName="cy" values="46;28;46" dur="3.8s" repeatCount="indefinite"/></circle>
+  <text x="440" y="98" text-anchor="middle" font-family="Arial Black,Arial,sans-serif" font-size="54" font-weight="900" fill="#ffffff" letter-spacing="6">VIBE ARCADE</text>
+  <text x="440" y="138" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" fill="#22e6ff" letter-spacing="3">AI-BUILT GAMES · PLAY IN YOUR BROWSER<animate attributeName="opacity" values="1;.35;1" dur="2.4s" repeatCount="indefinite"/></text>
+  <text x="440" y="180" text-anchor="middle" font-family="Courier New,monospace" font-size="16" fill="#ffd23f">▸ PRESS PLAY<animate attributeName="opacity" values="1;.1;1" dur="1.6s" repeatCount="indefinite"/></text>
+</svg>

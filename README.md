@@ -1,224 +1,133 @@
 # Vibe Arcade
 
-**Live:** https://vibe-arcade.onlinedemo44.workers.dev/
+<a href="https://vibe-arcade.onlinedemo44.workers.dev/"><img src="assets/readme-hero.svg" alt="Vibe Arcade — AI-built games, play in your browser" width="100%"></a>
 
-A playful collection of games built with AI. A single static page with a
-three.js background, filters and a local-only modal for adding new games.
-No backend, no frameworks.
+**A curated collection of games built with AI — every one playable right in
+your browser. No download, no account, no paywall.**
+
+**Live:** https://vibe-arcade.onlinedemo44.workers.dev/ ·
+**X:** [@online_dem51647](https://x.com/online_dem51647) ·
+**Hashtag:** #VibeArcade
 
 *Deutsch: [README.de.md](./README.de.md)*
 
-## Features
+## The collection
 
-- Card grid of all games with 3D tilt and a three.js background
-- Filters at the top: search, genre, AI model, developer, month added,
-  "With code", "With video"
+**418 games · 31 genres · 279 developers** (as of 2026-12-18).
+The latest additions — every tile opens the game directly on the live page:
+
+<!-- grid:start -->
+| [![HOCCER](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hoccer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hoccer) | [![100 Men vs 1 Gorilla](https://github.com/ogerly/vibe-arcade/raw/master/public/images/100-men-vs-1-gorilla.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=100-men-vs-1-gorilla) | [![MAD STEEZ](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mad-steez.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mad-steez) | [![ASTRA MECHA](https://github.com/ogerly/vibe-arcade/raw/master/public/images/astra-mecha.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=astra-mecha) |
+| [![Trash Panda XXL](https://github.com/ogerly/vibe-arcade/raw/master/public/images/trash-panda-xxl.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=trash-panda-xxl) | [![Pixel Grand Prix](https://github.com/ogerly/vibe-arcade/raw/master/public/images/pixel-grand-prix.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=pixel-grand-prix) | [![Open Racer: Portimão](https://github.com/ogerly/vibe-arcade/raw/master/public/images/open-racer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=open-racer) | [![Wakefire](https://github.com/ogerly/vibe-arcade/raw/master/public/images/wakefire.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=wakefire) |
+| [![Kaalavandi](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaalavandi.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaalavandi) | [![Street Tales (حكاوي الحارة)](https://github.com/ogerly/vibe-arcade/raw/master/public/images/street-tales.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=street-tales) | [![Open Roads (TypeGPU Kit)](https://github.com/ogerly/vibe-arcade/raw/master/public/images/open-roads-typegpu.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=open-roads-typegpu) | [![Noniv WebGPU Ocean](https://github.com/ogerly/vibe-arcade/raw/master/public/images/noniv-webgpu-ocean.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=noniv-webgpu-ocean) |
+
+➡️ **[All 418 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+<!-- grid:end -->
+
+## How it works
+
+One static page, zero backend: the game data lives in
+[`games.js`](./games.js), the UI in [`index.html`](./index.html). Browse the
+cards, filter by genre, AI model, developer or month, search, and hit play —
+the game opens in a new tab. Every game has a **share button for X**: it
+links the game, tags the developer (`@handle`) and always carries
+**#VibeArcade**. Deep links like
+[`?spiel=mad-steez`](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mad-steez)
+open the game's page automatically.
+
+## Submitting a game
+
+1. **X DM** to [@online_dem51647](https://x.com/online_dem51647) — a link is enough
+2. **X post with #VibeArcade** — the share button on the site opens the composer
+3. **GitHub issue** with the
+   [submission form](https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml)
+   (label `new`)
+
+Then the maintainer does the rest: research, entry in `games.js` with cover
+image and German/English description, build and deploy. The issue is closed
+once the game is live.
+
+## The site in detail
+
+<details>
+<summary><b>Features</b></summary>
+
+- Card grid with cover images (600×600 WebP, auto-optimized at build time)
+- Filters: search, genre, AI model, developer, month added, "With code",
+  "With video" — clicking any chip applies the matching filter
 - Sorting: newest, oldest, name, developer
-- Clicking a genre, model or developer chip applies the matching filter
 - Detail view with description, social links and YouTube embedding
   (loaded only after a click, via `youtube-nocookie.com`)
-- **Bilingual UI (i18n):** English is the default on the published site,
-  German is available via the language switch (`DE` / `EN`). Locally the page
-  defaults to German. UI strings live in `i18n.js`; game descriptions are stored
-  in `games.js` as `description` (German) and `descriptionEn` (English).
-- **X presence:** follow button in the header and social block in the footer;
-  submissions by DM to [@online_dem51647](https://x.com/online_dem51647) or as a
-  post with **#vibearcade** (prefilled post button)
-- **Local authoring only:** the "Add game" modal, edit/delete, export/import
-  and reset are available in local development only. The published Cloudflare
-  site has no form and reads directly from `games.js`.
+- Share button per game (X intent, pre-filled text + deep link)
+- Deep links `?spiel={id}` open the game page directly
+- Bilingual UI (i18n): English default on the live site, German available —
+  UI strings in `i18n.js`, descriptions in `games.js`
+  (`description` German, `descriptionEn` English)
+- "Similar collections" section: other curators collecting AI games
+  (e.g. [VHC.eu](https://vhc.eu/), [SkyBench](https://skybench.advancedsuperintelligence.workers.dev/))
+- Local authoring only: the "Add game" modal, edit/delete, export/import and
+  reset exist in local development only; the live site is read-only
 
-## Start locally
+</details>
 
-Requirement: Node.js ≥ 18.
-
-```bash
-npm install     # once (wrangler as devDependency)
-npm run dev     # -> http://localhost:8000
-```
-
-The dev server (`tools/dev-server.mjs`) serves the page and **persists changes
-directly into `games.js`** via `PUT /api/games` (atomic: `games.js.tmp` →
-`games.js`). The status line in the footer shows `Saved to games.js`. Changes
-are not committed automatically; commit them yourself when you are ready.
-
-Without Node you can run `python3 -m http.server 8000` — the page works, but
-**autosave is unavailable** (no write endpoint). In that case use
-**⬇ Export games.js** and replace the file manually.
-
-**Published version (`npm run build` / `deploy`):** the build sets
-`<meta name="vibe-arcade-mode" content="prod">`. On the live site local tools
-are removed, localStorage is ignored, and every visit shows the current
-`games.js`. The page starts in English and can be switched to German.
-
-The page loads three.js (r128) from `cdnjs.cloudflare.com`. For a fully offline
-copy, download `three.min.js`, place it in the project and adjust the
-`<script>` tag in `index.html`. Without three.js the page still works, only the
-background is missing.
-
-## Adding a game (local)
-
-1. Click **＋ Spiel aufnehmen**, fill in the modal. Required fields are game
-   name and game URL. The English description is optional (`descriptionEn`),
-   used on the English site.
-2. **Local (dev server):** `games.js` is updated automatically — no export
-   needed; commit afterwards.
-3. Without the dev server: **⬇ Export games.js**, put the file into the
-   project, commit.
-4. **Published site:** no authoring UI. Visitors can suggest games via
-   [GitHub Issues](https://github.com/ogerly/vibe-arcade/issues/new?template=spiel-einreichen.yml)
-   or [X @online_dem51647](https://x.com/online_dem51647).
-
-Notes:
-
-- Duplicate games (same URL) are rejected.
-- **⬆ Import** only adds games whose URL does not exist yet.
-- **↺ Reset to games.js** discards local browser changes and reloads the list.
-- The dev server binds to `127.0.0.1` only and never serves `.env`, `WORKING/`
-  or `tools/`.
-- When `games.js` changes, new games are merged into an existing browser state
-  automatically (seed signature).
-
-## Preview images
-
-Cards and the detail view show an image automatically if it exists here:
-
-```
-public/images/{id}.png
-```
-
-`{id}` is the `id` from `games.js` — e.g. `shuto-edenfall` →
-`public/images/shuto-edenfall.png`.
-
-- Display: **square** (`aspect-ratio: 1/1`) on cards and in the detail view
-  (there limited to `max-height: 340px`); grid from 300 px card width.
-- **Optimization:** `npm run build` turns every image into `{id}.webp` at
-  600×600 px (cover crop, quality 82) and puts only that file into `dist/`.
-  Originals stay in the repo.
-- Load order in the browser: `.webp` → `.png` → `.jpg` → `.jpeg`
-  (dev uses originals, live uses the optimized WebP).
-- If the file is missing, an emoji placeholder is shown. No change to
-  `games.js` is needed — the mapping uses the ID only.
-
-## Data format
-
-`games.js` sets `window.GAMES` to a list of objects:
+<details>
+<summary><b>Data format (<code>games.js</code>)</b></summary>
 
 ```js
-{
+window.GAMES = [{
   id: "breakwater",                 // unique slug, matches image filename
   name: "Breakwater",
-  genre: ["Puzzle"],                // empty = "Unsorted"
+  genre: ["Shooter"],               // empty = "Unsorted"
   url: "https://…",                 // game link (required)
   developer: { name: "RezAIT00", socials: ["https://github.com/RezAIT00"] },
-  models: ["Claude Fable 5.2"],     // empty = "Unknown"
+  models: ["GPT Astra 6.3"],        // empty = "Unknown"
   code: "https://github.com/…",     // optional
   description: "…",                 // German description (optional)
   descriptionEn: "…",               // English description (optional)
   videos: ["https://www.youtube.com/watch?v=…"],
   added: "2026-12-14"               // date added
-}
+}];
 ```
 
-## Internationalization (i18n)
+Cover images follow the convention `public/images/{id}.png|jpg|webp`
+(filename = id); the build turns them into 600×600 WebP tiles.
 
-- `i18n.js` holds all UI strings for `de` and `en` plus display mappings for
-  terms such as `Strategie` → `Strategy`.
-- `index.html` uses `data-i18n*` attributes for static markup and the `t()`
-  helper for dynamic text. The selected language is stored in
-  `localStorage['vibearcade.lang']`.
-- Default language: `en` in the production build, `de` locally.
-- Game descriptions: `description` (German) and `descriptionEn` (English);
-  the English page falls back to the German text if no English description
-  exists.
-- README: English (`README.md`) and German (`README.de.md`).
+</details>
 
-## Blog & Social
+<details>
+<summary><b>Run & deploy (for developers)</b></summary>
 
-- [`social.md`](./social.md) — German blog article about the collection
-  including a short X version, usable for blog, newsletter or thread.
-- [`PROJEKTE.md`](./PROJEKTE.md) — non-game AI projects (e.g. films, rendering
-  experiments), intentionally outside `games.js`.
-
-## Submitting games (community)
-
-Three ways to suggest a game:
-
-1. **X DM** to [@online_dem51647](https://x.com/online_dem51647) — a link is enough.
-2. **X post with #vibearcade** — the button on the page opens the composer prefilled.
-3. **GitHub issue**: under **Issues → New issue → Spiel einreichen** there is a
-   form with the same fields as the modal.
-
-Submitted games are reviewed by the maintainer and added to `games.js`.
-The page links these channels at the top (banner) and bottom (footer).
-
-## Deploying (Cloudflare Workers)
-
-Live: **https://vibe-arcade.onlinedemo44.workers.dev/**
-
-Served via **Cloudflare Workers**, not GitHub Pages. GitHub is code storage only.
-
-### Manual
-
-Upload `index.html`, `i18n.js`, `games.js` and `public/` to Cloudflare.
-Repeat after every change.
-
-### With Wrangler (recommended)
+Requires Node.js ≥ 18.
 
 ```bash
-npx wrangler login          # once, or set CLOUDFLARE_API_TOKEN
-npm run deploy              # builds dist/ and deploys
-npm run preview             # local preview via wrangler dev
+npm install     # once (wrangler as devDependency)
+npm run dev     # -> http://127.0.0.1:8000, autosave writes games.js
+npm run deploy  # builds dist/ and deploys to Cloudflare Workers
 ```
 
-`npm run deploy` runs `tools/build.mjs` first. The build copies **only**
-`index.html`, `i18n.js`, `games.js` and `public/` into `dist/`; `wrangler.toml`
-points `[assets] directory = "./dist"` there. Therefore `.env`, `WORKING/`
-or `tools/` can never be uploaded accidentally.
+- The dev server persists changes directly into `games.js`
+  (`PUT /api/games`, atomic). Without Node, `python3 -m http.server` works
+  but has no autosave — use **⬇ Export games.js** instead.
+- The live site is read-only (`vibe-arcade-mode=prod` meta tag, set by the
+  build): no forms, no localStorage, straight from `games.js`.
+- Deployment: Cloudflare Workers (`wrangler.toml` → `dist/`); GitHub is code
+  storage only. Secrets live in `.env` (never committed).
+- Regenerate the cover grid above: `node tools/readme-grid.mjs`
+  (optional count argument, default 12).
+- Project structure: `index.html` (page), `i18n.js` (translations),
+  `games.js` (data), `tools/` (dev server, build, grid), `public/images/`
+  (covers), `WORKING/` (AAMS documentation).
 
-Required environment variables (in `.env`, not in the repo):
-`CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`.
+</details>
 
-## Social media
+## Similar collections
 
-Hashtag suggestions (check availability before use):
-
-- `#VibeArcade` (main label)
-- `#MadeWithAI`, `#AIGames`, `#VibeCoding` (reach)
-
-Template for a post about a new game:
-
-```
-🕹️ New in Vibe Arcade: <game name>
-by <@developer> · built with <model>
-<game link>
-#VibeArcade #VibeCoding
-```
-
-Template for the community call:
-
-```
-Built a game with AI? Send us the link.
-Name, genre, link, model and a short text are enough.
-Reply with #VibeArcade or open an issue: <repo link>
-```
-
-## Project structure
-
-```
-index.html                    Page (HTML, CSS, JS in one file)
-i18n.js                       UI translations (de/en)
-games.js                      Game data (description + descriptionEn)
-tools/dev-server.mjs          Local server + autosave (writes games.js)
-tools/build.mjs               Build -> dist/ (only delivery files)
-public/images/                Preview images, filename = id (e.g. shuto-edenfall.png)
-wrangler.toml                 Cloudflare Workers configuration
-package.json                  Scripts: dev, build, deploy, preview
-dist/                         Build output (not versioned)
-.github/ISSUE_TEMPLATE/       Submission form
-WORKING/                      AAMS documentation
-README.md / README.de.md      English / German documentation
-```
+- **[VHC.eu](https://vhc.eu/)** — retro-games collection by Michael Hirsing,
+  mostly built with Claude Opus, plus a tool & lifehack section.
+  Contact: [KI-Pionier community (Skool)](https://www.skool.com/@michael-hirsing-5530?g=ki-pionier-community)
+- **[SkyBench](https://skybench.advancedsuperintelligence.workers.dev/)** —
+  an AI 3D world benchmark: 70+ live worlds, blind battles and an Elo
+  ranking. Like-minded, not an official partner.
 
 ## License & content
 

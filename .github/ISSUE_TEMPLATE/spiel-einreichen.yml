@@ -1,7 +1,7 @@
 name: Spiel einreichen
 description: Ein mit KI gebautes Spiel für den Vibe Arcade vorschlagen
 title: "[Spiel] "
-labels: ["einreichung"]
+labels: ["new"]
 body:
   - type: input
     id: name

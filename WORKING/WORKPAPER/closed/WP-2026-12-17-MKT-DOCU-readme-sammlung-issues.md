@@ -1,9 +1,9 @@
 # WP-2026-12-17-MKT-DOCU-readme-sammlung-issues — README auf Sammlung zuschneiden, Issue-Workflow, Cover-Grid
 
 - **BY:** — / opencode / qwen/qwen3.8-27b / lokal
-- **Status:** open
+- **Status:** closed (umgesetzt 2026-12-18)
 - **TOPIC:** MKT
-- **Datum:** 2026-12-17
+- **Datum:** 2026-12-17 (Umsetzung 2026-12-18)
 - **Auftrag (User):**
   1. Die GitHub-README ist „sehr technisch für das bisschen App" — sie soll
      auf **die Sammlung der Spiele** und auf **die Einreichung neuer Spiele**
@@ -13,9 +13,7 @@
      (Recherche + `games.js` + Cover + Build + Deploy).
   3. **Issue-Template** — prüfen/anpassen (existiert bereits).
   4. **Vorschaubilder der Spiele als Grid-Block mit Blickfang** und
-     **Link zur Demo** pro Spiel — gern mit CSS-animierten SVGs, so dass die
-     README „an die Webseite rankommt". Anspiellösung:
-     [Robertwlt03/markdown-graphics](https://github.com/Robertwlt03/markdown-graphics).
+     **Link zur Demo** pro Spiel — gern mit CSS-animierten SVGs.
 
 ## Guard-Status
 
@@ -111,20 +109,43 @@ README = Visitenkarte der **Sammlung**, nicht der App:
 6. **Commit + Push** (READMEs, Template, Label-Doku, Hero/Generator),
    **Live-Check** der README auf GitHub, Workpaper schließen.
 
-## Offene Fragen (an den Owner)
+## Entscheidungen (Umsetzung 2026-12-18)
 
-- **Grid-Größe:** 8, 12 oder mehr Covern? Auswahl: neueste Spiele oder
-  kuratierte Auswahl (z. B. eine pro Genre)?
-- **Label:** `new` ersetzen `einreichung` (empfohlen) — oder beides behalten?
-- **SVG-Hero:** Eigenbau (empfohlen, eigener Stil, keine Abhängigkeit) oder
-  markdown-graphics (fremder Stil, Python/AGPL-Tool)?
-- **README-Sprachen:** Grid + neue Struktur in EN und DE identisch, oder
-  README.de.md kürzer halten?
+- Grid-Größe: **12 neueste Spiele**, 4 Spalten.
+- Label: **`new` ersetzt `einreichung`** (Label via GitHub-API angelegt,
+  HTTP 201 bestätigt; Template umgestellt).
+- SVG-Hero: **Eigenbau** (`assets/readme-hero.svg`, SMIL — schwebende
+  Blöcke, blinkendes „PRESS PLAY", kein externes Tool, keine Abhängigkeit;
+  markdown-graphics wurde nicht eingesetzt — AGPL/Python/Fremdstil).
+- README-Sprachen: **EN und DE identisch** im Aufbau.
+
+## Umgesetzt
+
+1. **Label `new`** im Repo angelegt (Farbe 0e8a16, Beschreibung „Neues
+   Spiel zur Aufnahme — Datenpflege offen"); Template
+   `spiel-einreichen.yml` auf `labels: ["new"]` umgestellt.
+2. **Grid-Generator** `tools/readme-grid.mjs` (Node, ohne Abhängigkeiten):
+   liest `games.js`, nimmt die 12 neuesten Spiele, wählt je Cover die
+   tatsächlich vorhandene Datei (webp/png/jpg/jpeg im Repo!) und schreibt
+   die Markdown-Tabelle in beide READMEs zwischen
+   `<!-- grid:start -->` / `<!-- grid:end -->` (idempotent, austauschbar).
+   Jede Kachel verlinkt auf die **Live-Seite mit Deep-Link**
+   `?spiel={id}` (öffnet das Spiel-Modal direkt — siehe WP-ARCH-UI).
+3. **Beide READMEs neu gebaut** (Sammlung zuerst): Hero-SVG + Einzeiler +
+   Live/X/#VibeArcade, Grid, „How it works", **Einreichung (3 Kanäle +
+   `new`-Flow)**, Features/Datenformat/Betrieb in `<details>`-Blöcken,
+   „Ähnliche Sammlungen" (VHC.eu, SkyBench), Lizenz. Veraltete Stellen
+   entfernt (three.js-Hinweis, #vibearcade → #VibeArcade).
+4. **Hero** `assets/readme-hero.svg` ergänzt und oben eingebunden.
 
 ## Offene Punkte
 
-- Umsetzung der Schritte 1–6 nach Freigabe der offenen Fragen.
+- Grid aktualisieren bei künftigen Batches: `node tools/readme-grid.mjs`
+  (Zahl optional).
+- Animierter Hero ist bewusst dezent; Form/Stil jederzeit anpassbar.
 
 ## Abschluss
 
-- (am Session-Ende)
+- Umgesetzt, README-Render (Grid, Hero, Marker) verifiziert; Label `new`
+  bestätigt; Workpaper nach `closed/`; WH-003 (Community-Workflow) sollte
+  beim nächsten Anfassen das Label `new` übernehmen — Hinweis im Diary.

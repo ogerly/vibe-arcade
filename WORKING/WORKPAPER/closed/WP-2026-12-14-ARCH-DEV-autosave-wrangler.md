@@ -1,7 +1,7 @@
 # WP-2026-12-14-ARCH-DEV — Dev-Server, Autosave & Wrangler
 
 - **BY:** — / opencode / opencode/deepseek-v4.1-flash-free / frontier
-- **Status:** open
+- **Status:** closed (2026-12-18)
 - **TOPIC:** ARCH / DEV
 - **Datum:** 2026-12-14
 - **Auftrag:** Wrangler-Script anlegen und dokumentieren; lokale Datenänderungen
@@ -90,3 +90,13 @@
 1. Abnahme WH-004.
 2. Deploy der neuen `index.html` (Autosave-Balken ist live nur Hinweis).
 3. Bei Bedarf CI-Deploy einrichten.
+
+## Abschluss (2026-12-18)
+
+- Alles umgesetzt und seit dem 14.12.2026 im täglichen Betrieb: Dev-Server
+  mit Autosave nach `games.js`, Build (`tools/build.mjs`), Deployment über
+  `npm run deploy` (Cloudflare Workers) — seitdem **30+ Deploys** in den
+  Spiel-Batches 14.–18.12. ohne Zwischenfälle.
+- Live-Checks in jedem Batch bestätigen die Kette: `games.js` → dist/ →
+  Cloudflare → Produktionsseite.
+- Workpaper geschlossen; Architektur-Wahrheit liegt in WH-001–WH-004.

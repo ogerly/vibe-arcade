@@ -2,17 +2,17 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
-| WP-2026-12-18-RES-INTAKE-1-x-feed-batch.md | closed | RES | 2026-12-18 |
-| WP-2026-12-17-ARCH-UI-hintergrund-teilen-deeplink.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-17-ARCH-AUTH-login-x-google-ohne-abo.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-17-ARCH-VOTE-voting-rangliste.md | open | ARCH | 2026-12-17 |
-| WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | open | ARCH | 2026-12-14 |
-| WP-2026-12-17-MKT-DOCU-readme-sammlung-issues.md | open | MKT | 2026-12-17 |
 
 ## Geschlossen
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-17-MKT-DOCU-readme-sammlung-issues.md | closed | MKT | 2026-12-17 |
+| closed/WP-2026-12-17-ARCH-UI-hintergrund-teilen-deeplink.md | closed | ARCH | 2026-12-17 |
+| closed/WP-2026-12-14-ARCH-DEV-autosave-wrangler.md | closed | ARCH | 2026-12-14 |
+| closed/WP-2026-12-18-RES-INTAKE-1-x-feed-batch.md | closed | RES | 2026-12-18 |
 | closed/WP-2026-12-17-RES-INTAKE-7-x-feed-batch.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-6-skybench-batch.md | closed | RES | 2026-12-17 |
 | closed/WP-2026-12-17-RES-INTAKE-5-plattformen.md | closed | RES | 2026-12-17 |
