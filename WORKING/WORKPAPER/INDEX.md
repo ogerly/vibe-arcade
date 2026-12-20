@@ -9,6 +9,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-20-RES-INTAKE-5-batch-11.md | closed | RES | 2026-12-20 |
 | closed/WP-2026-12-20-ARCH-XCARD-dynamische-og-tags.md | closed | ARCH | 2026-12-20 |
 | closed/WP-2026-12-20-RES-INTAKE-4-neue-spiele-batch.md | closed | RES | 2026-12-20 |
 | closed/WP-2026-12-18-RES-INTAKE-2-webiswild-yc.md | closed | RES | 2026-12-18 |
