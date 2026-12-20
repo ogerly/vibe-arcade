@@ -80,19 +80,19 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-20)
 
-- **537 Spiele**
+- **555 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
   Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Survival, Tech-Demo,
   Zombie
-- **Modelle (29):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
+- **Modelle (30):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
   Claude Opus, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6,
   Claude Sonnet 5.6, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO),
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
-  MiniMax M4, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (350):** die volle Liste steckt in `games.js` — sie umfasst
+  MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
+- **Entwickler (368):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -102,8 +102,8 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   lexn8, die OpenAI-Showcase-Autoren, die Batch-Autoren vom 17.–20.12.,
   Chiro Visuals, Amiro, Matthew Berman, die SkyBench-Bauer sowie die
   webiswild- und HN-Autoren)
-- **Datenqualität:** 1/537 ohne Genre (Lightwire, unbekannt), 205/537 ohne
-  Modell, 7/537 ohne Beschreibung, 4/537 mit Video, 39/537 mit Code-Link
+- **Datenqualität:** 1/555 ohne Genre (Lightwire, unbekannt), 222/555 ohne
+  Modell, 7/555 ohne Beschreibung, 4/555 mit Video, 39/555 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -133,6 +133,16 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > „Tidebound: Sunshard Isles" und „Blacktide"). Spiel-URLs:
 > `play.taptap.com/g/{slug|u-id}`, Katalog `play.taptap.com/games/index.json`.
 > Details: WP-2026-12-20-RES-INTAKE-6-batch-12.
+
+> Batch 13 (2026-12-20, +18 Einträge): Reziprozitäts-Abgleich mit
+> trungpro5398 (awesome-room-link-web-games). 18 Titel aus deren Liste +
+> „Died Here: The Shifting Hall" aus Issue #1 übernommen (u. a. Skribbl,
+> Gartic Phone, TETR.IO, HaxBall, Kleki, Infinite Craft, Slow Roads,
+> Song Maker — etablierte Browser-Klassiker, daher ohne Modell-Angabe;
+> übersprungen: PolyTrack, HexGL, Townscaper-Web-Demo — verifizierbare
+> Original-URL nicht auffindbar). Gegenrichtung: 26 unserer Spiele als
+> Vorschlag per PR (Issues im Gegenpartei-Repo deaktiviert) + Site-Hinweis.
+> Details: WP-2026-12-20-RES-INTAKE-7-batch-13-trungpro5398.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
