@@ -19,6 +19,7 @@ WORKING/MEMORY/chroma/
 node_modules/
 .wrangler/
 dist/
+games-data.mjs
 
 # --- OS / Editor ---
 .DS_Store

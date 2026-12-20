@@ -6,10 +6,14 @@
 
 ## Auslieferung (Deployment)
 
-- **Hosting:** Cloudflare Workers (statische Assets aus `dist/`), live unter
+- **Hosting:** Cloudflare Workers, live unter
   https://vibe-arcade.onlinedemo44.workers.dev/ ; GitHub nur Code-Ablage.
+  Statische Assets aus `dist/` + Worker-Skript `worker.js` (dynamische
+  `og:`/`twitter:`-Tags bei `?spiel={id}` für X-Cards; `run_worker_first`,
+  Spieldaten aus dem Build generiertem `games-data.mjs`).
 - **Build:** `npm run build` (`tools/build.mjs`) mit Whitelist `index.html`,
-  `i18n.js`, `games.js`, `public/`; Bilder werden zu 600×600-WebP optimiert.
+  `i18n.js`, `games.js`, `public/`; Bilder werden zu 600×600-WebP optimiert;
+  zusätzlich `games-data.mjs` generiert (Build-Artefakt, gitignored).
   `npm run deploy` = Build + `wrangler deploy`.
 - **Laufzeit-Abhängigkeiten extern:** three.js r128 (cdnjs), YouTube-Embeds
   (nocookie, lazy), GitHub (Issues). Kein sonstiger Netzwerkzugriff im Code.

@@ -113,7 +113,7 @@ Spielbeschreibungen: `description` (deutsch) und `descriptionEn` (englisch).
 X-Auftritt (statisches Markup, kein JS): Follow-Button im Header, Einreichungs-
 Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 `https://x.com/online_dem51647`, DMs `https://x.com/messages`, Post-Editor
-`https://x.com/intent/post?text=%23vibearcade%20Mein%20Spiel%3A%20`.
+`https://x.com/intent/post?text=%23VibeArcade%20Mein%20Spiel%3A%20`.
 
 ## Designentscheidungen / Constraints
 
@@ -124,6 +124,12 @@ Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 - **Teilen + Deep-Link:** jeder Spiel-Link `?spiel={id}` öffnet das
   Detail-Modal automatisch; der X-Teilen-Button verlinkt Entwickler
   (`@handle` aus `socials`) und immer `#VibeArcade`.
+- **X-Cards mit Spiel-Cover (dynamische og:-Tags):** Der Cloudflare Worker
+  (`worker.js`) läuft vor den statischen Assets (`run_worker_first`) und
+  injiziert bei `?spiel={id}` per-Spiel-`og:`/`twitter:`-Tags in das
+  `<head>` der Startseite (Titel, Beschreibung, `og:image` = Cover).
+  Spieldaten liefert `games-data.mjs` (vom Build generiert). Unbekannte
+  IDs und Pfade ohne `?spiel=` bleiben unverändert.
 - **Single-File-Frontend:** CSS und JS sind bewusst inline, um Deployment
   auf statisches Hosting zu vereinfachen.
 - **Lokale Datenhoheit:** Im Dev-Modus hat `localStorage` Vorrang, wird aber
@@ -135,6 +141,3 @@ Banner unter dem Header, Social-Block im Footer. Ziele: Profil
 - Kein automatisiertes Test-/Build-Setup, keine Lint-/Formatkonfiguration.
 - Manueller Export-Schritt: `games.js` kann von `localStorage` abweichen,
   bis exportiert und committet wurde.
-- X-Cards zeigen die Seiten-Meta statt Spiel-Cover; dynamische `og:`-Tags
-  bei `?spiel=`-Aufrufen (Worker-HTML-Rewrite) sind als Ausbau-Stufe 2
-  geplant (WP-2026-12-17-ARCH-UI).

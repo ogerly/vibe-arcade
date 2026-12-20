@@ -4,8 +4,16 @@
 # Voraussetzung: `npx wrangler login` oder CLOUDFLARE_API_TOKEN + CLOUDFLARE_ACCOUNT_ID.
 name = "vibe-arcade"
 compatibility_date = "2026-12-14"
+# Worker-Skript: injiziert bei ?spiel={id} dynamische og:/twitter:-Tags
+# (X-Cards mit Spiel-Cover). Siehe worker.js.
+main = "./worker.js"
 
 [assets]
 # Bewusst dist/ statt Repo-Root: so können .env, WORKING/ oder tools/
 # gar nicht erst hochgeladen werden.
 directory = "./dist"
+binding = "ASSETS"
+# Standard: Assets haben Priorität vor dem Worker. Für die og:-Injektion
+# bei ?spiel={id} muss der Worker für ALLE Requests zuerst laufen und die
+# Assets selbst über env.ASSETS ausliefern.
+run_worker_first = true

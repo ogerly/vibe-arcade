@@ -77,6 +77,29 @@ try {
   // Kein public/images/ vorhanden – nichts zu tun.
 }
 
+// Spiele-Daten für den Worker (og:-Tags): nur id/name/Beschreibungen.
+// games-data.mjs ist ein Build-Artefakt (gitignored), wird von worker.js
+// beim Deploy gebundelt.
+const { createRequire } = await import('node:module');
+const require = createRequire(import.meta.url);
+globalThis.window = {};
+require(join(ROOT, 'games.js'));
+const GAMES = globalThis.window.GAMES;
+const dataLines = GAMES.map(
+  (g) => '  ' + JSON.stringify({
+    id: g.id,
+    name: g.name,
+    description: g.description || '',
+    descriptionEn: g.descriptionEn || '',
+  })
+);
+await writeFile(
+  join(ROOT, 'games-data.mjs'),
+  '// Generiert von tools/build.mjs — nicht von Hand bearbeiten.\n' +
+  'export const GAMES = [\n' + dataLines.join(',\n') + '\n];\n'
+);
+console.log(`games-data.mjs: ${GAMES.length} Spiele (für worker.js)`);
+
 const files = await readdir(OUT);
 console.log(`dist/ gebaut: ${files.join(', ')}`);
 if (optimized) {
