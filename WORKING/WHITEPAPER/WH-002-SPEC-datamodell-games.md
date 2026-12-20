@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-18)
+## Aktueller Datenbestand (Stand 2026-12-20)
 
-- **458 Spiele**
+- **465 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,18 +92,18 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (310):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (315):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
   Mancini, BloatMonster, someshfengade, georgevibing, ameeet, vraserx, 117,
   j, jure, retro, sakidev, johna, izkimar, chucky, medivhus, Thinklet.io,
   n200n, Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat,
-  lexn8, die OpenAI-Showcase-Autoren, die Batch-Autoren vom 17./18.12.,
+  lexn8, die OpenAI-Showcase-Autoren, die Batch-Autoren vom 17.–20.12.,
   Chiro Visuals, Amiro, Matthew Berman, die SkyBench-Bauer sowie die
   webiswild- und HN-Autoren)
-- **Datenqualität:** 1/458 ohne Genre (Lightwire, unbekannt), 130/458 ohne
-  Modell, 7/458 ohne Beschreibung, 2/458 mit Video, 34/458 mit Code-Link
+- **Datenqualität:** 1/465 ohne Genre (Lightwire, unbekannt), 135/465 ohne
+  Modell, 7/465 ohne Beschreibung, 4/465 mit Video, 36/465 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
