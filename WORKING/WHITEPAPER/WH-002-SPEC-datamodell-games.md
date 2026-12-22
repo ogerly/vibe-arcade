@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-20)
+## Aktueller Datenbestand (Stand 2026-12-22)
 
-- **555 Spiele**
+- **565 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (368):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (376):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -101,9 +101,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   n200n, Echohive, talkaboutdesign, nim442, daracloud, stcgames, Paarangat,
   lexn8, die OpenAI-Showcase-Autoren, die Batch-Autoren vom 17.–20.12.,
   Chiro Visuals, Amiro, Matthew Berman, die SkyBench-Bauer sowie die
-  webiswild- und HN-Autoren)
-- **Datenqualität:** 1/555 ohne Genre (Lightwire, unbekannt), 222/555 ohne
-  Modell, 7/555 ohne Beschreibung, 4/555 mit Video, 39/555 mit Code-Link
+  webiswild- und HN-Autoren, akua, Levi, Wheeler, Techartist, zavrenn,
+  djcows, zicore, Anmol Tukrel)
+- **Datenqualität:** 1/565 ohne Genre (Lightwire, unbekannt), 231/565 ohne
+  Modell, 7/565 ohne Beschreibung, 4/565 mit Video, 39/565 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -143,6 +144,19 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Original-URL nicht auffindbar). Gegenrichtung: 26 unserer Spiele als
 > Vorschlag per PR (Issues im Gegenpartei-Repo deaktiviert) + Site-Hinweis.
 > Details: WP-2026-12-20-RES-INTAKE-7-batch-13-trungpro5398.
+
+> Batch 14 (2026-12-22, +10 Einträge): Abgleich der Owner-Liste
+> `NEUESPIELE.txt` (12 Kandidaten). 10 übernommen: Virtua.City (3D-Städte,
+> San Francisco/Montréal/Casablanca/Kyoto), OUTER SHORE (OpenGame, akua),
+> Crystal Mountain (Levi Ski Lines), GNAR (wheeler.build), Plant Transport &
+> Photosynthesis (Techartist, 3D-Bio-Lektionen), Blind Crest (zavrenn,
+> Ski-Rennen), Ski Simulator (djcows), THEOGONY (RTS, Planet Hauvelo),
+> Primordia (zicore, RTS), Ride a bike through New York (Anmol Tukrel,
+> Claude Opus 5.6). Übersprungen: Remigrations-Sports (Owner-Entscheid:
+> politisches Satirespiel, keine Aufnahme) und der Pixelart-3D-Workshop
+> (URL in der Liste abgeschnitten, vollständige Domain nicht auffindbar).
+> 10/10 Covern (5 og-Images + 5 Chromium-Screenshots). Details:
+> WP-2026-12-22-RES-INTAKE-8-batch-14-neuespiele-liste.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

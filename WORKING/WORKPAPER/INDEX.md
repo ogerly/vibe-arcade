@@ -9,6 +9,7 @@
 
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
+| closed/WP-2026-12-22-RES-INTAKE-8-batch-14-neuespiele-liste.md | closed | RES | 2026-12-22 |
 | closed/WP-2026-12-20-RES-INTAKE-7-batch-13-trungpro5398.md | closed | RES | 2026-12-20 |
 | closed/WP-2026-12-20-RES-INTAKE-6-batch-12.md | closed | RES | 2026-12-20 |
 | closed/WP-2026-12-20-RES-INTAKE-5-batch-11.md | closed | RES | 2026-12-20 |
