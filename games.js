@@ -5668,19 +5668,6 @@ window.GAMES = [
     added: "2026-12-18"
   },
   {
-    id: "cloudburst",
-    name: "Cloudburst",
-    genre: ["Tech-Demo"],
-    url: "https://tactile.earth/cloudburst/",
-    developer: { name: "Andy Szybalski", socials: [] },
-    models: [],
-    code: "",
-    description: "Regen über die Heimatstadt machen: eine Wolke über einem Bergrücken wachsen lassen, loslassen und zwei Bächen folgen, die an gegenüberliegenden Seiten den Hang hinunterlaufen.",
-    descriptionEn: "Make it rain on your hometown: grow a cloud over a ridge, let go and follow two streams as they run down opposite sides of the hill.",
-    videos: [],
-    added: "2026-12-18"
-  },
-  {
     id: "kinmel-the-unquiet",
     name: "Kinmel: The Unquiet",
     genre: ["Adventure", "Tech-Demo"],
@@ -6275,19 +6262,6 @@ window.GAMES = [
     code: "",
     description: "Beim Fallschirmsprung Straße, Stadt oder Planet wählen — Mars eingeben und in Texas landen, um eine Rakete zu fangen. Online-Mehrspieler.",
     descriptionEn: "Pick a street, a city or a planet while you skydive — type Mars and you'll land in Texas with a rocket to catch. Online multiplayer.",
-    videos: [],
-    added: "2026-12-20"
-  },
-  {
-    id: "the-garage",
-    name: "The Garage",
-    genre: ["Exploration","Sandbox"],
-    url: "https://rick-and-morty-game-ten.vercel.app/",
-    developer: {"name":"Konstantin Paulus","socials":["https://x.com/konstipaulus"]},
-    models: [],
-    code: "",
-    description: "Unoffizielles Rick-and-Morty-Fanspiel: First-Person in der Garage der Smiths — durchs Küchen, durchs Portal ins Labor und raus in die Einfahrt.",
-    descriptionEn: "An unofficial Rick and Morty fan game: first person in the Smiths' garage — into the kitchen, through the portal into the lab, and out through the driveway.",
     videos: [],
     added: "2026-12-20"
   },
@@ -7172,19 +7146,6 @@ window.GAMES = [
     code: "",
     description: "Layerbasierte Illustrations- und OC-Avatar-Plattform von unabhängigen Künstlern.",
     descriptionEn: "A layered illustration and OC avatar maker platform created by independent artists.",
-    videos: [],
-    added: "2026-12-20"
-  },
-  {
-    id: "sandspiel",
-    name: "Sandspiel",
-    genre: ["Sandbox"],
-    url: "https://sandspiel.xyz",
-    developer: {"name":"Sandspiel","socials":[]},
-    models: [],
-    code: "",
-    description: "Falling-Sand-Zellularautomaten-Physik-Canvas (Rust + WebAssembly).",
-    descriptionEn: "A falling-sand cellular automata physics canvas built with Rust + WebAssembly.",
     videos: [],
     added: "2026-12-20"
   },

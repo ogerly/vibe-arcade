@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-24)
+## Aktueller Datenbestand (Stand 2026-12-24, nach Bereinigung)
 
-- **577 Spiele**
+- **574 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (384):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (381):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -104,8 +104,8 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   webiswild- und HN-Autoren, akua, Levi, Wheeler, Techartist, zavrenn,
   djcows, zicore, Anmol Tukrel, 歸藏, Hayden Bleasel, Aymeric Rabot,
   Maximilian Haskell, Blueprint Bin, adihaya, nateliason, eddietree)
-- **Datenqualität:** 1/577 ohne Genre (Lightwire, unbekannt), 238/577 ohne
-  Modell, 7/577 ohne Beschreibung, 6/577 mit Video, 41/577 mit Code-Link
+- **Datenqualität:** 1/574 ohne Genre (Lightwire, unbekannt), 235/574 ohne
+  Modell, 7/574 ohne Beschreibung, 6/574 mit Video, 41/574 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -175,6 +175,17 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Generierungsplattform, kein Spiel). 11/12 Covern (9 og-Images +
 > 2 Chromium-Screenshots; Bodycam: TLS-Fehler in curl/Chrome, ohne
 > Cover). Details: WP-2026-12-24-RES-INTAKE-9-batch-15-neuespiele.
+>
+> Bereinigung (2026-12-24, 577 → 574): drei tote Einträge entfernt —
+> Sandspiel (Namecheap-Parking-Seite), The Garage
+> (rick-and-morty-game-ten.vercel.app, `DEPLOYMENT_DISABLED`/402) und
+> Cloudburst (tactile.earth: TLS-Handshake schlägt fehl, Seite nicht
+> erreichbar) inkl. ihrer Cover. Dazu Owner-Cover übernommen:
+> `sanatorium.png` → `bodycam.png` (Sanatorium) und sechs ausgetauschte
+> Cover (ashen-bell-iii, kleki, panzer-drift-girls-vs-zombies,
+> slop-heaven-ascension, treeline-downhill, vesper). Danach 574/574
+> Spiele/Bilder, 0 verwaiste. Details:
+> WP-2026-12-24-RES-MAINT-tote-spiele-entfernen-covers.
 >
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
