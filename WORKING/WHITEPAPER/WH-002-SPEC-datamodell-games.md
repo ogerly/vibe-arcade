@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-24, nach Bereinigung)
+## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 16)
 
-- **574 Spiele**
+- **588 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (381):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (386):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -103,9 +103,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Chiro Visuals, Amiro, Matthew Berman, die SkyBench-Bauer sowie die
   webiswild- und HN-Autoren, akua, Levi, Wheeler, Techartist, zavrenn,
   djcows, zicore, Anmol Tukrel, 歸藏, Hayden Bleasel, Aymeric Rabot,
-  Maximilian Haskell, Blueprint Bin, adihaya, nateliason, eddietree)
-- **Datenqualität:** 1/574 ohne Genre (Lightwire, unbekannt), 235/574 ohne
-  Modell, 7/574 ohne Beschreibung, 6/574 mit Video, 41/574 mit Code-Link
+  Maximilian Haskell, Blueprint Bin, adihaya, nateliason, eddietree,
+  Lz020316, m4lkxx, Roque Ribeiro, Sam Aoteman, William Liu, vkhrystych)
+- **Datenqualität:** 1/588 ohne Genre (Lightwire, unbekannt), 245/588 ohne
+  Modell, 7/588 ohne Beschreibung, 6/588 mit Video, 45/588 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -186,7 +187,21 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > slop-heaven-ascension, treeline-downhill, vesper). Danach 574/574
 > Spiele/Bilder, 0 verwaiste. Details:
 > WP-2026-12-24-RES-MAINT-tote-spiele-entfernen-covers.
->
+
+> Batch 16 (2026-12-25, +14 Einträge): GitHub-Issue #2 (Sundial Strait,
+> Lz020316, Puzzle mit 18 Karten + Daily) übernommen, im Issue beantwortet
+> und geschlossen. Dazu 13 von 14 Einträgen der neuen Owner-Liste
+> `NEUESPIELE.txt`: Opus 5.6 Motion Studio (m4lkxx), Maré Zero
+> (Roque Ribeiro, Opus 5.6), Éclipse (Alex, three.js), Big Soccer
+> (Holidays-Beta), Tidetown (Chiro Visuals, Opus 5.6), 55男 (Sam
+> Aoteman), Ripple — A living pond, Life Cycle of a Star (Techartist),
+> Big Butt Skateboarding (vkhrystych, three.js), Storm Meadow
+> (Gaussian Splat Lite, William Liu), Sanki ’90, Otherwake
+> (SamG-Coder, Rust/WebGPU) und Ligne Morte Arcade (GPT Astra 6.3,
+> WebGPU). Übersprungen: OSIRIS (Duplikat, bereits `osiris`).
+> 14/14 Covern (9 og-Images + 5 Screenshots). Details:
+> WP-2026-12-25-RES-INTAKE-10-batch-16-issues-neuespiele.
+
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
 

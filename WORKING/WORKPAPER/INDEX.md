@@ -7,6 +7,8 @@
 
 ## Geschlossen
 
+| closed/WP-2026-12-25-RES-INTAKE-10-batch-16-issues-neuespiele.md | closed | RES | 2026-12-25 |
+
 | Workpaper | Status | TOPIC | Datum |
 |---|---|---|---|
 | closed/WP-2026-12-24-RES-MAINT-tote-spiele-entfernen-covers.md | closed | RES | 2026-12-24 |
