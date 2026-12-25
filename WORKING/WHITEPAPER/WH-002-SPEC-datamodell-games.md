@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 16)
+## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 17)
 
-- **588 Spiele**
+- **594 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (386):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (390):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -104,9 +104,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   webiswild- und HN-Autoren, akua, Levi, Wheeler, Techartist, zavrenn,
   djcows, zicore, Anmol Tukrel, 歸藏, Hayden Bleasel, Aymeric Rabot,
   Maximilian Haskell, Blueprint Bin, adihaya, nateliason, eddietree,
-  Lz020316, m4lkxx, Roque Ribeiro, Sam Aoteman, William Liu, vkhrystych)
-- **Datenqualität:** 1/588 ohne Genre (Lightwire, unbekannt), 245/588 ohne
-  Modell, 7/588 ohne Beschreibung, 6/588 mit Video, 45/588 mit Code-Link
+  Lz020316, m4lkxx, Roque Ribeiro, Sam Aoteman, William Liu, vkhrystych,
+  Felix Rieseberg, Michael Colson, mernit, OpenSpires)
+- **Datenqualität:** 1/594 ohne Genre (Lightwire, unbekannt), 248/594 ohne
+  Modell, 7/594 ohne Beschreibung, 7/594 mit Video, 47/594 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -201,6 +202,20 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > WebGPU). Übersprungen: OSIRIS (Duplikat, bereits `osiris`).
 > 14/14 Covern (9 og-Images + 5 Screenshots). Details:
 > WP-2026-12-25-RES-INTAKE-10-batch-16-issues-neuespiele.
+
+> Batch 17 (2026-12-25, +6 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (6 Kandidaten, alle neu, keine Duplikate;
+> GitHub-Issues: 0 offen). Übernommen: Through the Slits
+> (Skillbay-Demo, first-person Ritterkampf, three.js, Motion
+> Capture), RaySynapse (georgevibing, C++-Renderer für
+> Echtzeit-3D, Tech-Demo), Ruhrside Camper (Felix Rieseberg,
+> Claude Opus 5.6, Van-Camping in Echtzeit), Hold My Hand:
+> Chaos Run (Michael Colson, GPT Astra 6.3, Paris-Run),
+> YC Building in 1900 (@mernit, GPT Astra 6.3, 3D-Durchfahrt)
+> und Basílica de la Sagrada Família (OpenSpires, 3D-Tour).
+> 6/6 Covern (2 og-Images + 4 Screenshots; Ruhrside nur mit
+> GPU-Warnungsdialog im Headless-Chromium). Details:
+> WP-2026-12-25-RES-INTAKE-11-batch-17-neuespiele-2.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

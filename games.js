@@ -7655,5 +7655,83 @@ window.GAMES = [
     descriptionEn: "A WebGPU arcade shooter in the ruined Saint-Martin métro station: chain headshots, bank your score and survive the Last Train.",
     videos: [],
     added: "2026-12-25"
+  },
+  {
+    id: "through-the-slits",
+    name: "Through the Slits",
+    genre: ["Action", "Tech-Demo"],
+    url: "https://skillbay.dev/demos/medieval-knight-pov-battle/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Zweiundsiebzig Sekunden aus der Sicht eines Ritterhelms mitten in einer Schlacht von fünfzig Männern: Helm anziehen oder von außen zuschauen. Die Kämpfer bewegen sich auf echter Motion Capture (CMU), die Gesichter stammen von Googles offenem GNM-Head-Modell, in Echtzeit mit three.js.",
+    descriptionEn: "Seventy-two seconds from inside a knight's helmet, in the middle of a fight of fifty men: put on the helmet or watch from outside. The fighters move on real motion capture (CMU), the faces come from Google's open GNM Head model, rendered in real time with three.js.",
+    videos: [],
+    added: "2026-12-25"
+  },
+  {
+    id: "raysynapse",
+    name: "RaySynapse",
+    genre: ["Tech-Demo"],
+    url: "https://raysynapse.com/",
+    developer: { name: "georgevibing", socials: ["https://x.com/georgevibing"] },
+    models: [],
+    code: "https://github.com/georgevibing/raysynapse",
+    description: "Open-Source-C++-Renderer für Echtzeit-3D-Spiele, gemacht für KI-Agenten: ein Spiel einmal schreiben und auf Windows sowie als Browser-Link mit WebGPU ausliefern. Mit Guides, Beispielen und TypeScript-Bindungen.",
+    descriptionEn: "An open-source C++ renderer for real-time 3D games, made for AI agents: write your game once and ship it to Windows and to a browser link with WebGPU. With guides, examples and TypeScript bindings.",
+    videos: [],
+    added: "2026-12-25"
+  },
+  {
+    id: "ruhrside-camper",
+    name: "Ruhrside Camper",
+    genre: ["Cozy", "Simulation"],
+    url: "https://ruhrside.com/play/?go=camper",
+    developer: { name: "Felix Rieseberg", socials: ["https://x.com/felixrieseberg"] },
+    models: ["Claude Opus 5.6"],
+    code: "",
+    description: "Gemütliche Szene in Echtzeit im Browser: den Van irgendwohin fahren und dort campen. Opus 5.6 versteht Tone Mapping und Materialien erstaunlich gut — so der Entwickler.",
+    descriptionEn: "A cozy scene rendered in real time in the browser: drive the van somewhere and camp there. Opus 5.6's understanding of tone mapping and materials is really ice, according to the developer.",
+    videos: [],
+    added: "2026-12-25"
+  },
+  {
+    id: "hold-my-hand",
+    name: "Hold My Hand: Chaos Run",
+    genre: ["Action", "Arcade"],
+    url: "https://astra-games.ycombinator.com/g/hold-my-hand-chaos-run-18y",
+    developer: { name: "Michael Colson", socials: [] },
+    models: ["GPT Astra 6.3"],
+    code: "https://github.com/creditunionfruitfly/holdmyhand",
+    description: "Durch Paris in der ersten Person rennen, während man eine Hand festhält: lenken, springen und rutschen an Hindernissen vorbei entlang einer Uferstraße — mit GPT Astra 6.3 gebaut.",
+    descriptionEn: "Run through Paris in first person while holding a woman's hand, steering, jumping and sliding past obstacles along a riverside street — built with GPT Astra 6.3.",
+    videos: [],
+    added: "2026-12-25"
+  },
+  {
+    id: "yc-building-1900",
+    name: "YC Building in 1900",
+    genre: ["Tech-Demo", "Exploration"],
+    url: "https://astra-games.ycombinator.com/g/yc-building-in-1900-k4",
+    developer: { name: "mernit", socials: ["https://x.com/mernit"] },
+    models: ["GPT Astra 6.3"],
+    code: "",
+    description: "Gerenderte Durchfahrt durch ein rotes Backstein-Eisenwerk-Bürogebäude in San Francisco 1900: gepflasterte Straßen, Schienen, ein Zeichenraum im Inneren und ein Dampfschiff auf der Bucht — mit GPT Astra 6.3 gebaut.",
+    descriptionEn: "A rendered fly-through of a red brick ironworks office building in 1900 San Francisco, with cobbled streets, rail tracks, a drafting room interior and a steamboat on the bay — built with GPT Astra 6.3.",
+    videos: ["https://x.com/mernit/status/2131518653451669635"],
+    added: "2026-12-25"
+  },
+  {
+    id: "sagrada",
+    name: "Basílica de la Sagrada Família",
+    genre: ["Exploration", "Tech-Demo"],
+    url: "https://openspires.com/sagrada",
+    developer: { name: "OpenSpires", socials: ["https://openspires.com"] },
+    models: [],
+    code: "",
+    description: "Virtuelle 3D-Tour durch das Innere der Sagrada Família in Barcelona: durch die verzweigten Säulen der Mittelschiff, Gewölbe, Nativity- und Passion-Seiten sowie den Altar mit der schwebenden Baldachin laufen, fünf Ansichten zum Starten des Rundgangs.",
+    descriptionEn: "A virtual 3D tour through the interior of Barcelona's Sagrada Família: walk the branching columns of the nave, the vaults, the Nativity and Passion sides and the altar with its suspended canopy, with five views to start the walkthrough from.",
+    videos: [],
+    added: "2026-12-25"
   }
 ];
