@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 17)
+## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 18)
 
-- **594 Spiele**
+- **673 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (390):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (411):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -105,9 +105,13 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   djcows, zicore, Anmol Tukrel, 歸藏, Hayden Bleasel, Aymeric Rabot,
   Maximilian Haskell, Blueprint Bin, adihaya, nateliason, eddietree,
   Lz020316, m4lkxx, Roque Ribeiro, Sam Aoteman, William Liu, vkhrystych,
-  Felix Rieseberg, Michael Colson, mernit, OpenSpires)
-- **Datenqualität:** 1/594 ohne Genre (Lightwire, unbekannt), 248/594 ohne
-  Modell, 7/594 ohne Beschreibung, 7/594 mit Video, 47/594 mit Code-Link
+  Felix Rieseberg, Michael Colson, mernit, OpenSpires, Ben_swk_,
+  goldy, nftsasha, Tripo, taylor_sntx, Givros Studio, hhaidar,
+  lucashuizinga, ghuntley, daisyblossom575, erenciracioglu,
+  SaiManish2004, HodTzdaka, ChrisPirillo, arnz, toltecs101,
+  Vlad Cealicu, Ludo, Dan Luu, crackerjax3, rikinshah787)
+- **Datenqualität:** 1/673 ohne Genre (Lightwire, unbekannt), 317/673 ohne
+  Modell, 7/673 ohne Beschreibung, 7/673 mit Video, 50/673 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -216,6 +220,24 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 6/6 Covern (2 og-Images + 4 Screenshots; Ruhrside nur mit
 > GPU-Warnungsdialog im Headless-Chromium). Details:
 > WP-2026-12-25-RES-INTAKE-11-batch-17-neuespiele-2.
+
+> Batch 18 (2026-12-25, +79 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (23 Einträge, 0 offene Issues). 16 direkte
+> Zugänge übernommen (Police Chase, 1300Rally, Yum Cha Rumble,
+> The Three Nutsketeers, Christmas Planets, Our Galaxy,
+> Night Pines, Le Canal des Tisserands, Toronto, Oosterbeek.town,
+> Skyspine, Gangster City, Downhill, Ride Hyderabad, Jerusalem 3D,
+> Corellian Freighter) plus 63 von 69 Spielen der Epyk-Worlds-Liste
+> (`/games/all?show=72`, z. B. Afterlight, BLACKOUT DISTRICT,
+> Cinderwake, Ember Crown in zwei Modell-Bauten, Faultline, Powder,
+> TORDAM, World of Claudecraft). Übersprungen: Koharu Village
+> (Duplikat), Formula Racer / INSTAR / Sanatorium / Sanki ’90
+> (gleiche URLs), Low Sun ×2 (Name-Kollision mit `low-sun`),
+> zwei Claude-Artifacts ohne identifizierbaren Titel (Cloudflare-
+> Verifikation), playpenisgame.com (expliziter Name/Inhalt).
+> 672/673 Covern (63 Epyk-Vorschau-Bilder + 5 og-Images + 10
+> Screenshots; ohne Cover: Police Chase und Nutsketeers).
+> Details: WP-2026-12-25-RES-INTAKE-12-batch-18-neuespiele-3.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
