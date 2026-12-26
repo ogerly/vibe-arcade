@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-25, nach Batch 18)
+## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 20)
 
-- **673 Spiele**
+- **685 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (411):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (423):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -109,9 +109,12 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   goldy, nftsasha, Tripo, taylor_sntx, Givros Studio, hhaidar,
   lucashuizinga, ghuntley, daisyblossom575, erenciracioglu,
   SaiManish2004, HodTzdaka, ChrisPirillo, arnz, toltecs101,
-  Vlad Cealicu, Ludo, Dan Luu, crackerjax3, rikinshah787)
-- **Datenqualität:** 1/673 ohne Genre (Lightwire, unbekannt), 317/673 ohne
-  Modell, 7/673 ohne Beschreibung, 7/673 mit Video, 50/673 mit Code-Link
+  Vlad Cealicu, Ludo, Dan Luu, crackerjax3, rikinshah787,
+  creativedash, Matt Timmermans, william-wei-zhu, MaxMusing,
+  Ranju and Alps, Astra Studio, yippee, ItsMeTazzDev, freudix.games,
+  ZazaG Dev, antonhein, FxLegi57679)
+- **Datenqualität:** 1/685 ohne Genre (Lightwire, unbekannt), 324/685 ohne
+  Modell, 7/685 ohne Beschreibung, 7/685 mit Video, 51/685 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -238,6 +241,30 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 672/673 Covern (63 Epyk-Vorschau-Bilder + 5 og-Images + 10
 > Screenshots; ohne Cover: Police Chase und Nutsketeers).
 > Details: WP-2026-12-25-RES-INTAKE-12-batch-18-neuespiele-3.
+
+> Batch 19 (2026-12-26, +8 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (9 Kandidaten). 8 übernommen: Rally (creativedash,
+> Claude Opus 5.6, Waldstraße im Regen), OVNL (Matt Timmermans, live-3D
+> des niederländischen ÖPNV), OpenCities (william-wei-zhu, 100 % Open
+> Source, GitHub-Repo verifiziert), Night Service (MaxMusing,
+> Zombie-Shooter Toronto), Uptown & Straight Up (Ranju and Alps,
+> Roadster über Manhattan), Highwater (Astra Studio, Tal zu Fuß/Bahn/
+> Luft), Žuta Smena · Belgrade Taxi (yippee/patch.gg, JSON-LD) und
+> Sparrow Palace (ItsMeTazzDev, Opus 5.6). Übersprungen: Ski Simulator
+> (Duplikat, `ski-simulator`). 7/8 Covern (6 og-Images + 1 Screenshot
+> Titelbildschirm; ohne Cover: Rally — WebGL im Headless-Browser nicht
+> rendernbar, Cover wird manuell nachgereicht). Details:
+> WP-2026-12-26-RES-INTAKE-13-batch-19-neuespiele-4.
+
+> Batch 20 (2026-12-26, +4 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (5 Kandidaten). 4 übernommen: Gouttière (freudix.games,
+> Katze in ganz New York), The Tsunami (ZazaG Dev, Claude Code + Opus 5.6,
+> 3,5-minütige Tsunami-Simulation), Mini Schiphol (antonhein, Live-Flüge
+> Amsterdam Schiphol in Miniatur) und Megacity (FxLegi57679, Opus 5.6,
+> Privatdetektiv in einer Riesenstadt mit sechs Ebenen übereinander). Übersprungen: `virtua.city/`
+> (gleiche Website wie der vorhandene Eintrag `virtua-city`, nur
+> Startseite statt San-Francisco-Ansicht). 4/4 Covern (og-Images).
+> Details: WP-2026-12-26-RES-INTAKE-14-batch-20-neuespiele-5.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
