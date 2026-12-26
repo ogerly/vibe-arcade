@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 20)
+## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 21)
 
-- **685 Spiele**
+- **693 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (423):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (430):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -112,9 +112,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Vlad Cealicu, Ludo, Dan Luu, crackerjax3, rikinshah787,
   creativedash, Matt Timmermans, william-wei-zhu, MaxMusing,
   Ranju and Alps, Astra Studio, yippee, ItsMeTazzDev, freudix.games,
-  ZazaG Dev, antonhein, FxLegi57679)
-- **Datenqualität:** 1/685 ohne Genre (Lightwire, unbekannt), 324/685 ohne
-  Modell, 7/685 ohne Beschreibung, 7/685 mit Video, 51/685 mit Code-Link
+  ZazaG Dev, antonhein, FxLegi57679, jankrom123, gteixeiraa20,
+  Geoffrey Huntley, N1coGuevara, Synthetic_Copy, Muhammed Emin Akalan,
+  aliscodes)
+- **Datenqualität:** 1/693 ohne Genre (Lightwire, unbekannt), 329/693 ohne
+  Modell, 7/693 ohne Beschreibung, 7/693 mit Video, 51/693 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -265,6 +267,23 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > (gleiche Website wie der vorhandene Eintrag `virtua-city`, nur
 > Startseite statt San-Francisco-Ansicht). 4/4 Covern (og-Images).
 > Details: WP-2026-12-26-RES-INTAKE-14-batch-20-neuespiele-5.
+
+> Batch 21 (2026-12-26, +8 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (15 Einträge, 5 bereits in Batch 19/20). 8
+> übernommen: Breakline (jankrom123, GPT Astra 6.3, 5v5-Speedball,
+> WebGPU/WASM), Mud Wheels (4x4 durch den Wald von Alder Ridge),
+> 3700 (gteixeiraa20, Claude Opus 5.6, São João da Madeira in 3D),
+> Million Jump (Geoffrey Huntley, schwimmende Skate-Challenge,
+> bis zu 8 Skater), Breakwater — Intercept (N1coGuevara, F-16 gegen
+> MiG-29), Solo Soul (Synthetic_Copy, Flug durch endlose Stadt),
+> Satranç Masası (Muhammed Emin Akalan, 3D-Schach) und Spirefall
+> (aliscodes, Downhill-Bike). Übersprungen: `elory.ai` (nur
+> Warteliste, kein Spiel) und `madebymodel.com/projects/ruhrside`
+> (Showcase-Galerie für dasselbe Projekt wie `ruhrside-camper`).
+> 7/8 Covern (6 og-Images + 1 Screenshot; ohne Cover:
+> breakline-speedball — WebGPU im Headless-Browser nicht rendernbar,
+> wie bei Rally). Details:
+> WP-2026-12-26-RES-INTAKE-15-batch-21-neuespiele-6.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
