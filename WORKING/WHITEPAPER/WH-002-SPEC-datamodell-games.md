@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 22)
+## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 23)
 
-- **724 Spiele**
+- **733 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (459):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (467):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -119,9 +119,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Sup_rith, hart_igann, garfield_007_, chazrt, KhikmatPulatov,
   div8k, arafo93, R1C4RD098, drcollect, boshenzh, nateparrott,
   gnotnuk, moelsaka01, baktiyargasanov, onlymake_ai, Bro7388,
-  bigmikeusax, Moor_Gamma, sukin_s, zhiyaowen999)
-- **Datenqualität:** 1/724 ohne Genre (Lightwire, unbekannt), 356/724 ohne
-  Modell, 7/724 ohne Beschreibung, 7/724 mit Video, 51/724 mit Code-Link
+  bigmikeusax, Moor_Gamma, sukin_s, zhiyaowen999, ChetasLua, midego1,
+  Jeka, ebbyamir, augiebarr, elonpunkmars, ArmataGame, VoidSanctionG)
+- **Datenqualität:** 1/733 ohne Genre (Lightwire, unbekannt), 361/733 ohne
+  Modell, 7/733 ohne Beschreibung, 7/733 mit Video, 52/733 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -313,6 +314,24 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > `isolatedpc.fun` (ISOLATED nur Warteliste/Concept Art, keine
 > spielbare Demo). 30/30 Covern (21 og-Images + 9 Screenshots).
 > Details: WP-2026-12-26-RES-INTAKE-16-batch-22-neuespiele-7.
+
+> Batch 23 (2026-12-26, +9 Einträge): Abgleich der 10 neuen Kandidaten in
+> `NEUESPIELE.txt` (die ersten 34 Einträge waren bereits Batch 22).
+> 9 übernommen: Super Dario (ChetasLua, 3D-Fan-Plattformer, Code-Link),
+> Bếp Biển — Pickleball in Đà Nẵng (midego1, 3 Plätze), Tiny Seattle
+> (Jeka, Opus 5.6, Adlerflug/Scooter-Rennen), Starry Nightrider
+> (ebbyamir, Astra 6.3 + Fable 5.2, Van-Gogh-Reiten), Duke, on foot
+> (augiebarr, Opus 5.6, WebGPU-Campus), Mars Roadster (elonpunkmars,
+> Astra 6.3, Red Planet Grand Prix), Changthang (Fahren im Tibet-
+> Hochebene, three.js, Autor unbekannt), Armata (ArmataGame,
+> Combined-Arms-Wargame, auch „Play on web"), Mars (VoidSanctionG,
+> ruhiges Sci-Fi auf dem echten Mars). Übersprungen: Alpenglow
+> (macOS-Only, `.dmg`/Apple Silicon, kein Browser-Spiel). 9/9 Covern
+> (5 og-Images + 4 Screenshots, Pickleball/Mars Roadster erst nach
+> realem Warten per CDP geladen). Deploy f8cf1ca7 (zweiter Deploy
+> nötig: 2 Covern zunächst 404), live geprüft (733 Spiele, alle
+> 9 Covern 200). Details:
+> WP-2026-12-26-RES-INTAKE-17-batch-23-neuespiele-8.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
