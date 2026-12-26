@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 21)
+## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 22)
 
-- **693 Spiele**
+- **724 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (430):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (459):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -114,9 +114,14 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ranju and Alps, Astra Studio, yippee, ItsMeTazzDev, freudix.games,
   ZazaG Dev, antonhein, FxLegi57679, jankrom123, gteixeiraa20,
   Geoffrey Huntley, N1coGuevara, Synthetic_Copy, Muhammed Emin Akalan,
-  aliscodes)
-- **Datenqualität:** 1/693 ohne Genre (Lightwire, unbekannt), 329/693 ohne
-  Modell, 7/693 ohne Beschreibung, 7/693 mit Video, 51/693 mit Code-Link
+  aliscodes, parthgit0, apptor_at, alexmichael, Buraclaude,
+  StevenDarlow, prabhat_pgp, dad_was_here, a8hi_b, TamirSPIRITT,
+  Sup_rith, hart_igann, garfield_007_, chazrt, KhikmatPulatov,
+  div8k, arafo93, R1C4RD098, drcollect, boshenzh, nateparrott,
+  gnotnuk, moelsaka01, baktiyargasanov, onlymake_ai, Bro7388,
+  bigmikeusax, Moor_Gamma, sukin_s, zhiyaowen999)
+- **Datenqualität:** 1/724 ohne Genre (Lightwire, unbekannt), 356/724 ohne
+  Modell, 7/724 ohne Beschreibung, 7/724 mit Video, 51/724 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -284,6 +289,30 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > breakline-speedball — WebGPU im Headless-Browser nicht rendernbar,
 > wie bei Rally). Details:
 > WP-2026-12-26-RES-INTAKE-15-batch-21-neuespiele-6.
+
+> Batch 22 (2026-12-26, +30 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (34 Kandidaten: 12 Einzel-Einträge + 22er-Liste
+> „3D cities"). 30 übernommen: Ride Manchester (Opus 5.6), Marine
+> Drive (parthgit0), U-Bahn Wien, Guntramsdorf (apptor_at), Furka
+> (alexmichael, Porsche 930), Kayıtta (Buraclaude, Bodycam-FPS),
+> VibeX World (StevenDarlow, Opus, 5 Epochen), Bengaluru Metro in 3D
+> (prabhat_pgp), Normandy (dad_was_here, Opus 5.6, 64 Spieler),
+> Emerald City (a8hi_b, Astra 6.3, Seattle), Tel Aviv Alive
+> (TamirSPIRITT), Chicago Live (Sup_rith), ScanCities (hart_igann),
+> Fly Around SG, Singapore in 3D (chazrt), Tashkent Drive,
+> Toronto Explorer, Zaragoza en bici, Lisboa Walk, Bike Lisbon,
+> Isometric Shenzhen, New York · Clay Map, Bike Yangon,
+> Dubai in Code, Absheron 1:1, World Night Ride, Rothenburg —
+> Christmas Night (Bro7388, Plönlein), Rushmap, Metromover live 3D
+> (metromonitor.io), PlaceIn3D und Vancouver Trails (zhiyaowen999,
+> URL in der Liste abgeschnitten, per GitHub-API rekonstruiert).
+> Übersprungen: anonymes Claude-Artifact (kein Titel) und
+> Duplikate `danluu.com/game/vancouver` (`off-the-page`),
+> `bikearoundnyc.com` → `bikenyc.netlify.app` (`bike-nyc`),
+> `ovnl.matttimmermans.com` → `ovnl.app` (`ovnl`), sowie
+> `isolatedpc.fun` (ISOLATED nur Warteliste/Concept Art, keine
+> spielbare Demo). 30/30 Covern (21 og-Images + 9 Screenshots).
+> Details: WP-2026-12-26-RES-INTAKE-16-batch-22-neuespiele-7.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

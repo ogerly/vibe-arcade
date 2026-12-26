@@ -7,6 +7,7 @@
 
 ## Geschlossen
 
+| closed/WP-2026-12-26-RES-INTAKE-16-batch-22-neuespiele-7.md | closed | RES | 2026-12-26 |
 | closed/WP-2026-12-26-RES-INTAKE-15-batch-21-neuespiele-6.md | closed | RES | 2026-12-26 |
 | closed/WP-2026-12-26-RES-INTAKE-14-batch-20-neuespiele-5.md | closed | RES | 2026-12-26 |
 | closed/WP-2026-12-26-RES-INTAKE-13-batch-19-neuespiele-4.md | closed | RES | 2026-12-26 |
