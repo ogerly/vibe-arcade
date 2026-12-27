@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-27, nach Batch 24)
+## Aktueller Datenbestand (Stand 2026-12-27, nach Batch 25)
 
-- **754 Spiele**
+- **1178 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (484):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (790):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -125,8 +125,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   heyproject7, dandotdev_, jakey, levelsio, nishiibe, premwomp,
   HHoudini, Outrunner, TheAssassin, RoelofLoots, diegoprozzi,
   zeldariomon)
-- **Datenqualität:** 1/754 ohne Genre (Lightwire, unbekannt), 375/754 ohne
-  Modell, 7/754 ohne Beschreibung, 7/754 mit Video, 54/754 mit Code-Link
+- **Datenqualität:** 2/1178 ohne Genre (Lightwire und Riftward, unbekannt),
+  403/1178 ohne Modell, 7/1178 ohne Beschreibung, 7/1178 mit Video,
+  120/1178 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -363,6 +364,23 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Living Room und Metal Guy erst nach realem Warten per CDP). Deploy
 > 47a28651, live geprüft (754 Spiele, alle 21 Covern 200). Details:
 > WP-2026-12-27-RES-INTAKE-18-batch-24-neuespiele-9.
+
+> Batch 25 (2026-12-27, 754 → 1178): NEUESPIELE.txt (49 URLs, 7 Duplikate)
+> → 42 direkte Zugänge (NYC Overworld, Isometric NYC, Rapperswil in 3D,
+> Descenso, BLADE LAB, Next Stop Lah!, City Estate, VYRO, São Paulo Rush
+> Hour, Pacific 126, AXC Fight Night, Murcia Open World, Spider-Man
+> City Swing Istanbul, Little Zürich, Formula Slime, Sora Drift, Yuanmingyuan,
+> Cañonball, Ride Around Singapore, Orbiseum, Wooster, Bangkok in 3D,
+> Cairo rebuilt, Wirtualny Plac Zamkowy, Ishibashi, Riftward, High Pass,
+> Warsaw Taxi Driver, ARRAKEEN, DUST, Schöppingen, Kıran Kırana,
+> Wrong Way Chicken, airports3d, Bluff City, Martı Gözüyle İstanbul,
+> Jeep Pass, THE SILENT WARD, STILLWILD, GARÚA u. a.) plus 382 aus der
+> vollständigen Astra-Liste (`/items?kind=games`, nur mit Play-URL,
+> 31 X-only-Einträge ausgeschlossen, 1 YouTube-Trailer ausgenommen).
+> 412/424 Covern (381 Astra-Thumbnails + 27 og-Images + 4 Screenshots);
+> ohne Cover: 12 (u. a. starline, the-far-eye, pacific-126). Deploy
+> be80d7a9, live geprüft (1178 Spiele). Details:
+> WP-2026-12-27-RES-INTAKE-19-batch-25-neuespiele-10.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
