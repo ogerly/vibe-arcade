@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-26, nach Batch 23)
+## Aktueller Datenbestand (Stand 2026-12-27, nach Batch 24)
 
-- **733 Spiele**
+- **754 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (467):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (484):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -120,9 +120,13 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   div8k, arafo93, R1C4RD098, drcollect, boshenzh, nateparrott,
   gnotnuk, moelsaka01, baktiyargasanov, onlymake_ai, Bro7388,
   bigmikeusax, Moor_Gamma, sukin_s, zhiyaowen999, ChetasLua, midego1,
-  Jeka, ebbyamir, augiebarr, elonpunkmars, ArmataGame, VoidSanctionG)
-- **Datenqualität:** 1/733 ohne Genre (Lightwire, unbekannt), 361/733 ohne
-  Modell, 7/733 ohne Beschreibung, 7/733 mit Video, 52/733 mit Code-Link
+  Jeka, ebbyamir, augiebarr, elonpunkmars, ArmataGame, VoidSanctionG,
+  vivek_naskar, RoqueOS, 0xnickonchain, ektelligence, neogaru,
+  heyproject7, dandotdev_, jakey, levelsio, nishiibe, premwomp,
+  HHoudini, Outrunner, TheAssassin, RoelofLoots, diegoprozzi,
+  zeldariomon)
+- **Datenqualität:** 1/754 ohne Genre (Lightwire, unbekannt), 375/754 ohne
+  Modell, 7/754 ohne Beschreibung, 7/754 mit Video, 54/754 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -332,6 +336,33 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > nötig: 2 Covern zunächst 404), live geprüft (733 Spiele, alle
 > 9 Covern 200). Details:
 > WP-2026-12-26-RES-INTAKE-17-batch-23-neuespiele-8.
+
+> Batch 24 (2026-12-27, +21 Einträge): Abgleich der neuen
+> `NEUESPIELE.txt` (25 Einträge). 21 übernommen: Fast & Serious
+> (vivek_naskar, 7 Stuntjobs), RoqueCraft (RoqueOS, Voxel-Sandbox,
+> Multiplayer), Etna on skis (0xnickonchain, Opus 5.6, Lava-Spur),
+> Black Salt (ektelligence, Opus 5.6, Wüsten-Konvoi), Fall Line
+> (neogaru, Astra 6.3, 2,4 km Longboard, WebGPU; ID
+> `fall-line-longboard`, da `fall-line` belegt), Sweet Roam
+> (heyproject7, Seoul spazieren/U-Bahn), Chess (dandotdev_, Astra 6.3,
+> 3D-Schachkammer), CLIMB (jakey, Opus 5.6, El Capitan Free Solo),
+> fly.pieter.com 2.0 (levelsio, Astra 6.3, MMO-Flugsimulator),
+> Les Glaneuses (nishiibe, Milles Ährenleserinnen), The Living Room
+> (premwomp, Opus 5.6, Zerstörungs-Sandbox), CRACKDOWN 020
+> (Amsterdam-Zombieshooter, Autor unbekannt), Procedural Planet,
+> High Speed Pursuit und Ninja Assassin: Veil of Ash (GameFoundry,
+> HHoudini/Outrunner/TheAssassin), Cape Town Explorer (RoelofLoots),
+> City Limit (diegoprozzi, echtes Austin), Metal Guy (zeldariomon,
+> Panzeranzug über Flussstadt), Minefield (ZazaG Dev, hyperreal
+> Minesweeper), Sunset Run (Malik Grant, Story + Küste) und
+> RUSTBOUND (Dead Horse Pass, Wüste + Rennen). Übersprungen:
+> Duplikate `ssoul.studio/solo` (`solo-soul`) und `furka`, NHX
+> (nur Android/Windows/Mac, kein Browser-Spiel) und `dp.eray.top`
+> (Deep Space, Seite aus dieser Umgebung nicht erreichbar/verifizierbar,
+> TLS-Fehler). 21/21 Covern (13 og-Images + 8 Screenshots, Crackdown,
+> Living Room und Metal Guy erst nach realem Warten per CDP). Deploy
+> 47a28651, live geprüft (754 Spiele, alle 21 Covern 200). Details:
+> WP-2026-12-27-RES-INTAKE-18-batch-24-neuespiele-9.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
