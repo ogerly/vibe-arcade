@@ -6,7 +6,7 @@ Entscheidungen aktualisiert, nicht pro Session.
 | ID | TOPIC | Titel | Status | Stand |
 |---|---|---|---|---|
 | WH-001 | ARCH | Statische Einzelseiten-Architektur | abgenommen | 2026-12-14 |
-| WH-002 | SPEC | Datenmodell `games.js` | abgenommen | 2026-12-14 |
+| WH-002 | SPEC | Datenmodell `games.js` | abgenommen | 2026-12-28 |
 | WH-003 | ARCH | Auslieferung, Community & Tooling | abgenommen | 2026-12-14 |
 | WH-004 | ARCH | Lokaler Dev-Server, Autosave & Wrangler | Entwurf (Abnahme offen) | 2026-12-14 |
 

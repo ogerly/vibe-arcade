@@ -7,6 +7,7 @@
 
 ## Geschlossen
 
+| closed/WP-2026-12-28-RES-INTAKE-20-batch-26-nogamestudio.md | closed | RES | 2026-12-28 |
 | closed/WP-2026-12-27-RES-INTAKE-19-batch-25-neuespiele-10.md | closed | RES | 2026-12-27 |
 | closed/WP-2026-12-27-RES-INTAKE-18-batch-24-neuespiele-9.md | closed | RES | 2026-12-27 |
 | closed/WP-2026-12-26-RES-INTAKE-17-batch-23-neuespiele-8.md | closed | RES | 2026-12-26 |
