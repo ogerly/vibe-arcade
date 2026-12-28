@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-28, nach Batch 26)
+## Aktueller Datenbestand (Stand 2026-12-28, nach Batch 27)
 
-- **1183 Spiele**
+- **1196 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (795):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (804):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -126,9 +126,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   HHoudini, Outrunner, TheAssassin, RoelofLoots, diegoprozzi,
   zeldariomon, Gabriele Cirulli, plbrault, BKcore, Max Bittker,
   Bruno Simon)
-- **Datenqualität:** 2/1183 ohne Genre (Lightwire und Riftward, unbekannt),
-  408/1183 ohne Modell, 7/1183 ohne Beschreibung, 7/1183 mit Video,
-  125/1183 mit Code-Link
+- **Datenqualität:** 2/1196 ohne Genre (Lightwire und Riftward, unbekannt),
+  417/1196 ohne Modell, 7/1196 ohne Beschreibung, 7/1196 mit Video,
+  126/1196 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -404,6 +404,28 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 7de1776f → 400b89eb (2. Deploy nötig, Cover 404), live geprüft
 > (1183 Spiele, alle 5 Covern 200). Details:
 > WP-2026-12-28-RES-INTAKE-20-batch-26-nogamestudio.
+
+> Batch 27 (2026-12-28, 1183 → 1196): Abgleich der neuen `NEUESPIELE.txt`
+> (17 URLs). 13 übernommen: SimAtlas (adamcssi, 3D-Städte, Besuchs-Routen),
+> Boris Bikes (Terminum AI, 407 echte London-Docks), Yatra: Kathmandu
+> (Bullet durch echte Straßen), Desk Battle (AmirMushich, 6v6 auf dem
+> eigenen Schreibtisch per Video), Cold Bore (alexmichael, Sniper/AC-130/
+> U-Boot), Mud Rush (arxneo14, GPT Astra 6.3, Schlamm-Rennen), Ravine
+> (konstipaulus, GPT Astra 6.3, WebGPU + Rust/WASM), MarsGPS (3D-Mars mit
+> Routenführung), Tape Up! (seanmombo, Maßband-Arcade, Code-Link),
+> RSI Tank Battle 3D (sprocsw, Tabletop-Duell), Fjord City (MrAndy,
+> Claude Opus 5.6, Oslo-FPS), Real Tenjin Walk (korodesign, PLATEAU,
+> Tenjin/Fukuoka) und Tidecrest (ektelligence, Claude Opus 5.6,
+> Downhill-Radrennen). Übersprungen: `woodxbt.xyz` (nur Post-Link-Hub
+> mit Repos/Prompts, keine spielbare Ziel-URL), Duplikate
+> `bikearoundnyc.com` (`bike-nyc`, Weiterleitung auf `bikenyc.netlify.app`)
+> und `siapkerjadong.com/muterinjakarta/` (`muterin-jakarta`), sowie
+> `playfloppy.vercel.app` (Retro-Portal, kein KI-Spiel — eigenes
+> Workpaper `WP-2026-12-28-RES-INTAKE-21-retro-playfloppy.md`).
+> 11/13 Covern (alle og:images; ohne Cover: SimAtlas und Real Tenjin Walk,
+> keine og:image, kein Headless-Browser verfügbar). Deploy e2737698,
+> live geprüft (1196 Spiele, alle 11 Covern 200). Details:
+> WP-2026-12-28-RES-INTAKE-21-batch-27-neuespiele-11.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

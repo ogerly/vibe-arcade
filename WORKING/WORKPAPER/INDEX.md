@@ -4,9 +4,11 @@
 |---|---|---|---|
 | WP-2026-12-17-ARCH-AUTH-login-x-google-ohne-abo.md | open | ARCH | 2026-12-17 |
 | WP-2026-12-17-ARCH-VOTE-voting-rangliste.md | open | ARCH | 2026-12-17 |
+| WP-2026-12-28-RES-INTAKE-21-retro-playfloppy.md | open | RES | 2026-12-28 |
 
 ## Geschlossen
 
+| closed/WP-2026-12-28-RES-INTAKE-21-batch-27-neuespiele-11.md | closed | RES | 2026-12-28 |
 | closed/WP-2026-12-28-RES-INTAKE-20-batch-26-nogamestudio.md | closed | RES | 2026-12-28 |
 | closed/WP-2026-12-27-RES-INTAKE-19-batch-25-neuespiele-10.md | closed | RES | 2026-12-27 |
 | closed/WP-2026-12-27-RES-INTAKE-18-batch-24-neuespiele-9.md | closed | RES | 2026-12-27 |
