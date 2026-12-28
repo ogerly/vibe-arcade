@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-27, nach Batch 25)
+## Aktueller Datenbestand (Stand 2026-12-28, nach Batch 26)
 
-- **1178 Spiele**
+- **1183 Spiele**
 - **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (790):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (795):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -124,10 +124,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   vivek_naskar, RoqueOS, 0xnickonchain, ektelligence, neogaru,
   heyproject7, dandotdev_, jakey, levelsio, nishiibe, premwomp,
   HHoudini, Outrunner, TheAssassin, RoelofLoots, diegoprozzi,
-  zeldariomon)
-- **Datenqualität:** 2/1178 ohne Genre (Lightwire und Riftward, unbekannt),
-  403/1178 ohne Modell, 7/1178 ohne Beschreibung, 7/1178 mit Video,
-  120/1178 mit Code-Link
+  zeldariomon, Gabriele Cirulli, plbrault, BKcore, Max Bittker,
+  Bruno Simon)
+- **Datenqualität:** 2/1183 ohne Genre (Lightwire und Riftward, unbekannt),
+  408/1183 ohne Modell, 7/1183 ohne Beschreibung, 7/1183 mit Video,
+  125/1183 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -381,6 +382,28 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > ohne Cover: 12 (u. a. starline, the-far-eye, pacific-126). Deploy
 > be80d7a9, live geprüft (1178 Spiele). Details:
 > WP-2026-12-27-RES-INTAKE-19-batch-25-neuespiele-10.
+
+> Batch 26 (2026-12-28, 1178 → 1183): Abgleich mit
+> <https://nogamestudio.xyz/#games> (NoGame Studio, @defileo) — kein
+> Spieleportal, sondern Verzeichnis von 300 Open-Source-Repos zum
+> Spielebau (Engines, Tools, KI-Agenten-Skills); 22 kuratierte
+> Referenzspiele in der `#games`-Wand, alle nur mit GitHub-Repo-URL.
+> Übernommen wurden die fünf verifiziert browser-spielbaren Titel:
+> 2048 (Gabriele Cirulli), You're the OS! (plbrault, Emscripten-Canvas),
+> HexGL (BKcore), Sandspiel (Max Bittker, Wiederaufnahme — die Domain
+> war bei der Bereinigung am 2026-12-24 noch eine Parkseite, jetzt
+> wieder live) und Folio 2025 (Bruno Simon, fahrbare 3D-Welt).
+> Übersprungen: alle Desktop-/Download-only-Titel der Kategorie
+> `games` (Mindustry, Veloren, Unciv, OpenTTD u. a.), Engines/Tools
+> (Godot, three.js, LittleJS …), shapez.io (Steam-Redirect),
+> Geographical Adventures (itch.io per curl 403, nicht verifizierbar).
+> Die Plattform selbst steht jetzt in der Footer-Sektion „Ähnliche
+> Sammlungen" (index.html + i18n de/en). 5/5 Covern (3 NoGame-Bilder
+> + 2048-og:image + GitHub-Vorschau für You're the OS!, da der
+> Headless-Screenshot nur den Ladebildschirm zeigte). Deploy
+> 7de1776f → 400b89eb (2. Deploy nötig, Cover 404), live geprüft
+> (1183 Spiele, alle 5 Covern 200). Details:
+> WP-2026-12-28-RES-INTAKE-20-batch-26-nogamestudio.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

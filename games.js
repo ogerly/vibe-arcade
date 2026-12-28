@@ -15326,5 +15326,70 @@ window.GAMES = [
     descriptionEn: "Play a purple rat who hammers hot steel into a custom sword, then runs, grinds rails and slashes through painted 3D rooms in a roguelike.",
     videos: [],
     added: "2026-12-27"
+  },
+  {
+    id: "2048",
+    name: "2048",
+    genre: ["Puzzle"],
+    url: "https://play2048.co",
+    developer: { name: "Gabriele Cirulli", socials: ["https://github.com/gabrielecirulli"] },
+    models: [],
+    code: "https://github.com/gabrielecirulli/2048",
+    description: "Das ganze Spiel in kleinem, lesbarem JavaScript: Zahlenkacheln zusammenführen und die 2048 erreichen.",
+    descriptionEn: "The whole game in small, readable JavaScript: join the tiles and reach 2048.",
+    videos: [],
+    added: "2026-12-28"
+  },
+  {
+    id: "youre-the-os",
+    name: "You're the OS!",
+    genre: ["Simulation"],
+    url: "https://plbrault.github.io/youre-the-os/",
+    developer: { name: "plbrault", socials: ["https://github.com/plbrault"] },
+    models: [],
+    code: "https://github.com/plbrault/youre-the-os",
+    description: "Spiele das Betriebssystem eines Computers: Prozesse jonglieren, Speicher und Ein-/Ausgabe-Events verwalten — als Python-Spiel im Browser.",
+    descriptionEn: "Play a computer's operating system: juggle processes, memory and I/O events — a Python game in the browser.",
+    videos: [],
+    added: "2026-12-28"
+  },
+  {
+    id: "hexgl",
+    name: "HexGL",
+    genre: ["Racing"],
+    url: "https://hexgl.bkcore.com",
+    developer: { name: "BKcore", socials: ["https://github.com/BKcore"] },
+    models: [],
+    code: "https://github.com/BKcore/HexGL",
+    description: "Futuristisches Anti-Gravity-Rennen in reinem JavaScript und WebGL: auf einer sechseckigen Bahn um die Wette rasen.",
+    descriptionEn: "Futuristic anti-gravity racing in plain JavaScript and WebGL: race around a hexagonal track.",
+    videos: [],
+    added: "2026-12-28"
+  },
+  {
+    id: "sandspiel",
+    name: "Sandspiel",
+    genre: ["Simulation", "Sandbox"],
+    url: "https://sandspiel.club",
+    developer: { name: "Max Bittker", socials: ["https://github.com/MaxBittker"] },
+    models: [],
+    code: "https://github.com/MaxBittker/sandspiel",
+    description: "Fallendes Sandspiel mit echter Physik: Sand, Wasser, Pflanzen und Feuer reagieren ineinander — im Browser gestalten und teilen.",
+    descriptionEn: "A falling sand game with real physics: sand, water, plants and fire react with each other — create and share in the browser.",
+    videos: [],
+    added: "2026-12-28"
+  },
+  {
+    id: "folio-2025",
+    name: "Folio 2025",
+    genre: ["Exploration", "Simulation"],
+    url: "https://bruno-simon.com",
+    developer: { name: "Bruno Simon", socials: ["https://github.com/brunosimon"] },
+    models: [],
+    code: "https://github.com/brunosimon/folio-2025",
+    description: "Fahrbare 3D-Welt in einer Browser-Tab: durch das Portfolio des Entwicklers fahren statt nur zu scrollen.",
+    descriptionEn: "A drivable 3D world in a browser tab: drive through the developer's portfolio instead of just scrolling.",
+    videos: [],
+    added: "2026-12-28"
   }
 ];
