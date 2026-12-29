@@ -60,7 +60,17 @@ Ausgabe, Datei oder Log protokolliert.
 
 **Deploy:** Cloudflare-Deploy von Batch 28 war bereits erfolgt
 (Version `5913ec4e`, live geprüft); fehlend war nur der GitHub-Push.
-Push mit Token über `http.extraHeader` (kein Token in der URL).
+Push mit Token über `http.extraHeader` (kein Token in der URL) — das
+reicht für Git nicht aus (Git fragt weiter nach einem Benutzernamen).
+Erst ein temporärer Credential-Helper in `/tmp` (nach dem Push gelöscht,
+nicht im Repo) hat gepusht: `f58b69c..94bae3a master -> master`,
+per `ls-remote` verifiziert. **Ursache des früheren Fehlschlags:**
+In `.env` standen `GITHUB_API_TOKEN` und `CLOUDFLARE_API_TOKEN` auf
+einer Zeile, durch Leerzeichen getrennt (Sourcen lieferte nur den
+40-Zeichen-Token, der API-Check ging, der Credential-Helper scheiterte).
+Die Zeile wurde wieder getrennt (4 Secrets, 5 Zeilen inkl. Kommentar
+„gültig bis 28.01.2027"); `.env` bleibt gitignored. Remote-README per
+API gegengeprüft (1209/32/815, „All 1209 games", NoGame Studio).
 
 **Dateien:** `README.md`, `README.de.md`, dieses Workpaper (→ `closed/`),
 `WORKING/WORKPAPER/INDEX.md`, `WORKING/DIARY/2026-12.md`,
