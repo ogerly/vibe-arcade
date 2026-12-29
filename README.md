@@ -13,15 +13,15 @@ your browser. No download, no account, no paywall.**
 
 ## The collection
 
-**418 games · 31 genres · 279 developers** (as of 2026-12-18).
+**1209 games · 32 genres · 815 developers** (as of 2026-12-29).
 The latest additions — every tile opens the game directly on the live page:
 
 <!-- grid:start -->
-| [![RUSTBOUND](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rustbound-amber.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rustbound-amber) | [![Sunset Run](https://github.com/ogerly/vibe-arcade/raw/master/public/images/sunset-run.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=sunset-run) | [![Minefield](https://github.com/ogerly/vibe-arcade/raw/master/public/images/minefield.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=minefield) | [![Metal Guy](https://github.com/ogerly/vibe-arcade/raw/master/public/images/metalguy.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=metalguy) |
-| [![City Limit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/city-limit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=city-limit) | [![Cape Town Explorer](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cape-town.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cape-town) | [![Ninja Assassin: Veil of Ash](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ninja-assassin.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ninja-assassin) | [![High Speed Pursuit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/high-speed-pursuit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=high-speed-pursuit) |
-| [![Procedural Planet](https://github.com/ogerly/vibe-arcade/raw/master/public/images/procedural-planet.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=procedural-planet) | [![CRACKDOWN 020](https://github.com/ogerly/vibe-arcade/raw/master/public/images/crackdown-020.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=crackdown-020) | [![The Living Room](https://github.com/ogerly/vibe-arcade/raw/master/public/images/living-room-chaos.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=living-room-chaos) | [![Les Glaneuses](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ochibo2.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ochibo2) |
+| [![Mostly Flat](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mostly-flat.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mostly-flat) | [![Salzburg 1582](https://github.com/ogerly/vibe-arcade/raw/master/public/images/salzburg-1582.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=salzburg-1582) | [![Txingudi Bay](https://github.com/ogerly/vibe-arcade/raw/master/public/images/txingudi-bay.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=txingudi-bay) | [![AERIS](https://github.com/ogerly/vibe-arcade/raw/master/public/images/aeris.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=aeris) |
+| [![Harajuku Route](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gs-harajuku-route.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gs-harajuku-route) | [![Gelsenkirchen-Buer](https://github.com/ogerly/vibe-arcade/raw/master/public/images/buer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=buer) | [![Alleycat NYC](https://github.com/ogerly/vibe-arcade/raw/master/public/images/alleycat-nyc.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=alleycat-nyc) | [![Claymation](https://github.com/ogerly/vibe-arcade/raw/master/public/images/claymation.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=claymation) |
+| [![Explore Siem Reap](https://github.com/ogerly/vibe-arcade/raw/master/public/images/siem-reap.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=siem-reap) | [![CC's Railroad](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ccs-railroad.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ccs-railroad) | [![Tour de Potsdam](https://github.com/ogerly/vibe-arcade/raw/master/public/images/tour-de-potsdam.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=tour-de-potsdam) | [![Sprue](https://github.com/ogerly/vibe-arcade/raw/master/public/images/sprue.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=sprue) |
 
-➡️ **[All 754 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1209 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## How it works
@@ -128,6 +128,11 @@ npm run deploy  # builds dist/ and deploys to Cloudflare Workers
 - **[SkyBench](https://skybench.advancedsuperintelligence.workers.dev/)** —
   an AI 3D world benchmark: 70+ live worlds, blind battles and an Elo
   ranking. Like-minded, not an official partner.
+- **[NoGame Studio](https://nogamestudio.xyz/)** — a directory of 300
+  open-source repos for making games (engines, Godot, Unity, Unreal, AI
+  agent skills, pixel art, physics, netcode) — with 22 playable reference
+  games and starter packs. Like-minded, not an official partner.
+  Contact: [X (@defileo)](https://x.com/defileo)
 
 ## License & content
 
