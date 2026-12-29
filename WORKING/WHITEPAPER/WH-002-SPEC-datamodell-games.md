@@ -78,21 +78,21 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-28, nach Batch 27)
+## Aktueller Datenbestand (Stand 2026-12-29, nach Batch 28)
 
-- **1196 Spiele**
-- **Genres (31):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
+- **1209 Spiele**
+- **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
-  Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Survival, Tech-Demo,
-  Zombie
+  Sandbox, Sea, Shooter, Simulation, Sport, Strategie, Strategy, Survival,
+  Tech-Demo, Zombie
 - **Modelle (30):** ChatGPT, Claude, Claude Fable, Claude Fable 5.2,
   Claude Opus, Claude Opus 5, Claude Opus 5.5, Claude Opus 5.6,
   Claude Sonnet 5.6, DeepSeek V4.1 Flash, Eigenes RL-Modell (PPO),
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (804):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (815):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -125,10 +125,12 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   heyproject7, dandotdev_, jakey, levelsio, nishiibe, premwomp,
   HHoudini, Outrunner, TheAssassin, RoelofLoots, diegoprozzi,
   zeldariomon, Gabriele Cirulli, plbrault, BKcore, Max Bittker,
-  Bruno Simon)
-- **Datenqualität:** 2/1196 ohne Genre (Lightwire und Riftward, unbekannt),
-  417/1196 ohne Modell, 7/1196 ohne Beschreibung, 7/1196 mit Video,
-  126/1196 mit Code-Link
+  Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
+  Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
+  kiyeonjeon)
+- **Datenqualität:** 2/1209 ohne Genre (Lightwire und Riftward, unbekannt),
+  428/1209 ohne Modell, 7/1209 ohne Beschreibung, 7/1209 mit Video,
+  127/1209 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -426,6 +428,26 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > keine og:image, kein Headless-Browser verfügbar). Deploy e2737698,
 > live geprüft (1196 Spiele, alle 11 Covern 200). Details:
 > WP-2026-12-28-RES-INTAKE-21-batch-27-neuespiele-11.
+
+> Batch 28 (2026-12-29, 1196 → 1209): Abgleich der neuen `NEUESPIELE.txt`
+> (14 URLs, 0 Duplikate per normalisierter URL). 13 übernommen: Kite City
+> (Piers Cowburn, Wolkenstadt zeichnen), Sprue (Tabletop für Miniaturen,
+> itch.io), Tour de Potsdam (Smarttrainer/Keyboard, 3D-Welt), CC's Railroad
+> (aydincan, Eisenbahngesellschaft ab 1830), Explore Siem Reap (Angkor Wat
+> in Originalmaßstab), Claymation (fournarin, Stop-Motion-Kit für three.js,
+> Code-Link), Alleycat NYC (andrewmichael, Mehrspieler-Radrennen, bis zu 8
+> Spieler), Gelsenkirchen-Buer (Kiview, GPT Astra 6.3, 36 km² Stadtatlas),
+> Harajuku Route (kolife01, GPT Astra 6.3, 3D-Wegbeschreibung),
+> AERIS (bardia_safari, Flugsimulator), Txingudi Bay (Iñigo Garcia
+> Olaizola, als Wildtier), Salzburg 1582 (DavidRPrasser, historische
+> 3D-Karte) und Mostly Flat (kiyeonjeon, Auto an der Küste). Übersprungen:
+> `zutasmena.com` (gleiche Landing-Page für das vorhandene `zuta-smena`,
+> Patch.gg). Modelle nur, wo belegt (Buer + Harajuku Route: GPT Astra 6.3;
+> Claymation ausdrücklich ohne KI). 12/13 Covern (og:images; Sprue-GIF
+> per sharp in PNG umgewandelt; Alleycat aus `/menu/ride-1600.webp`; ohne
+> Cover: Kite City — keine og:image). Deploy 5913ec4e, live geprüft (1209
+> Spiele, alle 12 Covern 200). Details:
+> WP-2026-12-29-RES-INTAKE-22-batch-28-neuespiele-12.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
