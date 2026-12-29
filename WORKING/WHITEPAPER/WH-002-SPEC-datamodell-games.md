@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-29, nach Batch 28)
+## Aktueller Datenbestand (Stand 2026-12-29, nach Batch 29)
 
-- **1209 Spiele**
+- **1227 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (815):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (828):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,9 +128,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon)
-- **Datenqualität:** 2/1209 ohne Genre (Lightwire und Riftward, unbekannt),
-  428/1209 ohne Modell, 7/1209 ohne Beschreibung, 7/1209 mit Video,
-  127/1209 mit Code-Link
+- **Datenqualität:** 2/1227 ohne Genre (Lightwire und Riftward, unbekannt),
+  442/1227 ohne Modell, 7/1227 ohne Beschreibung, 7/1227 mit Video,
+  130/1227 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -448,6 +448,29 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Cover: Kite City — keine og:image). Deploy 5913ec4e, live geprüft (1209
 > Spiele, alle 12 Covern 200). Details:
 > WP-2026-12-29-RES-INTAKE-22-batch-28-neuespiele-12.
+>
+> Batch 29 (2026-12-29, 1209 → 1227): Abgleich der neuen `NEUESPIELE.txt`
+> (24 Einträge). 18 übernommen: Spider Simulator (Open Web Arcade, Küche),
+> WHOLEHOG (AIVideoGaming, Claude Code, Kämpfe bis 72 h), urbn3d (prabhat-gp,
+> 8 indische Städte, Code-Link), Alhambra (David Lázaro, Adlerflug),
+> Akcja Zima: Warszawa (egekorkmaaz, Schneepflug), Slop New York (mrdoob,
+> Claude Code, WebGPU, Code-Link), Запоріжжя (vltansky, 2015–2016, Code-Link),
+> Spoorboek (SossieNL, 3D-Bahnwelt), Fortress (B-17, 11 Einsätze 1943–1945),
+> Drive (colooooors, Schnee/Jazz), Project Backdoor (1986-Haus, Horror),
+> Travelers (freudix.games, Zeitreise), Asshole Magpie (Melbourne-CBD, Claude),
+> QUICKSLOPE (zachpogrob, Snowboard + Scharfschützen), MOON RALLY (Komew,
+> Mond-Rallye), A Day in Tang Chang'an (KeWai386772, Astra 6.3 + Opus 5.6),
+> Bread and Bolts (Dmytro Krasun, römische Karawane) und One Bowl
+> (Todd Goldberg, Ramen). Übersprungen: Claude-Artifact (Cloudflare, kein
+> Titel), woodxbt.xyz (TLS-Fehler, schon Batch 27 als Hub übersprungen),
+> karta.opensverige.se (kein Spiel, Verzeichnis schwedischer AI-Organisationen),
+> Mud Wheels (Duplikat, gleiche URL) und Kudowa-Zdrój `/en` (gleiches Spiel
+> wie `kudowa-zdroj-144-km2-of-my-home`, nur `?lang=en` statt `/en`) sowie
+> simoelation.at (TLS-Handshake schlägt fehl, nicht verifizierbar). 17/18
+> Covern (14 og:images + 3 Screenshots; ohne Cover: Slop New York — WebGPU
+> im Headless-Browser nicht zu Ende ladbar). Deploy f8c1b937, live geprüft
+> (1227 Spiele, alle 17 Covern 200). Details:
+> WP-2026-12-29-RES-INTAKE-23-batch-29-neuespiele-13.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
