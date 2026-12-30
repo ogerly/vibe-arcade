@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-30, nach Owner-Screenshots + Starline-Bereinigung)
+## Aktueller Datenbestand (Stand 2026-12-30, nach Batch 30)
 
-- **1226 Spiele**
+- **1238 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (827):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (832):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,9 +128,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon)
-- **Datenqualität:** 2/1226 ohne Genre (Lightwire und Riftward, unbekannt),
-  442/1226 ohne Modell, 7/1226 ohne Beschreibung, 7/1226 mit Video,
-  130/1226 mit Code-Link
+- **Datenqualität:** 2/1238 ohne Genre (Lightwire und Riftward, unbekannt),
+  454/1238 ohne Modell, 7/1238 ohne Beschreibung, 7/1238 mit Video,
+  130/1238 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -485,6 +485,25 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > (Präzedenz Bereinigung 24.12.). Deploy f7bae1d5, live geprüft (1226,
 > alle 5 Covern 200). Details:
 > WP-2026-12-30-RES-MAINT-owner-screenshots-starline.
+>
+> Batch 30 (2026-12-30, 1226 → 1238): Abgleich der neuen `NEUESPIELE.txt`
+> (14 Einträge) + GitHub-Issues geprüft (0 offen, nur #1/#2 geschlossen und
+> bereits übernommen). 12 übernommen: Glutmark (FxLegi57679, RTS, Screenshot),
+> Project Warbird (WW2-Flugsimulator), Thailand in 3D (pk-code-pk, Test-URL
+> `/wa` war 404 — Root-URL „All of Thailand in 3D" genommen, eigener
+> Eintrag statt `bangkok-in-3d`), Little Acre (Rasenmäher auf winzigem
+> Planeten), Leuven 1494 (Zenjoy, Markttag 1494, saubere URL statt
+> Parameter-URL aus der Liste), Oops, Cops! (Vikas Pawar), Kolkata, an
+> open city (gelbes Taxi), Vuela Santander (Root-URL; `/aa` war 404),
+> YC Demolition Day (Hero-Shooter, 20th Street SF), Tramvies antics de
+> Barcelona (FerroSim, Tram-Simulator, 3 Min. gratis), Crystal Dunes
+> (mhmazur, Dreamfield-Welt) und Synth City: Liverpool (Rennen auf echten
+> Straßen). Modelle bei allen 12 leer (nicht belegt). Übersprungen: traini.ac
+> (kein Spiel, Live-Bahnkarte) und bcn-drift.pages.dev (passwortgeschützte
+> private Testversion, HTTP 401). 11/12 Covern (10 og:images + 1 Screenshot;
+> ohne Cover: Little Acre — Headless-Browser zeigt nur Ladeschirm). Deploy
+> fc14b1e9, live geprüft (1238, alle 11 Covern 200). Details:
+> WP-2026-12-30-RES-INTAKE-24-batch-30-neuespiele-14.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
