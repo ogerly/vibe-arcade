@@ -15211,19 +15211,6 @@ window.GAMES = [
     added: "2026-12-27"
   },
   {
-    id: "starline",
-    name: "Starline",
-    genre: ["Action"],
-    url: "https://starline-mecha.netlify.app/assets/flight98.mp4",
-    developer: { name: "William AI", socials: [] },
-    models: ["GPT Astra 6.3"],
-    code: "",
-    description: "GPT-6.3 Astra half mir, Kampfeffekte in Godot zu entwickeln. In diesem 96-sekündigen Trailer siehst du, wie ein Mech aus 120 Teilen entsteht, Unit 06 zehn Ziele jagt und zwei Piloten sich gegen den Tidewal zusammenschließen.",
-    descriptionEn: "GPT-6.3 Astra helped me develop combat effects in Godot. In this 96-second trailer, watch a mech take shape from 120 parts, Unit 06 hunt ten targets and two pilots team up against the Tidewhale.",
-    videos: [],
-    added: "2026-12-27"
-  },
-  {
     id: "crownfall-tower-defense",
     name: "Crownfall Tower Defense",
     genre: ["Strategie"],

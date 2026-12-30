@@ -8,6 +8,7 @@
 
 ## Geschlossen
 
+| closed/WP-2026-12-30-RES-MAINT-owner-screenshots-starline.md | closed | RES | 2026-12-30 |
 | closed/WP-2026-12-29-RES-INTAKE-23-batch-29-neuespiele-13.md | closed | RES | 2026-12-29 |
 | closed/WP-2026-12-29-GOV-REPO-push-readme-wahrheit.md | closed | GOV | 2026-12-29 |
 | closed/WP-2026-12-29-RES-INTAKE-22-batch-28-neuespiele-12.md | closed | RES | 2026-12-29 |
