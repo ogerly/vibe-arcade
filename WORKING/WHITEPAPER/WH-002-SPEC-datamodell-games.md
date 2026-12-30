@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-30, nach Batch 31)
+## Aktueller Datenbestand (Stand 2026-12-30, nach Batch 32)
 
-- **1245 Spiele**
+- **1260 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (836):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (844):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,9 +128,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon)
-- **Datenqualität:** 2/1245 ohne Genre (Lightwire und Riftward, unbekannt),
-  455/1245 ohne Modell, 7/1245 ohne Beschreibung, 8/1245 mit Video,
-  130/1245 mit Code-Link
+- **Datenqualität:** 2/1260 ohne Genre (Lightwire und Riftward, unbekannt),
+  467/1260 ohne Modell, 7/1260 ohne Beschreibung, 8/1260 mit Video,
+  131/1260 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -519,6 +519,24 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > b24c7525, live geprüft (1245, alle 6 Covern 200; zwei Covern zunächst
 > 404, nach Ausbreitung 200). Details:
 > WP-2026-12-30-RES-INTAKE-25-batch-31-neuespiele-15.
+>
+> Batch 32 (2026-12-30, 1245 → 1260): Abgleich der neuen `NEUESPIELE.txt`
+> (16 Einträge). 15 übernommen: Silent Warfare (Sniper-Duell 1v1/3v3),
+> Spokane in Time (sechs Epochen am Spokane River), Volta (jcllobet, ganze
+> Barcelona, Code-Link), Ixelles, 1750 (jamonod), OVzicht (live-ÖPNV
+> Niederlande, eigenes Projekt, kein Duplikat von `ovnl`), 余晖·坠潮
+> (Rain, Tsunami-Observatorium), Chess Roulette (Diesol, GPT Astra 6.3,
+> Blender), Blade Runner: Legacy (Stadt bei Nacht, Beta v0.8), FPV Simulator
+> (JimmyJiang34), Roji Neko (Katze in japanischer Gasse), Nairobi Expressway
+> (craigxck, GPT Astra 6.3, Peugeot 504), Aradaw (Kidus Yohannes, offene
+> Welt Addis Abeba), Piksel İstanbul (Cemil Altuğ Tola), Paris Sling
+> (Hoverboard an der Seine, Claude Opus 5.6) und Alpine Viper (F-16 über den
+> Berner Alpen, Multiplayer-Dogfights). Übersprungen: `shahed`
+> (nur Zugangsanfrage per E-Mail, kein Spielinhalt verifizierbar). 11/15
+> Covern (alle og:images; ohne Cover: Silent Warfare, FPV Simulator,
+> Piksel İstanbul, Paris Sling — keine og:image, kein Headless-Browser).
+> Deploy 64ed978e, live geprüft (1260, alle 11 Covern 200). Details:
+> WP-2026-12-30-RES-INTAKE-26-batch-32-neuespiele-16.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

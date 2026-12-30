@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1245 Spiele · 32 Genres · 836 Entwickler** (Stand 2026-12-30).
+**1260 Spiele · 32 Genres · 844 Entwickler** (Stand 2026-12-30).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![TOME](https://github.com/ogerly/vibe-arcade/raw/master/public/images/tome.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=tome) | [![The World Above](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-world-above.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-world-above) | [![Keep Filming](https://github.com/ogerly/vibe-arcade/raw/master/public/images/keep-filming.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=keep-filming) | Serdika — Sofia Metro |
-| [![RAPIDS · Gorge Run](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rapids-run.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rapids-run) | [![Sofia City](https://github.com/ogerly/vibe-arcade/raw/master/public/images/sofia-city.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=sofia-city) | [![Down the Wall](https://github.com/ogerly/vibe-arcade/raw/master/public/images/down-the-wall.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=down-the-wall) | [![Synth City: Liverpool](https://github.com/ogerly/vibe-arcade/raw/master/public/images/synth-city-liverpool.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=synth-city-liverpool) |
-| [![Crystal Dunes](https://github.com/ogerly/vibe-arcade/raw/master/public/images/crystal-dunes.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=crystal-dunes) | [![Tramvies antics de Barcelona](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ferrosim.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ferrosim) | [![YC Demolition Day](https://github.com/ogerly/vibe-arcade/raw/master/public/images/demolition-day.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=demolition-day) | [![Vuela Santander](https://github.com/ogerly/vibe-arcade/raw/master/public/images/vuelasantander.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=vuelasantander) |
+| [![Alpine Viper](https://github.com/ogerly/vibe-arcade/raw/master/public/images/alpine-viper.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=alpine-viper) | Paris Sling | Piksel İstanbul | [![Aradaw](https://github.com/ogerly/vibe-arcade/raw/master/public/images/aradaw.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=aradaw) |
+| [![Nairobi Expressway](https://github.com/ogerly/vibe-arcade/raw/master/public/images/nairobi-expressway.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=nairobi-expressway) | [![Roji Neko](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roji-neko.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roji-neko) | FPV Simulator | [![Blade Runner: Legacy](https://github.com/ogerly/vibe-arcade/raw/master/public/images/blade-runner-legacy.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=blade-runner-legacy) |
+| [![Chess Roulette](https://github.com/ogerly/vibe-arcade/raw/master/public/images/chess-roulette.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=chess-roulette) | [![余晖·坠潮](https://github.com/ogerly/vibe-arcade/raw/master/public/images/afterlight-fall-tide.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=afterlight-fall-tide) | [![OVzicht](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ovzicht.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ovzicht) | [![Ixelles, 1750](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ixelles-1750.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ixelles-1750) |
 
-➡️ **[All 1245 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1260 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert
