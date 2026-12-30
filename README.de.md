@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1238 Spiele · 32 Genres · 832 Entwickler** (Stand 2026-12-30).
+**1245 Spiele · 32 Genres · 836 Entwickler** (Stand 2026-12-30).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Synth City: Liverpool](https://github.com/ogerly/vibe-arcade/raw/master/public/images/synth-city-liverpool.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=synth-city-liverpool) | [![Crystal Dunes](https://github.com/ogerly/vibe-arcade/raw/master/public/images/crystal-dunes.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=crystal-dunes) | [![Tramvies antics de Barcelona](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ferrosim.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ferrosim) | [![YC Demolition Day](https://github.com/ogerly/vibe-arcade/raw/master/public/images/demolition-day.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=demolition-day) |
-| [![Vuela Santander](https://github.com/ogerly/vibe-arcade/raw/master/public/images/vuelasantander.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=vuelasantander) | [![Kolkata, an open city](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kolkata-open-city.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kolkata-open-city) | [![Oops, Cops!](https://github.com/ogerly/vibe-arcade/raw/master/public/images/oops-cops.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=oops-cops) | [![Leuven 1494](https://github.com/ogerly/vibe-arcade/raw/master/public/images/leuven1494.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=leuven1494) |
-| Little Acre | [![Thailand in 3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/thailand-in-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=thailand-in-3d) | [![Project Warbird](https://github.com/ogerly/vibe-arcade/raw/master/public/images/project-warbird.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=project-warbird) | [![Glutmark](https://github.com/ogerly/vibe-arcade/raw/master/public/images/glutmark.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=glutmark) |
+| [![TOME](https://github.com/ogerly/vibe-arcade/raw/master/public/images/tome.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=tome) | [![The World Above](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-world-above.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-world-above) | [![Keep Filming](https://github.com/ogerly/vibe-arcade/raw/master/public/images/keep-filming.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=keep-filming) | Serdika — Sofia Metro |
+| [![RAPIDS · Gorge Run](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rapids-run.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rapids-run) | [![Sofia City](https://github.com/ogerly/vibe-arcade/raw/master/public/images/sofia-city.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=sofia-city) | [![Down the Wall](https://github.com/ogerly/vibe-arcade/raw/master/public/images/down-the-wall.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=down-the-wall) | [![Synth City: Liverpool](https://github.com/ogerly/vibe-arcade/raw/master/public/images/synth-city-liverpool.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=synth-city-liverpool) |
+| [![Crystal Dunes](https://github.com/ogerly/vibe-arcade/raw/master/public/images/crystal-dunes.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=crystal-dunes) | [![Tramvies antics de Barcelona](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ferrosim.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ferrosim) | [![YC Demolition Day](https://github.com/ogerly/vibe-arcade/raw/master/public/images/demolition-day.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=demolition-day) | [![Vuela Santander](https://github.com/ogerly/vibe-arcade/raw/master/public/images/vuelasantander.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=vuelasantander) |
 
-➡️ **[All 1238 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1245 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert
