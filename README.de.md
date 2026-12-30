@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1260 Spiele · 32 Genres · 844 Entwickler** (Stand 2026-12-30).
+**1277 Spiele · 32 Genres · 851 Entwickler** (Stand 2026-12-30).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Alpine Viper](https://github.com/ogerly/vibe-arcade/raw/master/public/images/alpine-viper.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=alpine-viper) | Paris Sling | Piksel İstanbul | [![Aradaw](https://github.com/ogerly/vibe-arcade/raw/master/public/images/aradaw.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=aradaw) |
-| [![Nairobi Expressway](https://github.com/ogerly/vibe-arcade/raw/master/public/images/nairobi-expressway.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=nairobi-expressway) | [![Roji Neko](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roji-neko.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roji-neko) | FPV Simulator | [![Blade Runner: Legacy](https://github.com/ogerly/vibe-arcade/raw/master/public/images/blade-runner-legacy.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=blade-runner-legacy) |
-| [![Chess Roulette](https://github.com/ogerly/vibe-arcade/raw/master/public/images/chess-roulette.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=chess-roulette) | [![余晖·坠潮](https://github.com/ogerly/vibe-arcade/raw/master/public/images/afterlight-fall-tide.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=afterlight-fall-tide) | [![OVzicht](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ovzicht.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ovzicht) | [![Ixelles, 1750](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ixelles-1750.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ixelles-1750) |
+| [![Call of Roque](https://github.com/ogerly/vibe-arcade/raw/master/public/images/call-of-roque.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=call-of-roque) | Level Minus Two | [![The Last Dumpling](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-last-dumpling.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-last-dumpling) | [![Gözlemeci Teyze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gozlemeci-teyze.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gozlemeci-teyze) |
+| [![Snow Tit Huddle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/snow-tit-huddle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=snow-tit-huddle) | [![Street by Street](https://github.com/ogerly/vibe-arcade/raw/master/public/images/street-by-street.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=street-by-street) | [![Cracow3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cracow-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cracow-3d) | HakoniwaCity |
+| [![SaraGP](https://github.com/ogerly/vibe-arcade/raw/master/public/images/saragp.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=saragp) | [![3 Minutes to 2027](https://github.com/ogerly/vibe-arcade/raw/master/public/images/3-minutes-to-2027.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=3-minutes-to-2027) | [![Six Stars](https://github.com/ogerly/vibe-arcade/raw/master/public/images/six-stars.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=six-stars) | [![Hominin Atlas](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hominin-atlas.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hominin-atlas) |
 
-➡️ **[All 1260 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1277 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert

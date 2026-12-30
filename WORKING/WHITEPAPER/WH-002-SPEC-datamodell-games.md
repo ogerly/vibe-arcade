@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-30, nach Batch 32)
+## Aktueller Datenbestand (Stand 2026-12-30, nach Batch 33)
 
-- **1260 Spiele**
+- **1277 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (844):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (851):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,9 +128,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon)
-- **Datenqualität:** 2/1260 ohne Genre (Lightwire und Riftward, unbekannt),
-  467/1260 ohne Modell, 7/1260 ohne Beschreibung, 8/1260 mit Video,
-  131/1260 mit Code-Link
+- **Datenqualität:** 2/1277 ohne Genre (Lightwire und Riftward, unbekannt),
+  480/1277 ohne Modell, 7/1277 ohne Beschreibung, 8/1277 mit Video,
+  132/1277 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -537,6 +537,26 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Piksel İstanbul, Paris Sling — keine og:image, kein Headless-Browser).
 > Deploy 64ed978e, live geprüft (1260, alle 11 Covern 200). Details:
 > WP-2026-12-30-RES-INTAKE-26-batch-32-neuespiele-16.
+
+> Batch 33 (2026-12-30, 1260 → 1277): Abgleich der neuen `NEUESPIELE.txt`
+> (18 neue Kandidaten ab Zeile 94, die ersten 16 waren Batch 32). 17
+> übernommen: Desert of Doors (Dreamfield, Steinbögen + Treppe zum Mond),
+> Almaty 3D (tokkozhin, Code-Link), RUNLINE: New York (ndev_99, Claude
+> Opus 5.6, Three.js), Jet Stream 3000 (Anti-Gravitations-Rennen),
+> Angkor 1296 (3D-Rekonstruktion), Hominin Atlas (acht Schädel in 3D),
+> Six Stars (GTA-VI-Funde auf 3D-Karte von Leonida), 3 Minutes to 2027
+> (lateascent, Claude Opus 5.6, 420 Fenster), SaraGP (makziga, Sarajevo 1:1),
+> HakoniwaCity (takafumina, Städte in 3D per Ortsname), Cracow3D, Street by
+> Street (RTS/FPS-Alpha), Snow Tit Huddle (wobsobby, Fan-Spin-off von
+> Woodcock Crossing), Gözlemeci Teyze (Eminönü), The Last Dumpling
+> (Techartist), Level Minus Two (thenuridev, Claude Opus 5.6, 36 Agenten)
+> und Call of Roque (RoqueOS, Claude Opus 5.6, Mehrspieler-FPS).
+> Übersprungen: `armata.game` (exakte URL-Duplikat `armata`). 15/17 Covern
+> (9 og:images + 6 Screenshots; ohne Cover: HakoniwaCity — itch.io per
+> curl und Headless-Cloudflare-Verifikation, Level Minus Two — Headless
+> zeigt nur den Ladeschirm). Deploy 28f57eb5, live geprüft (1277, alle
+> 15 Covern 200). Details:
+> WP-2026-12-30-RES-INTAKE-27-batch-33-neuespiele-18.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
