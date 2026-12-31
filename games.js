@@ -16613,5 +16613,44 @@ window.GAMES = [
     descriptionEn: "Multiplayer tactical FPS in your browser: play in teams on the Reserve, train against bots and bring friends to your room with a link. Nothing to install, needs WebGPU or WebGL 2.",
     videos: [],
     added: "2026-12-30"
+  },
+  {
+    id: "slideburn",
+    name: "Slideburn",
+    genre: ["Shooter"],
+    url: "https://slideburn.vercel.app/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "Schnelles Airsoft-/Speedsoft-FPS auf einer eigenen Engine, komplett im Browser: 10 Karten, 15 Spielmodi und 12 Waffen. Nur für den Desktop.",
+    descriptionEn: "Fast-paced airsoft/speedsoft FPS on a custom engine, entirely in your browser: 10 maps, 15 game modes and 12 weapons. Desktop only.",
+    videos: [],
+    added: "2026-12-31"
+  },
+  {
+    id: "shibuya-graffiti",
+    name: "Shibuya Graffiti",
+    genre: ["Exploration", "Cozy"],
+    url: "https://picogame.app/games/shibuya-graffiti/",
+    developer: { name: "", socials: [] },
+    models: [],
+    code: "",
+    description: "3D-Shibuya zu Fuß erkunden und mit der Spraydose eine einzige Linie malen: die Straße fotografieren, die von jemandes Strich verändert wurde.",
+    descriptionEn: "Walk 3D Shibuya and paint a single stroke with spray: photograph the street changed by someone's stroke.",
+    videos: [],
+    added: "2026-12-31"
+  },
+  {
+    id: "shatterhog",
+    name: "ShatterHog",
+    genre: ["Arcade"],
+    url: "https://shatterhog.com/",
+    developer: { name: "Jeremybtc", socials: ["https://x.com/Jeremybtc"] },
+    models: ["Claude Opus 5.6"],
+    code: "",
+    description: "3D-Version von Angry Birds mit Claude Opus 5.6: Igel gegen die Festungen frecher Gartenzwerge schießen, 52 Level, kostenlos im Browser auf Handy und PC.",
+    descriptionEn: "A 3D version of Angry Birds built with Claude Opus 5.6: fling hedgehogs at forts built by smug garden gnomes. 52 levels, free in your browser on mobile and PC.",
+    videos: [],
+    added: "2026-12-31"
   }
 ];

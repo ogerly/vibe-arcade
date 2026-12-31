@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1277 Spiele · 32 Genres · 851 Entwickler** (Stand 2026-12-30).
+**1280 Spiele · 32 Genres · 852 Entwickler** (Stand 2026-12-31).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Call of Roque](https://github.com/ogerly/vibe-arcade/raw/master/public/images/call-of-roque.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=call-of-roque) | Level Minus Two | [![The Last Dumpling](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-last-dumpling.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-last-dumpling) | [![Gözlemeci Teyze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gozlemeci-teyze.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gozlemeci-teyze) |
-| [![Snow Tit Huddle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/snow-tit-huddle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=snow-tit-huddle) | [![Street by Street](https://github.com/ogerly/vibe-arcade/raw/master/public/images/street-by-street.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=street-by-street) | [![Cracow3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cracow-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cracow-3d) | [![HakoniwaCity](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hakoniwa-city.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hakoniwa-city) |
-| [![SaraGP](https://github.com/ogerly/vibe-arcade/raw/master/public/images/saragp.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=saragp) | [![3 Minutes to 2027](https://github.com/ogerly/vibe-arcade/raw/master/public/images/3-minutes-to-2027.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=3-minutes-to-2027) | [![Six Stars](https://github.com/ogerly/vibe-arcade/raw/master/public/images/six-stars.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=six-stars) | [![Hominin Atlas](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hominin-atlas.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hominin-atlas) |
+| [![ShatterHog](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shatterhog.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shatterhog) | [![Shibuya Graffiti](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shibuya-graffiti.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shibuya-graffiti) | [![Slideburn](https://github.com/ogerly/vibe-arcade/raw/master/public/images/slideburn.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=slideburn) | [![Call of Roque](https://github.com/ogerly/vibe-arcade/raw/master/public/images/call-of-roque.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=call-of-roque) |
+| Level Minus Two | [![The Last Dumpling](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-last-dumpling.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-last-dumpling) | [![Gözlemeci Teyze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gozlemeci-teyze.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gozlemeci-teyze) | [![Snow Tit Huddle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/snow-tit-huddle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=snow-tit-huddle) |
+| [![Street by Street](https://github.com/ogerly/vibe-arcade/raw/master/public/images/street-by-street.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=street-by-street) | [![Cracow3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cracow-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cracow-3d) | [![HakoniwaCity](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hakoniwa-city.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hakoniwa-city) | [![SaraGP](https://github.com/ogerly/vibe-arcade/raw/master/public/images/saragp.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=saragp) |
 
-➡️ **[All 1277 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1280 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert
