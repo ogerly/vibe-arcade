@@ -80,7 +80,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 
 ## Aktueller Datenbestand (Stand 2026-12-31, nach Batch 34)
 
-- **1280 Spiele**
+- **1288 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (852):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (858):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,9 +128,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon)
-- **Datenqualität:** 2/1280 ohne Genre (Lightwire und Riftward, unbekannt),
-  482/1280 ohne Modell, 7/1280 ohne Beschreibung, 8/1280 mit Video,
-  132/1280 mit Code-Link
+- **Datenqualität:** 2/1288 ohne Genre (Lightwire und Riftward, unbekannt),
+  489/1288 ohne Modell, 7/1288 ohne Beschreibung, 8/1288 mit Video,
+  134/1288 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -579,6 +579,23 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > vom Owner gelieferten Screenshots, Bildinhalt geprüft). Deploy
 > dc1d23ca, live geprüft (1280, alle 3 Covern 200). Details:
 > WP-2026-12-31-RES-INTAKE-28-batch-34-neuespiele-19.
+>
+> Batch 35 (2026-12-31, 1280 → 1288): Abgleich der neuen `NEUESPIELE.txt`
+> (11 Kandidaten). 8 übernommen: Theater of Operations
+> (theaterofops, 50v50-WWII-Shooter, Three.js/GLSL), Storm the Castle
+> (crispyhermit, Spawn, 20v20-Belagerungen), Shooting Range (alexeyw,
+> 9-mm-Trainer, Code-Link), Shiokaze (Sommerdemo, japanische Stimmen),
+> Roam3D · London (ganze Stadt zu Fuß/Auto/Luft), HANDLOAD (ikasumi,
+> Sniper mit eigener Munitionsmischung, Gyroskop), Worldkit (pcomans,
+> Open-Source-Toolkit + San-Francisco-Demo, Code-Link) und
+> „Nepal, from the bottom up" (Biplow Ghimire, Claude Opus,
+> Free-Roam bis zum Everest). Übersprungen: Toronto (exakte
+> URL-Duplikat `toronto-simulator`), `dan.dev/chess/` (308-Umleitung
+> auf dasselbe Spiel wie `chess-new` — dessen URL auf die kanonische
+> Adresse korrigiert) und Ice Slam (nur Steam/PC, kein Browser-Spiel).
+> 8/8 Covern (5 og:images + 3 Screenshots, Bildinhalt geprüft). Deploy
+> d4dd13c2, live geprüft (1288, alle 8 Covern 200). Details:
+> WP-2026-12-31-RES-INTAKE-29-batch-35-neuespiele-20.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

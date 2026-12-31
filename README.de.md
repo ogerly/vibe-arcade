@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1280 Spiele · 32 Genres · 852 Entwickler** (Stand 2026-12-31).
+**1288 Spiele · 32 Genres · 858 Entwickler** (Stand 2026-12-31).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
+| [![Nepal, from the bottom up](https://github.com/ogerly/vibe-arcade/raw/master/public/images/visitnepal.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=visitnepal) | [![Worldkit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/worldkit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=worldkit) | [![HANDLOAD](https://github.com/ogerly/vibe-arcade/raw/master/public/images/handload.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=handload) | [![Roam3D · London](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roam3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roam3d) |
+| [![Shiokaze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shiokaze.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shiokaze) | [![Shooting Range](https://github.com/ogerly/vibe-arcade/raw/master/public/images/range-sim.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=range-sim) | [![Storm the Castle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/storm-the-castle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=storm-the-castle) | [![Theater of Operations](https://github.com/ogerly/vibe-arcade/raw/master/public/images/westernfront.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=westernfront) |
 | [![ShatterHog](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shatterhog.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shatterhog) | [![Shibuya Graffiti](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shibuya-graffiti.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shibuya-graffiti) | [![Slideburn](https://github.com/ogerly/vibe-arcade/raw/master/public/images/slideburn.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=slideburn) | [![Call of Roque](https://github.com/ogerly/vibe-arcade/raw/master/public/images/call-of-roque.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=call-of-roque) |
-| Level Minus Two | [![The Last Dumpling](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-last-dumpling.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-last-dumpling) | [![Gözlemeci Teyze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gozlemeci-teyze.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gozlemeci-teyze) | [![Snow Tit Huddle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/snow-tit-huddle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=snow-tit-huddle) |
-| [![Street by Street](https://github.com/ogerly/vibe-arcade/raw/master/public/images/street-by-street.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=street-by-street) | [![Cracow3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cracow-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cracow-3d) | [![HakoniwaCity](https://github.com/ogerly/vibe-arcade/raw/master/public/images/hakoniwa-city.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=hakoniwa-city) | [![SaraGP](https://github.com/ogerly/vibe-arcade/raw/master/public/images/saragp.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=saragp) |
 
-➡️ **[All 1280 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1288 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert
