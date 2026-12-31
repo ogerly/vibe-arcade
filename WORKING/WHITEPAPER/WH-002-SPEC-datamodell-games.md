@@ -558,6 +558,17 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 15 Covern 200). Details:
 > WP-2026-12-30-RES-INTAKE-27-batch-33-neuespiele-18.
 
+> Owner-Cover (2026-12-31, Bestand unverändert 1277): 12 vom Owner
+> gelieferte Screenshots übernommen — `serdika-metro`, `silent-warfare`,
+> `fpv-simulator`, `paris-sling`, `piksel-istanbul`, `hakoniwa-city`,
+> `little-acre-orbit`, `jeep-pass`, `silent-ward`, `kran-kirana`,
+> `schoeppingen` und `dust` (alle bisher ohne Cover). Zuordnung nach
+> Bildinhalt: `image7.png` (in der Owner-Liste fehlte) ist Little
+> Acre, `image8.png` ist der Bergpass im Schnee (Jeep Pass) und
+> `image9.png` zeigt THE SILENT WARD, nicht Jeep Pass. Deploy
+> 7ccde911, live geprüft (alle 12 Covern 200). Details:
+> WP-2026-12-31-RES-MAINT-owner-covers-12.
+
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
 

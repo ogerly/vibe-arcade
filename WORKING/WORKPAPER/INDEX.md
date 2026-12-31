@@ -8,6 +8,7 @@
 
 ## Geschlossen
 
+| closed/WP-2026-12-31-RES-MAINT-owner-covers-12.md | closed | RES | 2026-12-31 |
 | closed/WP-2026-12-30-RES-INTAKE-27-batch-33-neuespiele-18.md | closed | RES | 2026-12-30 |
 | closed/WP-2026-12-30-RES-INTAKE-26-batch-32-neuespiele-16.md | closed | RES | 2026-12-30 |
 | closed/WP-2026-12-30-RES-INTAKE-25-batch-31-neuespiele-15.md | closed | RES | 2026-12-30 |
