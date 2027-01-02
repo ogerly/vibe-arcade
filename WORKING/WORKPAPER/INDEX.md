@@ -8,6 +8,7 @@
 
 ## Geschlossen
 
+| closed/WP-2027-01-02-RES-INTAKE-35-batch-41-neuespiele-6.md | closed | RES | 2027-01-02 |
 | closed/WP-2027-01-02-RES-INTAKE-34-batch-40-neuespiele-18.md | closed | RES | 2027-01-02 |
 | closed/WP-2027-01-02-GOV-STATUS-zwischenstand-2027-01-02.md | closed | GOV | 2027-01-02 |
 | closed/WP-2027-01-02-RES-INTAKE-33-batch-39-neuespiele-15.md | closed | RES | 2027-01-02 |

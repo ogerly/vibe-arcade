@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 40)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 41)
 
-- **1354 Spiele**
+- **1360 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (898):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (899):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -135,10 +135,10 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Abraham Menéndez, KHusdal, legendsxi_tw, etienne_mineur,
   anstapnever, satoru_gaming, kinarunote34, Muzaffer Atasoy,
   Kyle Grieder, josegv_, Pablo Stanley, zokko-dev, tama1996,
-  jsmithadvisory, Chidi, Halil İbrahim Kalkan, KEIAI)
-- **Datenqualität:** 3/1354 ohne Genre, 538/1354 ohne Modell,
-  7/1354 ohne Beschreibung, 8/1354 mit Video, 143/1354 mit Code-Link,
-  19/1354 ohne Cover
+  jsmithadvisory, Chidi, Halil İbrahim Kalkan, KEIAI, gvrkiran)
+- **Datenqualität:** 3/1360 ohne Genre, 543/1360 ohne Modell,
+  7/1360 ohne Beschreibung, 8/1360 mit Video, 143/1360 mit Code-Link,
+  21/1360 ohne Cover
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -701,6 +701,22 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > Ladeschirme). Live geprüft (1354 Spiele, alle 23 Covern 200).
 > Details:
 > WP-2027-01-02-RES-INTAKE-34-batch-40-neuespiele-18.
+
+> Batch 41 (2027-01-02, 1354 → 1360): Rest der nach Batch 40
+> erneut angewachsenen `NEUESPIELE.txt` (42 Top-Einträge, 41
+> eindeutige Spiele; 32 bereits Batch 40, 3 bereits geprüft und
+> übersprungen). 6 übernommen: 除夜の跳弾 (Joya/kininarunote34,
+> Glocke, 108 Reflexionen), Rimal Nöbeti (Luftbild, Außenposten),
+> Minga City (München 1175/1570/1810/heute), The Last Class
+> (Claude Opus 5.6, Hubschrauber-Rettung vor Sonnenaufgang),
+> Tank Bund (gvrkiran, Zeitrennen Hyderabad) und Railgun Proving
+> Ground (5 Elektromagnet-Kanonen am Meer). Modelle nur bei
+> The Last Class belegt; Astra-Angabe zu Tank Bund ohne Version
+> nicht übernommen. 4/6 Covern (og:images, Bildinhalt geprüft;
+> ohne Cover: The Last Class, Tank Bund — keine og:image).
+> Deploy 94d529ec, live geprüft (1360 Spiele, alle 4 Covern 200).
+> Details:
+> WP-2027-01-02-RES-INTAKE-35-batch-41-neuespiele-6.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

@@ -17949,5 +17949,119 @@ window.GAMES = [
     "descriptionEn": "Explore Tokyo at night: walk Shibuya Crossing, ride the train to Komaba, race rivals on the expressway and chat with strangers. Free, no download.",
     "videos": [],
     "added": "2027-01-02"
+  },
+  {
+    "id": "joya",
+    "name": "除夜の跳弾",
+    "genre": [
+      "Arcade"
+    ],
+    "url": "https://kininarunote34.com/games/play/joya/",
+    "developer": {
+      "name": "kininarunote34",
+      "socials": [
+        "https://x.com/kininarunote34"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Ein Marshmallow steckt in der Silvester-Glocke: Die Schussrichtung festlegen, die Kugel prallt in der Glocke weiter, bis sie den Brustkorb trifft. 108 Reflexionen sind das Ziel, dann wartet der erste Sonnenaufgang. Kostenlos im Browser, Handy und Computer.",
+    "descriptionEn": "A marshmallow is trapped inside the New Year's bell: aim the shot, and the bullet keeps bouncing inside the bell until it hits the chest. 108 bounces are the goal, then the first sunrise awaits. Free in the browser, on mobile and computer.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "rimal-nobeti",
+    "name": "Rimal Nöbeti",
+    "genre": [
+      "Shooter"
+    ],
+    "url": "https://rimal-nobeti.netlify.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Luftbild-Spiel im Browser: einen Außenposten verteidigen und den vermissten Piloten finden. Steuerung mit Maus oder Touch, türkische Sprachoption. Kostenlos, erste Testversion.",
+    "descriptionEn": "Aerial camera game in the browser: defend the outpost and find the missing pilot. Mouse or touch controls, Turkish language option. Free, first test build.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "minga-city",
+    "name": "Minga City",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://minga.city/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "München zum Erleben: 1175, 1570, 1810 und heute — zu Fuß, auf dem Pferd oder als Taube durch dieselbe Stadt. Kostenlos im Browser.",
+    "descriptionEn": "Experience Munich: 1175, 1570, 1810 and today — on foot, on horseback or as a dove through the same city. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "the-last-class",
+    "name": "The Last Class",
+    "genre": [
+      "Adventure"
+    ],
+    "url": "https://the-last-class-ten.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "code": "",
+    "description": "Zwölf Mädchen, ein Lehrer und ein Hubschrauber: alle vor Sonnenaufgang herauszubringen. Kostenlos im Browser.",
+    "descriptionEn": "Twelve girls, one teacher and one helicopter: get everyone out before the sun is up. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "tankbund",
+    "name": "Tank Bund",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://kiran-research2.comminfo.rutgers.edu/tankbund/",
+    "developer": {
+      "name": "gvrkiran",
+      "socials": [
+        "https://x.com/gvrkiran"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Zeitrennen auf dem Tank Bund in Hyderabad: 1,46 km lange Strecke, Zielzeit 2:30, Punkte für jeden Kontakt. Mit Bike oder Scooter, Steuerung per Wischen oder Tastatur, Rangliste im Browser.",
+    "descriptionEn": "Time trial on Tank Bund in Hyderabad: a 1.46 km course, target time 2:30, penalty per contact. Ride a bike or scooter, steer by dragging or keyboard, leaderboard in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "railgun-proving-ground",
+    "name": "Railgun Proving Ground",
+    "genre": [
+      "Shooter"
+    ],
+    "url": "https://railgun-proving-ground.pages.dev/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "3D-Browser-Spiel an einem fiktiven Testgelände am Meer bei Sonnenuntergang: 5 Elektromagnet-Kanonen, lange drücken zum Aufladen, loslassen zum Schuss. Kostenlos, ohne Installation, Maus und Touch, japanische und englische Oberfläche.",
+    "descriptionEn": "A free 3D browser game at a fictional test range on the sea at sunset: 5 railguns, hold to charge and release to fire. No install, mouse and touch, Japanese and English interface.",
+    "videos": [],
+    "added": "2027-01-02"
   }
 ];

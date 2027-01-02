@@ -13,15 +13,14 @@ your browser. No download, no account, no paywall.**
 
 ## The collection
 
-**1354 games · 32 genres · 898 developers** (as of 2027-01-02).
+**1360 games · 32 genres · 899 developers** (as of 2027-01-02).
 The latest additions — every tile opens the game directly on the live page:
 
 <!-- grid:start -->
-| [![Ash in Shibuya](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ash-in-shibuya.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ash-in-shibuya) | [![毛刈り日和](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kegari-biyori.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kegari-biyori) | [![Noname Soccer](https://github.com/ogerly/vibe-arcade/raw/master/public/images/noname-soccer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=noname-soccer) | [![Final Circle — Last Human](https://github.com/ogerly/vibe-arcade/raw/master/public/images/final-circle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=final-circle) |
-| [![もう寝てる](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mou-neteru.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mou-neteru) | [![Pikes Peak Hill Climb](https://github.com/ogerly/vibe-arcade/raw/master/public/images/pikespeak-hill-climb.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=pikespeak-hill-climb) | [![Neighborhood Parking](https://github.com/ogerly/vibe-arcade/raw/master/public/images/parking-game.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=parking-game) | Zokko Cat 3D |
-| Palisades Tahoe Ski Simulation | [![Robotos](https://github.com/ogerly/vibe-arcade/raw/master/public/images/robotos.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=robotos) | [![El Trasgu de la Magdalena](https://github.com/ogerly/vibe-arcade/raw/master/public/images/trasgu.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=trasgu) | [![The Conductor](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-conductor.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-conductor) |
-
-➡️ **[All 1354 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+| [![Railgun Proving Ground](https://github.com/ogerly/vibe-arcade/raw/master/public/images/railgun-proving-ground.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=railgun-proving-ground) | Tank Bund | The Last Class | [![Minga City](https://github.com/ogerly/vibe-arcade/raw/master/public/images/minga-city.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=minga-city) |
+| [![Rimal Nöbeti](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rimal-nobeti.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rimal-nobeti) | [![除夜の跳弾](https://github.com/ogerly/vibe-arcade/raw/master/public/images/joya.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=joya) | [![Ash in Shibuya](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ash-in-shibuya.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ash-in-shibuya) | [![毛刈り日和](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kegari-biyori.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kegari-biyori) |
+| [![Noname Soccer](https://github.com/ogerly/vibe-arcade/raw/master/public/images/noname-soccer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=noname-soccer) | [![Final Circle — Last Human](https://github.com/ogerly/vibe-arcade/raw/master/public/images/final-circle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=final-circle) | [![もう寝てる](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mou-neteru.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mou-neteru) | [![Pikes Peak Hill Climb](https://github.com/ogerly/vibe-arcade/raw/master/public/images/pikespeak-hill-climb.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=pikespeak-hill-climb) |
+➡️ **[All 1360 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## How it works
