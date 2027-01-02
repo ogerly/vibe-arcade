@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1288 Spiele · 32 Genres · 858 Entwickler** (Stand 2026-12-31).
+**1295 Spiele · 32 Genres · 864 Entwickler** (Stand 2027-01-02).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Nepal, from the bottom up](https://github.com/ogerly/vibe-arcade/raw/master/public/images/visitnepal.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=visitnepal) | [![Worldkit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/worldkit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=worldkit) | [![HANDLOAD](https://github.com/ogerly/vibe-arcade/raw/master/public/images/handload.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=handload) | [![Roam3D · London](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roam3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roam3d) |
-| [![Shiokaze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shiokaze.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shiokaze) | [![Shooting Range](https://github.com/ogerly/vibe-arcade/raw/master/public/images/range-sim.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=range-sim) | [![Storm the Castle](https://github.com/ogerly/vibe-arcade/raw/master/public/images/storm-the-castle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=storm-the-castle) | [![Theater of Operations](https://github.com/ogerly/vibe-arcade/raw/master/public/images/westernfront.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=westernfront) |
-| [![ShatterHog](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shatterhog.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shatterhog) | [![Shibuya Graffiti](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shibuya-graffiti.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shibuya-graffiti) | [![Slideburn](https://github.com/ogerly/vibe-arcade/raw/master/public/images/slideburn.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=slideburn) | [![Call of Roque](https://github.com/ogerly/vibe-arcade/raw/master/public/images/call-of-roque.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=call-of-roque) |
+| [![Falcó & Foc](https://github.com/ogerly/vibe-arcade/raw/master/public/images/falco-foc.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=falco-foc) | [![Kaiju Chaos](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaijuchaos.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaijuchaos) | [![Bordeaux en 3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/bordeaux-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=bordeaux-3d) | [![RAVE34](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rave34.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rave34) |
+| Loupe | [![Atlas of Polish Castles](https://github.com/ogerly/vibe-arcade/raw/master/public/images/atlaszamkow.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=atlaszamkow) | [![Augsburg interaktiv](https://github.com/ogerly/vibe-arcade/raw/master/public/images/augsburg-interaktiv.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=augsburg-interaktiv) | [![Nepal, from the bottom up](https://github.com/ogerly/vibe-arcade/raw/master/public/images/visitnepal.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=visitnepal) |
+| [![Worldkit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/worldkit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=worldkit) | [![HANDLOAD](https://github.com/ogerly/vibe-arcade/raw/master/public/images/handload.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=handload) | [![Roam3D · London](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roam3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roam3d) | [![Shiokaze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shiokaze.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shiokaze) |
 
-➡️ **[All 1288 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1295 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert

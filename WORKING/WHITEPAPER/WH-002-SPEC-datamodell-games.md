@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2026-12-31, nach Batch 34)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 36)
 
-- **1288 Spiele**
+- **1295 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (858):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (864):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -127,10 +127,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   zeldariomon, Gabriele Cirulli, plbrault, BKcore, Max Bittker,
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
-  kiyeonjeon)
-- **Datenqualität:** 2/1288 ohne Genre (Lightwire und Riftward, unbekannt),
-  489/1288 ohne Modell, 7/1288 ohne Beschreibung, 8/1288 mit Video,
-  134/1288 mit Code-Link
+  kiyeonjeon, Christian Strohmayr, benswk, kamenev.72, Laura Decroix,
+  xikhar, rrafols)
+- **Datenqualität:** 2/1295 ohne Genre (Lightwire und Riftward, unbekannt),
+  494/1295 ohne Modell, 7/1295 ohne Beschreibung, 8/1295 mit Video,
+  136/1295 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -596,6 +597,21 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 8/8 Covern (5 og:images + 3 Screenshots, Bildinhalt geprüft). Deploy
 > d4dd13c2, live geprüft (1288, alle 8 Covern 200). Details:
 > WP-2026-12-31-RES-INTAKE-29-batch-35-neuespiele-20.
+>
+> Batch 36 (2027-01-02, 1288 → 1295): Abgleich der neuen `NEUESPIELE.txt`
+> ab Zeile 65 (7 neue Kandidaten, erste 11 = Batch 35). 7 übernommen:
+> Augsburg interaktiv (Christian Strohmayr, Claude-Agenten, UNESCO-Welterbe
+> in 3D), Atlas of Polish Castles (Entwickler/Modell unbekannt),
+> Loupe (benswk, Claude Opus 5.6, itch.io), RAVE34 (kamenev.72,
+> Winter-Drift; Listen-URL kobahub.dev/drive war nur eine Showcase-Seite
+> zur eigentlichen Spiel-URL rave34.com), Bordeaux en 3D
+> (Laura Decroix, 215 Orte), Kaiju Chaos (xikhar, WebGPU-Zerstörung,
+> Code-Link) und Falcó & Foc (rrafols, Luftkampf über Katalonien,
+> Open Source, Code-Link). Keine Übersprungen. 6/7 Covern (2 Owner-
+> Screenshots + 4 og:images, Bildinhalt geprüft; ohne Cover Loupe,
+> itch.io Cloudflare). Deploy 98bd6911, live geprüft (1295, alle 6
+> Covern 200). Details:
+> WP-2027-01-02-RES-INTAKE-30-batch-36-neuespiele-7.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

@@ -16756,5 +16756,117 @@ window.GAMES = [
     descriptionEn: "Nepal as a free-roam browser game, bottom up: from Janakpur on the plains to Everest at 8,848.86 m, visiting the places in order of height and walking around them.",
     videos: [],
     added: "2026-12-31"
+  },
+  {
+    id: "augsburg-interaktiv",
+    name: "Augsburg interaktiv",
+    genre: ["Exploration", "Simulation"],
+    url: "https://augsburg-interaktiv.de/",
+    developer: {
+      name: "Christian Strohmayr",
+      socials: ["https://bewegt.ai"]
+    },
+    models: ["Claude"],
+    code: "",
+    description: "3D-App zu Augsburg und seinem UNESCO-Welterbe: dem Wasser durch Kanäle, Brunnen und Wasserräder folgen, durch den Eiskanal paddeln und 22 Welterbe-Orte erkunden. Programmiert von KI-Agenten, Ideen und Entscheidungen von Christian Strohmayr (BEWEGT.content).",
+    descriptionEn: "3D app for Augsburg and its UNESCO heritage: follow the water through canals, fountains and waterwheels, paddle through the ice channel and explore 22 heritage sites. Built by AI agents, ideas and decisions by Christian Strohmayr (BEWEGT.content).",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "atlaszamkow",
+    name: "Atlas of Polish Castles",
+    genre: ["Exploration", "Simulation"],
+    url: "https://atlaszamkow.pl/en/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Interaktiver 3D-Atlas polnischer Burgen: Burgen von oben sehen, um die Mauern laufen, in die Höfe schauen und dem Guide zuhören. Direkt im Browser, in mehreren Sprachen.",
+    descriptionEn: "Interactive 3D atlas of Polish castles: see castles from above, walk round the walls, peek into the courtyards and listen to your guide. Right in your browser, in several languages.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "loupe",
+    name: "Loupe",
+    genre: ["Adventure"],
+    url: "https://benswk.itch.io/loupe",
+    developer: {
+      name: "benswk",
+      socials: []
+    },
+    models: ["Claude Opus 5.6"],
+    code: "",
+    description: "Du bist ein Riese, der nach Menschen Ausschau hält. Mit three.js und Claude Opus 5.6 gebaut, als Browser-Spiel auf itch.io veröffentlicht.",
+    descriptionEn: "You are a giant looking for people. Built with three.js and Claude Opus 5.6, published as a browser game on itch.io.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "rave34",
+    name: "RAVE34",
+    genre: ["Racing", "Simulation"],
+    url: "https://rave34.com/",
+    developer: {
+      name: "kamenev.72",
+      socials: ["https://www.instagram.com/kamenev.72/", "https://github.com/kamenev72"]
+    },
+    models: [],
+    code: "",
+    description: "Winter-Drift in einem BMW: Nacht, Schneesturm und eine leere Waldstraße. Fünf Autos von der E30 bis zur E92, Schaltgetriebe und Lenkrad werden unterstützt. Kostenlos im Browser, auch auf dem Handy.",
+    descriptionEn: "Winter drifting in a BMW: night, blizzard and an empty forest road. Five cars from the E30 to the E92, stick shift and racing wheels supported. Free in the browser, on phone too.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "bordeaux-3d",
+    name: "Bordeaux en 3D",
+    genre: ["Exploration", "Simulation"],
+    url: "https://bordeaux-3d.pages.dev/",
+    developer: {
+      name: "Laura Decroix",
+      socials: ["https://x.com/laura_decroix"]
+    },
+    models: [],
+    code: "",
+    description: "Bordeaux in 3D nachgebaut: zu Fuß, mit dem Fahrrad, mit der Straßenbahn oder mit dem Boot durch die Stadt, 215 Orte zum Entdecken und Geschichten zu den Sehenswürdigkeiten. Eine Creation von Laura Decroix.",
+    descriptionEn: "Bordeaux rebuilt in 3D: on foot, by bike, by tram or by boat, 215 places to discover and stories about the sights. A creation by Laura Decroix.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "kaijuchaos",
+    name: "Kaiju Chaos",
+    genre: ["Action", "Sandbox"],
+    url: "https://kaijuchaos.xikhar.com/",
+    developer: {
+      name: "xikhar",
+      socials: ["https://github.com/xikhar"]
+    },
+    models: [],
+    code: "https://github.com/xikhar/kaijuchaos",
+    description: "Stadtzerstörungs-Spiel mit WebGPU und eigener 3D-Physik-Engine: als eines von drei Riesenmonstern eine Küstenstadt dem Erdboden gleichmachen, Gebäude mit Strahl, Lava oder Gravitationsbrunnen einreißen. Sandbox-Modus und Stadtverteidigung, Tastatur, Maus, Controller und Touch.",
+    descriptionEn: "City destruction game with WebGPU and a custom 3D physics engine: as one of three giant monsters flatten a coastal city, toppling buildings with a beam, lava or a gravity well. Sandbox mode and city defense, keyboard, mouse, controller and touch.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "falco-foc",
+    name: "Falcó & Foc",
+    genre: ["Action", "Flight"],
+    url: "https://falcoifoc.cat/combat/",
+    developer: {
+      name: "rrafols",
+      socials: ["https://github.com/rrafols"]
+    },
+    models: [],
+    code: "https://github.com/rrafols/falcoifoc",
+    description: "Luftkampf über der echten Landschaft Kataloniens: Missionen, Kampagne und Endlos-Wellen mit bis zu 150 Flugzeugen, 20 Flugzeugen von 1936er-Doppeldeckern bis zu den ersten Jets, Arcade oder realistisch. Open Source unter Apache 2.0, dazu ein Flugsimulator zum Erkunden.",
+    descriptionEn: "Air combat over the real landscape of Catalonia: missions, a campaign and endless waves with up to 150 aircraft, 20 aircraft from 1936 biplanes to early jets, arcade or realistic. Open source under Apache 2.0, plus a flight sim for exploring.",
+    videos: [],
+    added: "2027-01-02"
   }
 ];
