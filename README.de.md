@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1316 Spiele · 32 Genres · 875 Entwickler** (Stand 2027-01-02).
+**1327 Spiele · 32 Genres · 877 Entwickler** (Stand 2027-01-02).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Toshi Verse](https://github.com/ogerly/vibe-arcade/raw/master/public/images/toshi.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=toshi) | [![Back Nine Country Club](https://github.com/ogerly/vibe-arcade/raw/master/public/images/backnine.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=backnine) | [![Gruby na bramkę](https://github.com/ogerly/vibe-arcade/raw/master/public/images/grubynabramke.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=grubynabramke) | [![Yozakura](https://github.com/ogerly/vibe-arcade/raw/master/public/images/yozakura.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=yozakura) |
-| [![Omenfire](https://github.com/ogerly/vibe-arcade/raw/master/public/images/omenfire.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=omenfire) | [![fly.eus](https://github.com/ogerly/vibe-arcade/raw/master/public/images/fly-eus.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=fly-eus) | [![San Francisco, stacked](https://github.com/ogerly/vibe-arcade/raw/master/public/images/sanfrancisco-dsaltaren.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=sanfrancisco-dsaltaren) | [![Open World](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mindblown-open-world.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mindblown-open-world) |
-| Straits Rush | [![Saigon by Scooter](https://github.com/ogerly/vibe-arcade/raw/master/public/images/saigon-by-scooter.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=saigon-by-scooter) | [![Quake III Arena Remastered](https://github.com/ogerly/vibe-arcade/raw/master/public/images/quake3-arena.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=quake3-arena) | [![The Manhattan Project](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-manhattan-project.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-manhattan-project) |
+| [![THRUST Los Angeles](https://github.com/ogerly/vibe-arcade/raw/master/public/images/thrust-la.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=thrust-la) | Extreme Paintball | Toy Car | [![Cinderwake](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cinderwake-arpg.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cinderwake-arpg) |
+| Skyward | [![清明上河图 · 入画](https://github.com/ogerly/vibe-arcade/raw/master/public/images/qingming-hongqiao.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=qingming-hongqiao) | [![KAAN](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaan.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaan) | Qingming Scroll |
+| [![Nara in miniature](https://github.com/ogerly/vibe-arcade/raw/master/public/images/nara-mini-world.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=nara-mini-world) | [![Artillery](https://github.com/ogerly/vibe-arcade/raw/master/public/images/artillery.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=artillery) | [![Downrush](https://github.com/ogerly/vibe-arcade/raw/master/public/images/downrush.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=downrush) | [![Toshi Verse](https://github.com/ogerly/vibe-arcade/raw/master/public/images/toshi.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=toshi) |
 
-➡️ **[All 1316 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1327 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert

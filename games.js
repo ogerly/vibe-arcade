@@ -17204,5 +17204,225 @@ window.GAMES = [
     descriptionEn: "A walkable metaverse of 18 real cities in Japan, reconstructed from PLATEAU 3D city models: Hiroshima, Miyajima, Kure, Okayama, Takamatsu, Matsuyama, Fukuoka and more, in the browser without installing anything.",
     videos: [],
     added: "2027-01-02"
+  },
+  {
+    "id": "downrush",
+    "name": "Downrush",
+    "genre": [
+      "Sport",
+      "Racing"
+    ],
+    "url": "https://downrush.net/",
+    "developer": {
+      "name": "downrushgame",
+      "socials": [
+        "https://x.com/downrushgame"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Täglich ein neuer Skiberg für alle: den schnellsten Weg hinunter finden, gegen den eigenen Geist fahren und sehen, wo der Platz in der Tages-Rangliste landet.",
+    "descriptionEn": "A new ski mountain every day for everyone: find the fastest way down, race your own ghost and see where you rank on the day's leaderboard.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "artillery",
+    "name": "Artillery",
+    "genre": [
+      "Shooter",
+      "Multiplayer"
+    ],
+    "url": "https://play.skippyfx.com/artillery/",
+    "developer": {
+      "name": "SkippyFX",
+      "socials": []
+    },
+    "models": [
+      "Claude"
+    ],
+    "code": "",
+    "description": "Zweites Weltkrieg als Artillerie-Duell im Stil von Angry Birds: die feindliche Basis zerstören, bevor die eigene fällt. Online mit Freunden oder allein, ohne Download.",
+    "descriptionEn": "World War II as an artillery duel in the spirit of Angry Birds: destroy the enemy base before yours falls. Online with friends or solo, no download.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "nara-mini-world",
+    "name": "Nara in miniature",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://themini.world/cidades/?city=nara",
+    "developer": {
+      "name": "marceloeduardo",
+      "socials": [
+        "https://x.com/marceloeduardo"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Nara Quadrat für Quadrat mit einer eigenen LoRA gemalt: 922 Kacheln à 1024 Pixel, rund eine Gigapixel. Durch die Stadt fliegen, 20 Orte wie den Yakushiji-Tempel oder den Kasuga-Taisha ansteuern und Erinnerungen hinterlassen.",
+    "descriptionEn": "Nara painted square by square with a custom LoRA: 922 tiles of 1024 pixels, about one gigapixel. Fly around the city, jump to 20 places like Yakushiji Temple or Kasuga-taisha and leave a memory.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "qingming-scroll",
+    "name": "Qingming Scroll",
+    "genre": [
+      "Adventure"
+    ],
+    "url": "https://cplab.itch.io/qingming-scroll",
+    "developer": {
+      "name": "CP_AILab",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Die Handschrift Qingming Shanghe Tu begehbar: durch die Gassen der Stadt schlendern, die Figuren sind aus dem Original ausgeschnitten. Wer zu oft zuschlägt, weckt die Ordnungshüter.",
+    "descriptionEn": "Walk into the Song-dynasty handscroll Qingming Shanghe Tu: stroll the streets of Kaifeng, the figures cut from the original. Punch too often and the constables come for you.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "kaan",
+    "name": "KAAN",
+    "genre": [
+      "Flight",
+      "Shooter"
+    ],
+    "url": "https://kaan-jet.cloud.run/",
+    "developer": {
+      "name": "Lonely Wolf",
+      "socials": [
+        "https://x.com/AtillaW11110"
+      ]
+    },
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "code": "",
+    "description": "Kampfflugzeug KAAN oder F-16C steuern, Ziele anvisieren und Raketen abschießen, die sich selbst suchen. Feuer, Trümmer und schwarzer Rauch, drei Missionen und eine gemeinsame Bestenliste, am Tag, zur Goldenen Stunde oder in der Dämmerung.",
+    "descriptionEn": "Fly the KAAN fighter jet or the F-16C, get the lock and fire missiles that hunt on their own. Fire, debris and black smoke, three missions and a live leaderboard, by day, at golden hour or at dusk.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "qingming-hongqiao",
+    "name": "清明上河图 · 入画",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://qingming.hashneuron.space/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [
+      "Grok"
+    ],
+    "code": "",
+    "description": "Erste-Person-3D durch die Handschrift Qingming Shanghe Tu: durch Kaifeng wandern, über die Regenbogenbrücke gehen und an der Hongqiao fotografieren, als stünde man im modernen Ausstellungssaal vor dem Bild.",
+    "descriptionEn": "First-person 3D through the handscroll Qingming Shanghe Tu: walk Kaifeng, cross the Rainbow Bridge and photograph at the Hongqiao, as if standing in a modern exhibition hall before the painting.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "skyward",
+    "name": "Skyward",
+    "genre": [
+      "Flight",
+      "Simulation"
+    ],
+    "url": "https://flyskyward.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Flugsimulation mit einem Airbus A320neo im Browser: Start, Flug und Landung selbst steuern, das Simulationstempo bei Wartezeiten und in der Reiseflughöhe anpassen.",
+    "descriptionEn": "Flight simulation with an Airbus A320neo in the browser: take off, fly and land yourself, adjust simulation speed while waiting or in cruise.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "cinderwake-arpg",
+    "name": "Cinderwake",
+    "genre": [
+      "RPG",
+      "Action"
+    ],
+    "url": "https://sanctuary-fan-arpg.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Dark-Fantasy-Action-RPG im Browser: durch die eisige Region Zersplitterte Gipfel, Dungeons hinab und gegen die Tochter des Hasses kämpfen. Solo oder mit bis zu drei Freunden, fünf Klassen.",
+    "descriptionEn": "Dark-fantasy action RPG in the browser: cross the frozen Fractured Peaks, descend into dungeons and face the daughter of hate. Solo or with up to three friends, five classes.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "toy-car",
+    "name": "Toy Car",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://tests.jazii.dev/tests/grok-5-toy-car/",
+    "developer": {
+      "name": "jazii",
+      "socials": []
+    },
+    "models": [
+      "Grok"
+    ],
+    "code": "",
+    "description": "Erste-Person-Fahrt mit einem Spielzeugauto durch ein echtes Familienhaus, als Browser-Spiel gebaut. Nach etwa zwei Stunden Arbeit an dem Grok-5-Test kam das Ergebnis zurück.",
+    "descriptionEn": "A first-person toy car ride through a real family home, built as a browser game. After about two hours of work on the Grok 5 test, the result came back.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "extreme-paintball",
+    "name": "Extreme Paintball",
+    "genre": [
+      "Multiplayer",
+      "Shooter"
+    ],
+    "url": "https://playextremepaintball.com/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Paintball-Multiplayer im Browser: 1 gegen 1 oder 5 gegen 5 auf drei Karten, in privaten Lobbys mit Freunden oder über die Online-Matchmaking-Funktion.",
+    "descriptionEn": "Paintball multiplayer in the browser: 1v1 or 5v5 across three maps, in private lobbies with friends or through online matchmaking.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "thrust-la",
+    "name": "THRUST Los Angeles",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://thrust-la.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [
+      "Grok"
+    ],
+    "code": "",
+    "description": "Stuntfahrt durch Los Angeles: einen Cybertruck über die Autobahn boostern, in den LA River stürzen und durch den Berufsverkehr rollen. Fiktive Stuntfahrt, im Browser.",
+    "descriptionEn": "Stunt driving through Los Angeles: boost a Cybertruck over the freeway, dive into the LA River and roll through rush hour. A fictional stunt drive, in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
   }
 ];

@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 38)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 39)
 
-- **1316 Spiele**
+- **1327 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (875):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (877):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -130,10 +130,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   kiyeonjeon, Christian Strohmayr, benswk, kamenev.72, Laura Decroix,
   xikhar, rrafols, skirano, ainthropos, palamudin, M00000000net,
   technodromeltd, Sebastiaan Willemsen, LeTyson131994, agrimsingh,
-  dsaltaren, Jack Natan, dwaynexcrawford)
-- **Datenqualität:** 2/1316 ohne Genre (Lightwire und Riftward, unbekannt),
-  510/1316 ohne Modell, 7/1316 ohne Beschreibung, 8/1316 mit Video,
-  140/1316 mit Code-Link
+  dsaltaren, Jack Natan, dwaynexcrawford, downrushgame, SkippyFX,
+  CP_AILab, Lonely Wolf, jazii)
+- **Datenqualität:** 2/1327 ohne Genre (Lightwire und Riftward, unbekannt),
+  516/1327 ohne Modell, 7/1327 ohne Beschreibung, 8/1327 mit Video,
+  140/1327 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -646,6 +647,27 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > ohne Cover Straits Rush, Headless nur Schwarzbild). Deploy
 > 9b899332, live geprüft (1316, alle 11 Covern 200). Details:
 > WP-2027-01-02-RES-INTAKE-32-batch-38-neuespiele-13.
+>
+> Batch 39 (2027-01-02, 1316 → 1327): Abgleich der neuen `NEUESPIELE.txt`
+> (18 Erwähnungen). 11 übernommen: Downrush (downrushgame, täglich ein
+> neuer Berg), Artillery/SkippyFX (Claude, Angry-Birds-artiges WW2-Duell),
+> Nara in miniature (marceloeduardo, 922 LoRA-Kacheln), Qingming Scroll
+> (CP_AILab, itch-Cloudflare, nur Listenbeschreibung), KAAN (Lonely Wolf,
+> Claude Opus 5.6), 清明上河图 · 入画 (Grok, Hongqiao-Cover), Skyward
+> (A320neo, Entwickler unbekannt), Cinderwake ARPG (ID `cinderwake-arpg`,
+> Namens-Kollision mit dem Wyrm-Rennen `cinderwake`), Toy Car (jazii,
+> Grok), Extreme Paintball und THRUST Los Angeles (Grok). Übersprungen
+> (vorhanden): Spider-Man – City Swing, Yuanmingyuan, Loupe, Aradaw,
+> Powder, Jet Stream 3000 und Capitol City Game — letzteres ist dasselbe
+> Spiel wie `city-limit` (city-limit.vercel.app). 7/11 Covern für die
+> Neuen (7 og:images, Bildinhalt geprüft) + Cover für `city-limit`
+> (card.jpg) + 5 Owner-Bilder für Bestand: `spider-man-istanbul`,
+> `yuanmingyuan-walk`, `high-pass` (neu), `aradaw` und `alpine-viper`
+> (jeweils Ersatz der `.jpg`-Cover). Ohne Cover: Qingming Scroll
+> (itch-Cloudflare), Skyward, Toy Car, Extreme Paintball (nur
+> 128-px-Badge). Deploy e967348d, live geprüft (1327, alle 13
+> Covern 200). Details:
+> WP-2027-01-02-RES-INTAKE-33-batch-39-neuespiele-15.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
