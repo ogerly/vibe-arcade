@@ -17424,5 +17424,530 @@ window.GAMES = [
     "descriptionEn": "Stunt driving through Los Angeles: boost a Cybertruck over the freeway, dive into the LA River and roll through rush hour. A fictional stunt drive, in the browser.",
     "videos": [],
     "added": "2027-01-02"
+  },
+  {
+    "id": "miyubishigi",
+    "name": "ミユビシギ",
+    "genre": [
+      "Action"
+    ],
+    "url": "https://niiya-photo.itch.io/miyubishigi",
+    "developer": {
+      "name": "niiya_photo",
+      "socials": [
+        "https://niiya-photo.itch.io"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Kleiner Vogel am Wasserufer: Wenn die Welle abzieht, nach Futter laufen und picken, wenn sie kommt, fliehen. Drei Wellen kosten das Spiel. Kostenlos auf itch.io, nur am PC.",
+    "descriptionEn": "A small shorebird game: when the wave recedes, run and peck at food; when it returns, flee. Three waves end the game. Free on itch.io, PC only.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "sommarvik",
+    "name": "Sommarvik",
+    "genre": [
+      "Simulation"
+    ],
+    "url": "https://sommarvikgame.com/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Freizeitpark an der Ostsee im Jahr 1992 betreiben: Achterbahnen bauen, Cafés eröffnen, Gäste glücklich halten und die Parkzeit einhalten. Kostenlos im Browser.",
+    "descriptionEn": "Run a seaside amusement park in 1992: build roller coasters, open cafés, keep guests happy and close the park on time. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "blood-bondi",
+    "name": "Bondi",
+    "genre": [
+      "Simulation"
+    ],
+    "url": "https://blood-bondi.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Busfahrer in Buenos Aires: einen Linienbus durch die Stadt fahren und schauen, wie viele Schimpfwörter man sich einhandeln muss. Kostenlos im Browser.",
+    "descriptionEn": "Drive a bus around Buenos Aires and see how many insults you collect. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "seven-yachts",
+    "name": "Seven Yachts",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://seven-yachts.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "code": "",
+    "description": "Sieben echte Yachten in 3D auseinandernehmen: Modell wählen und jede Yacht bis auf die Kolben zerlegen. Interaktiv im Browser, ohne Installation.",
+    "descriptionEn": "Take seven real yachts apart in 3D: pick one and pull it down to the pistons. Interactive in the browser, no install.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "terminus-world",
+    "name": "Terminus",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://terminus-world.ai/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Interaktive 3D-Welt: durch die Stadt laufen, Aufzüge und Züge nutzen, in der Ramen-Bar essen und die Stadt bei Tag und Nacht erkunden. Mit WASD und Maus im Browser.",
+    "descriptionEn": "An interactive 3D world: walk the city, use lifts and trains, eat ramen and explore the town by day and night. WASD and mouse in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "second-landing",
+    "name": "The Second Landing",
+    "genre": [
+      "Strategy"
+    ],
+    "url": "https://thesecondlanding.com/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Echtzeit-Strategiespiel im Browser: eine Basis aufbauen, eine Armee aufstellen und den Planeten gegen die Charter halten. Kostenlos, ohne Installation.",
+    "descriptionEn": "A real-time strategy game in the browser: build a base, raise an army and hold the planet against the Charter. Free, nothing to install.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "endless-road",
+    "name": "Endless Road",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://endless.nekdenis.dev/",
+    "developer": {
+      "name": "NekDenis",
+      "socials": [
+        "https://x.com/NekDenis"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Fahrt durch die Südalpen in einem Targa im Stil eines 1969er 912: selbst fahren oder der Scenic Cruise folgen, von einem Gletschertal bis ans Meer. Kostenlos im Browser.",
+    "descriptionEn": "Drive through the Southern Alps in a 1969 912-style Targa: take the wheel or let Scenic Cruise follow the road from a glacial valley to the sea. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "gijon",
+    "name": "Gijón al vuelo",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://abrahammenendez.com/lab/gijon",
+    "developer": {
+      "name": "Abraham Menéndez",
+      "socials": [
+        "https://github.com/abrahammenendez"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Gijón als lebendige 3D-Karte: jedes Gebäude mit echter Höhe und Baujahr, dazu Wetter, Tide, Busse, Schiffe und Verkehr in Echtzeit. Kostenlos im Browser.",
+    "descriptionEn": "Gijón as a living 3D map: every building with its real height and completion year, plus live weather, tides, buses, ships and traffic. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "stadion360",
+    "name": "Stadion360",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://stadion360.no/",
+    "developer": {
+      "name": "KHusdal",
+      "socials": [
+        "https://x.com/KHusdal"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Fußballstadionen in Norwegen und Dänemark in 3D überfliegen und die Spielfläche aus der eigenen Tribünenperspektive ansehen. Kostenlos im Browser.",
+    "descriptionEn": "Fly over football stadiums in Norway and Denmark in 3D and see the pitch from your own seat in the stands. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "legends-xi",
+    "name": "Legends XI",
+    "genre": [
+      "Sport"
+    ],
+    "url": "https://legendsxi.football/",
+    "developer": {
+      "name": "legendsxi_tw",
+      "socials": [
+        "https://x.com/legendsxi_tw"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Elf gegen Elf Fußball im Browser: gegen den Computer spielen, mit einer Freundin oder einem Freund antreten und die schönsten Tore teilen. Kostenlos.",
+    "descriptionEn": "11-a-side football in the browser: play the computer, challenge a friend and share your best goals. Free.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "snow-studio",
+    "name": "Snow Studio",
+    "genre": [
+      "Sport"
+    ],
+    "url": "https://etienne.design/tools/snowboard/",
+    "developer": {
+      "name": "etienne_mineur",
+      "socials": [
+        "https://x.com/etienne_mineur"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Snowboard-Abfahrt an echten Orten: Manga-Figur erstellen, die Linie wählen und die Abfahrt aus acht Blickwinkeln als Replay ansehen. Kostenlos im Browser.",
+    "descriptionEn": "Snowboard down real places: create a manga character, pick your line and replay the run from eight angles. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "low-orbit",
+    "name": "Low Orbit",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://anstap-orbit.pages.dev/",
+    "developer": {
+      "name": "anstapnever",
+      "socials": [
+        "https://x.com/anstapnever"
+      ]
+    },
+    "models": [
+      "Claude Opus 5.6"
+    ],
+    "code": "",
+    "description": "Rennen auf einer Glasstraße 420 Kilometer über der Erde, ohne Spiel-Engine, nur mit Code. Inklusive der 12 Prompts und 9 kostenlosen Werkzeuge zum Nachbauen.",
+    "descriptionEn": "A race on a glass road 420 km above Earth, built with code and no game engine. Includes the 12 prompts and 9 free tools to build your own.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "ponpon-neko",
+    "name": "ぽんぽんねこ",
+    "genre": [
+      "Rhythm"
+    ],
+    "url": "https://ponpon-neko.satorugaming.workers.dev/",
+    "developer": {
+      "name": "satoru_gaming",
+      "socials": [
+        "https://x.com/satoru_gaming"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Rhythmusspiel mit einer Katze: zum Takt auf den Rücken tippen und halten, nur mit Tippen und Langdruck. Kostenlos im Browser, auch auf dem Handy spielbar.",
+    "descriptionEn": "A rhythm game with a cat: tap and hold on its back in time to the beat. Free in the browser, playable on mobile too.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "bus-race-off-road",
+    "name": "Bus Race Off-Road",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://kininarunote34.com/games/play/busoffroad/",
+    "developer": {
+      "name": "kininarunote34",
+      "socials": [
+        "https://x.com/kininarunote34"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "3D-Rennen mit Linienbussen auf fünf gefährlichen Strecken, von Regenbergen bis zum Dschungel: an Abgründen vorbeifahren und den Bus davor überholen. Kostenlos, ohne Installation.",
+    "descriptionEn": "A 3D bus race on five dangerous routes, from rainy mountains to the jungle: hug the cliffs and overtake the bus ahead. Free, no install.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "son-yeniceri",
+    "name": "Son Yeniçeri",
+    "genre": [
+      "Action"
+    ],
+    "url": "https://sonyeniceri.com/",
+    "developer": {
+      "name": "Muzaffer Atasoy",
+      "socials": [
+        "https://www.linkedin.com/in/atsymuzaffer/"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Istanbul steht unter Belagerung: In neun Abschnitten verteidigt ein Janitschar allein das letzte Tor des Palastes. Actionspiel im Browser, kostenlos, nur am Computer mit Tastatur und Maus.",
+    "descriptionEn": "Istanbul is under siege: across nine chapters a lone janissary defends the palace's last gate. An action game in the browser, free, computer with keyboard and mouse only.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "the-conductor",
+    "name": "The Conductor",
+    "genre": [
+      "Exploration"
+    ],
+    "url": "https://disneyland.kyleg.net/",
+    "developer": {
+      "name": "Kyle Grieder",
+      "socials": [
+        "https://x.com/kylegrieder_"
+      ]
+    },
+    "models": [
+      "Claude"
+    ],
+    "code": "https://github.com/kylegrieder/the-conductor",
+    "description": "Lebendige 3D-Karte des Disneyland Resort in Anaheim mit echten Wartezeiten als Lichtsäulen, Tageszeit-Reise bis 1955 und Parkmassen nach dem Tagesverlauf. Kostenlos im Browser.",
+    "descriptionEn": "A living 3D map of the Disneyland Resort in Anaheim with live ride waits as columns of light, a time machine back to 1955 and crowd patterns by time of day. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "trasgu",
+    "name": "El Trasgu de la Magdalena",
+    "genre": [
+      "Platformer"
+    ],
+    "url": "https://trasgu.toponorte.com/",
+    "developer": {
+      "name": "josegv_",
+      "socials": [
+        "https://x.com/josegv_"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Plattformer auf Asturisch: Springen, Erkunden und gegen Kreaturen kämpfen in den Bergen, Minen und Städten Asturiens. Kostenlos im Browser, ohne Konto und Installation.",
+    "descriptionEn": "A platformer in Asturian: jump, explore and fight creatures in the mountains, mines and towns of Asturias. Free in the browser, no account or install.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "robotos",
+    "name": "Robotos",
+    "genre": [
+      "Exploration",
+      "Sandbox"
+    ],
+    "url": "https://robotos.art/",
+    "developer": {
+      "name": "Pablo Stanley",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Kleine Blechroboter mit großen Persönlichkeiten: in 3D bauen, durch sechs Welten fliegen und Avatare in der Werkstatt gestalten. Kostenlos im Browser.",
+    "descriptionEn": "Small tin robots with big personalities: build them in 3D, fly through six worlds and make avatars in the workshop. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "palisades-tahoe",
+    "name": "Palisades Tahoe Ski Simulation",
+    "genre": [
+      "Simulation"
+    ],
+    "url": "https://palisades.slippytoad.com/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Faithful Ski-Simulation des Palisades Tahoe: Pisten wie KT-22, Red Dog, Headwall und Siberia abfahren, von der Bergstation bis ins Tal, auf jeder Linie. Unoffiziell, kostenlos im Browser.",
+    "descriptionEn": "A faithful simulation of Palisades Tahoe: ski runs like KT-22, Red Dog, Headwall and Siberia from the lift to the village, on any line you like. Unofficial, free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "zokko-cat-3d",
+    "name": "Zokko Cat 3D",
+    "genre": [
+      "Cozy"
+    ],
+    "url": "https://zokko-dev.github.io/zokko-cat-3d/",
+    "developer": {
+      "name": "zokko-dev",
+      "socials": [
+        "https://github.com/zokko-dev"
+      ]
+    },
+    "models": [],
+    "code": "https://github.com/zokko-dev/zokko-cat-3d",
+    "description": "Mit einer japanischen Hauskatze im Browser spielen, zwischen realistischem, gemaltem und leichtem Stil wechseln. Inklusive Modell und Animationen für eigene Projekte.",
+    "descriptionEn": "Play with a Japanese house cat in the browser, switching between realistic, painted and lightweight styles. Includes the model and its animations for your own projects.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "parking-game",
+    "name": "Neighborhood Parking",
+    "genre": [
+      "Simulation"
+    ],
+    "url": "https://tama1996.github.io/parking-game/",
+    "developer": {
+      "name": "tama1996",
+      "socials": [
+        "https://github.com/tama1996"
+      ]
+    },
+    "models": [],
+    "code": "",
+    "description": "Enge japanische Parkplätze: Rückwärts in enge Stellplätze einparken, mit drei bis sechs Fahrzeugmodellen und verschiedenen Jahreszeiten. Kostenlos im Browser.",
+    "descriptionEn": "Tight Japanese parking lots: reverse into narrow spaces with three to six vehicle models and different seasons. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "pikespeak-hill-climb",
+    "name": "Pikes Peak Hill Climb",
+    "genre": [
+      "Racing"
+    ],
+    "url": "https://pikespeak.smithfamai.com/",
+    "developer": {
+      "name": "jsmithadvisory",
+      "socials": [
+        "https://x.com/jsmithadvisory"
+      ]
+    },
+    "models": [
+      "Grok"
+    ],
+    "code": "",
+    "description": "Alle 156 Kurven des Pikes Peak Hill Climb im Browser fahren und bis auf den 14.115-Fuß-Gipfel gelangen. Trailer ansehen oder direkt losfahren. Nur für Computer und Laptop optimiert.",
+    "descriptionEn": "Race all 156 turns of the Pikes Peak Hill Climb in the browser and reach the 14,115-foot summit. Watch the trailer or drive from the start line. Optimised for desktop and laptop, not mobile.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "mou-neteru",
+    "name": "もう寝てる",
+    "genre": [],
+    "url": "https://myxgaming.com/?game=01MB170YJ3C3NQ07ND8E6S39KV",
+    "developer": {
+      "name": "Chidi",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Kurzes Browser-Spiel aus dem Katalog myxgaming: Die Heldin schläft bereits, und das Spiel fragt, was nun zu tun ist. Als Vorschau mit Probiermünzen spielbar.",
+    "descriptionEn": "A short browser game from the myxgaming catalogue: the hero is already asleep, and the game asks what to do now. Playable as a trial with trial coins.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "final-circle",
+    "name": "Final Circle — Last Human",
+    "genre": [
+      "Shooter"
+    ],
+    "url": "https://outgunai.com/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [
+      "GPT Astra 6.3"
+    ],
+    "code": "",
+    "description": "Ein Leben gegen bis zu 15 KI-Jäger: im schrumpfenden Kreis in Port Vela überleben, das Squad ausschalten und die Schusswaffen im Schießstand testen. Kostenlos im Browser.",
+    "descriptionEn": "One life against up to 15 AI hunters: survive the closing circle in Port Vela, eliminate the squad and test the weapons at the firing range. Free in the browser.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "noname-soccer",
+    "name": "Noname Soccer",
+    "genre": [
+      "Sport"
+    ],
+    "url": "https://nonamesoccer.com/",
+    "developer": {
+      "name": "Halil İbrahim Kalkan",
+      "socials": []
+    },
+    "models": [],
+    "code": "https://github.com/hikalkan/noname-soccer",
+    "description": "Elf-gegen-Elf-Arcade-Fußball mit acht Vereinen und gleichem Können: die gekrümmte Ecke ins obere Eck ist die eigene. Kostenlos im Browser, Computer mit Tastatur oder Gamepad.",
+    "descriptionEn": "11-a-side arcade football with eight clubs and equal ability: a curling shot into the top corner is all yours. Free in the browser, computer with keyboard or gamepad.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "kegari-biyori",
+    "name": "毛刈り日和",
+    "genre": [
+      "Simulation"
+    ],
+    "url": "https://kegari-biyori.pages.dev/",
+    "developer": {
+      "name": "KEIAI",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "3D-Spiel zum Scheren von Schafen: Tiere auf den Hof holen, in sechs Stellungen die Wolle schneiden und sechs Rassen sammeln. Kostenlos im Browser, Handy und Computer.",
+    "descriptionEn": "A 3D sheep-shearing game: bring animals into the yard, clip wool in six positions and collect six breeds. Free in the browser, on mobile and computer.",
+    "videos": [],
+    "added": "2027-01-02"
+  },
+  {
+    "id": "ash-in-shibuya",
+    "name": "Ash in Shibuya",
+    "genre": [
+      "Open World"
+    ],
+    "url": "https://ash-in-shibuya.vercel.app/",
+    "developer": {
+      "name": "",
+      "socials": []
+    },
+    "models": [],
+    "code": "",
+    "description": "Tokio bei Nacht erkunden: durch die Shibuya Crossing laufen, mit der Bahn nach Komaba fahren, auf der Expressway gegen andere Fahrer wetten und mit Fremden chatten. Kostenlos, ohne Download.",
+    "descriptionEn": "Explore Tokyo at night: walk Shibuya Crossing, ride the train to Komaba, race rivals on the expressway and chat with strangers. Free, no download.",
+    "videos": [],
+    "added": "2027-01-02"
   }
 ];

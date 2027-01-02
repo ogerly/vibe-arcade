@@ -13,15 +13,15 @@ your browser. No download, no account, no paywall.**
 
 ## The collection
 
-**1327 games · 32 genres · 877 developers** (as of 2027-01-02).
+**1354 games · 32 genres · 898 developers** (as of 2027-01-02).
 The latest additions — every tile opens the game directly on the live page:
 
 <!-- grid:start -->
-| [![THRUST Los Angeles](https://github.com/ogerly/vibe-arcade/raw/master/public/images/thrust-la.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=thrust-la) | Extreme Paintball | Toy Car | [![Cinderwake](https://github.com/ogerly/vibe-arcade/raw/master/public/images/cinderwake-arpg.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=cinderwake-arpg) |
-| Skyward | [![清明上河图 · 入画](https://github.com/ogerly/vibe-arcade/raw/master/public/images/qingming-hongqiao.webp)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=qingming-hongqiao) | [![KAAN](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaan.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaan) | Qingming Scroll |
-| [![Nara in miniature](https://github.com/ogerly/vibe-arcade/raw/master/public/images/nara-mini-world.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=nara-mini-world) | [![Artillery](https://github.com/ogerly/vibe-arcade/raw/master/public/images/artillery.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=artillery) | [![Downrush](https://github.com/ogerly/vibe-arcade/raw/master/public/images/downrush.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=downrush) | [![Toshi Verse](https://github.com/ogerly/vibe-arcade/raw/master/public/images/toshi.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=toshi) |
+| [![Ash in Shibuya](https://github.com/ogerly/vibe-arcade/raw/master/public/images/ash-in-shibuya.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=ash-in-shibuya) | [![毛刈り日和](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kegari-biyori.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kegari-biyori) | [![Noname Soccer](https://github.com/ogerly/vibe-arcade/raw/master/public/images/noname-soccer.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=noname-soccer) | [![Final Circle — Last Human](https://github.com/ogerly/vibe-arcade/raw/master/public/images/final-circle.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=final-circle) |
+| [![もう寝てる](https://github.com/ogerly/vibe-arcade/raw/master/public/images/mou-neteru.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=mou-neteru) | [![Pikes Peak Hill Climb](https://github.com/ogerly/vibe-arcade/raw/master/public/images/pikespeak-hill-climb.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=pikespeak-hill-climb) | [![Neighborhood Parking](https://github.com/ogerly/vibe-arcade/raw/master/public/images/parking-game.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=parking-game) | Zokko Cat 3D |
+| Palisades Tahoe Ski Simulation | [![Robotos](https://github.com/ogerly/vibe-arcade/raw/master/public/images/robotos.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=robotos) | [![El Trasgu de la Magdalena](https://github.com/ogerly/vibe-arcade/raw/master/public/images/trasgu.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=trasgu) | [![The Conductor](https://github.com/ogerly/vibe-arcade/raw/master/public/images/the-conductor.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=the-conductor) |
 
-➡️ **[All 1327 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1354 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## How it works

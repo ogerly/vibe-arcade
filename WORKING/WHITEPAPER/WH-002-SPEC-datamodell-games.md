@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 39)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 40)
 
-- **1327 Spiele**
+- **1354 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (877):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (898):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -131,10 +131,14 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   xikhar, rrafols, skirano, ainthropos, palamudin, M00000000net,
   technodromeltd, Sebastiaan Willemsen, LeTyson131994, agrimsingh,
   dsaltaren, Jack Natan, dwaynexcrawford, downrushgame, SkippyFX,
-  CP_AILab, Lonely Wolf, jazii)
-- **Datenqualität:** 2/1327 ohne Genre (Lightwire und Riftward, unbekannt),
-  516/1327 ohne Modell, 7/1327 ohne Beschreibung, 8/1327 mit Video,
-  140/1327 mit Code-Link
+  CP_AILab, Lonely Wolf, jazii, niiya_photo, NekDenis,
+  Abraham Menéndez, KHusdal, legendsxi_tw, etienne_mineur,
+  anstapnever, satoru_gaming, kinarunote34, Muzaffer Atasoy,
+  Kyle Grieder, josegv_, Pablo Stanley, zokko-dev, tama1996,
+  jsmithadvisory, Chidi, Halil İbrahim Kalkan, KEIAI)
+- **Datenqualität:** 3/1354 ohne Genre, 538/1354 ohne Modell,
+  7/1354 ohne Beschreibung, 8/1354 mit Video, 143/1354 mit Code-Link,
+  19/1354 ohne Cover
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -668,6 +672,35 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > 128-px-Badge). Deploy e967348d, live geprüft (1327, alle 13
 > Covern 200). Details:
 > WP-2027-01-02-RES-INTAKE-33-batch-39-neuespiele-15.
+>
+> Batch 40 (2027-01-02, 1327 → 1354): Abgleich der neuen
+> `NEUESPIELE.txt` (33 Top-Einträge, 32 eindeutige URLs). 27 übernommen:
+> ミユビシギ (niiya_photo, itch.io), Sommarvik (Freizeitpark 1992),
+> Bondi (Bus-Simulator Buenos Aires), Seven Yachts (Claude Opus 5.6,
+> Yachten in 3D zerlegen), Terminus (interaktive 3D-Welt), The Second
+> Landing (Echtzeit-Strategie), Endless Road (NekDenis, Südalpen),
+> Gijón al vuelo (Abraham Menéndez, 3D-Karte), Stadion360 (KHusdal),
+> Legends XI (Fußball), Snow Studio (etienne_mineur), Low Orbit
+> (anstapnever, Claude Opus 5.6, Glasstraße 420 km über der Erde),
+> ぽんぽんねこ (Rhythmus), Bus Race Off-Road (kininarunote34),
+> Son Yeniçeri (Muzaffer Atasoy, 9 Abschnitte), The Conductor
+> (Kyle Grieder, Claude, Disneyland-Wartezeiten, Code-Link),
+> El Trasgu de la Magdalena (Plattformer auf Asturisch), Robotos
+> (Pablo Stanley), Palisades Tahoe Ski Simulation, Zokko Cat 3D
+> (zokko-dev, Code-Link), Neighborhood Parking (tama1996),
+> Pikes Peak Hill Climb (jsmithadvisory, Grok, ID getrennt vom
+> vorhandenen `pikes-peak`), もう寝てる (Chidi, myxgaming), Final
+> Circle (GPT Astra 6.3, FPS), Noname Soccer (Halil İbrahim Kalkan,
+> Code-Link) und 毛刈り日和 (KEIAI, Schafschur). Übersprungen:
+> hakawy (exakte URL-Duplikat `street-tales`), blade-runner-legacy
+> (307-Umleitung auf Bestand), playiceslam (nur Steam/PC, wie in
+> Batch 35), volata (nur Warteliste) und ein Claude-Artifact
+> (Cloudflare-Sicherheitsprüfung, kein Titel). 23/27 Covern
+> (20 og:images + 3 Headless-Screenshots; ohne Cover: Seven Yachts,
+> Terminus, Palisades Tahoe und Zokko Cat — Headless zeigt nur
+> Ladeschirme). Live geprüft (1354 Spiele, alle 23 Covern 200).
+> Details:
+> WP-2027-01-02-RES-INTAKE-34-batch-40-neuespiele-18.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
