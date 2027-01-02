@@ -13,16 +13,16 @@ im Browser spielbar. Kein Download, kein Account, keine Bezahlschranke.**
 
 ## Die Sammlung
 
-**1295 Spiele · 32 Genres · 864 Entwickler** (Stand 2027-01-02).
+**1304 Spiele · 32 Genres · 870 Entwickler** (Stand 2027-01-02).
 Die neuesten Aufnahmen — jede Kachel öffnet das Spiel direkt auf der
 Live-Seite:
 
 <!-- grid:start -->
-| [![Falcó & Foc](https://github.com/ogerly/vibe-arcade/raw/master/public/images/falco-foc.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=falco-foc) | [![Kaiju Chaos](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaijuchaos.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaijuchaos) | [![Bordeaux en 3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/bordeaux-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=bordeaux-3d) | [![RAVE34](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rave34.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rave34) |
-| Loupe | [![Atlas of Polish Castles](https://github.com/ogerly/vibe-arcade/raw/master/public/images/atlaszamkow.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=atlaszamkow) | [![Augsburg interaktiv](https://github.com/ogerly/vibe-arcade/raw/master/public/images/augsburg-interaktiv.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=augsburg-interaktiv) | [![Nepal, from the bottom up](https://github.com/ogerly/vibe-arcade/raw/master/public/images/visitnepal.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=visitnepal) |
-| [![Worldkit](https://github.com/ogerly/vibe-arcade/raw/master/public/images/worldkit.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=worldkit) | [![HANDLOAD](https://github.com/ogerly/vibe-arcade/raw/master/public/images/handload.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=handload) | [![Roam3D · London](https://github.com/ogerly/vibe-arcade/raw/master/public/images/roam3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=roam3d) | [![Shiokaze](https://github.com/ogerly/vibe-arcade/raw/master/public/images/shiokaze.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=shiokaze) |
+| [![NL4D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/nl4d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=nl4d) | [![Tampere 2027](https://github.com/ogerly/vibe-arcade/raw/master/public/images/tampere-2027.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=tampere-2027) | [![Paper City](https://github.com/ogerly/vibe-arcade/raw/master/public/images/paper-alexmichael.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=paper-alexmichael) | [![Starship Catch](https://github.com/ogerly/vibe-arcade/raw/master/public/images/rocket-alexmichael.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=rocket-alexmichael) |
+| [![City Walk](https://github.com/ogerly/vibe-arcade/raw/master/public/images/city-walk.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=city-walk) | [![Pikes Peak](https://github.com/ogerly/vibe-arcade/raw/master/public/images/pikes-peak.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=pikes-peak) | [![Gorilla v 100 Humans](https://github.com/ogerly/vibe-arcade/raw/master/public/images/gorilla-vs-humans.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=gorilla-vs-humans) | [![Icarus.2127](https://github.com/ogerly/vibe-arcade/raw/master/public/images/icarus-2127.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=icarus-2127) |
+| [![Neon Drift 2055](https://github.com/ogerly/vibe-arcade/raw/master/public/images/neon-drift-2055.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=neon-drift-2055) | [![Falcó & Foc](https://github.com/ogerly/vibe-arcade/raw/master/public/images/falco-foc.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=falco-foc) | [![Kaiju Chaos](https://github.com/ogerly/vibe-arcade/raw/master/public/images/kaijuchaos.png)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=kaijuchaos) | [![Bordeaux en 3D](https://github.com/ogerly/vibe-arcade/raw/master/public/images/bordeaux-3d.jpg)](https://vibe-arcade.onlinedemo44.workers.dev/?spiel=bordeaux-3d) |
 
-➡️ **[All 1295 games](https://vibe-arcade.onlinedemo44.workers.dev)**
+➡️ **[All 1304 games](https://vibe-arcade.onlinedemo44.workers.dev)**
 <!-- grid:end -->
 
 ## Wie es funktioniert

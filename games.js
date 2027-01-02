@@ -16868,5 +16868,149 @@ window.GAMES = [
     descriptionEn: "Air combat over the real landscape of Catalonia: missions, a campaign and endless waves with up to 150 aircraft, 20 aircraft from 1936 biplanes to early jets, arcade or realistic. Open source under Apache 2.0, plus a flight sim for exploring.",
     videos: [],
     added: "2027-01-02"
+  },
+  {
+    id: "neon-drift-2055",
+    name: "Neon Drift 2055",
+    genre: ["Racing", "Flight"],
+    url: "https://neon-drift-2055.pages.dev/",
+    developer: {
+      name: "skirano",
+      socials: ["https://x.com/skirano"]
+    },
+    models: ["Grok"],
+    code: "",
+    description: "Cyberpunk-Rennen im Jahr 2055: durch eine verregnete Neon-Metropole fahren und fliegen, vorbei an Neon-Türmen und riesigen Hologrammen. Mit Grok gebaut, von 3D über die Stadt bis zur Musik alles selbst erstellt.",
+    descriptionEn: "Cyberpunk racing in 2055: drive and fly through a rainy neon megacity, past neon towers and giant holograms. Built with Grok, everything from the 3D elements to the city and music created from scratch.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "icarus-2127",
+    name: "Icarus.2127",
+    genre: ["Shooter", "Survival"],
+    url: "https://opengame.io/g/6tg2574jeq",
+    developer: {
+      name: "ainthropos",
+      socials: ["https://opengame.io/@ainthropos"]
+    },
+    models: [],
+    code: "",
+    description: "Einzelspieler-Shooter und Survival-Spiel auf OpenGame: eine Landezone öffnen, den Angriff anführen und herausfinden, was der Berg verbirgt. Demo, kostenlos im Browser, Tastatur und größere Bildschirme empfohlen.",
+    descriptionEn: "Single-player shooter and survival game on OpenGame: open a landing zone, lead the assault and find out what the mountain hides. A demo, free in the browser, keyboard and a bigger screen recommended.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "gorilla-vs-humans",
+    name: "Gorilla v 100 Humans",
+    genre: ["Action"],
+    url: "https://gorilla.slimelang.org/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Du bist der Gorilla: schaffe es, alle 100 Menschen auszuschalten, bevor sie dich zu Fall bringen. Kostenlos im Browser, auf Handy und Computer.",
+    descriptionEn: "You are the gorilla: can you knock out all 100 humans before they bring you down? Free in the browser, on phone or desktop.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "pikes-peak",
+    name: "Pikes Peak",
+    genre: ["Racing", "Tech-Demo"],
+    url: "https://calculatorio.games/TechLab/Render/PikesPeak/",
+    developer: {
+      name: "palamudin",
+      socials: ["https://github.com/palamudin"]
+    },
+    models: [],
+    code: "https://github.com/palamudin/Residen3d",
+    description: "Berg-Rennspiel auf dem Pikes Peak mit 3D-Rendering im Browser: den 19,99 km langen Kurs im Regen fahren, mit Regensimulation, Pixel-Labor und Feature-Sweeps für die Residen3d-Engine. WebGPU und WASM.",
+    descriptionEn: "Hill-climb racing on Pikes Peak with in-browser 3D rendering: drive the 19.99 km course in the rain, with rain simulation, a pixel lab and feature sweeps for the Residen3d engine. WebGPU and WASM.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "city-walk",
+    name: "City Walk",
+    genre: ["Sandbox", "Simulation"],
+    url: "https://city-walk-v05.pipedmyrrh32.chatgpt.site/en",
+    developer: {
+      name: "M00000000net",
+      socials: ["https://x.com/M00000000net"]
+    },
+    models: [],
+    code: "",
+    description: "Giant-Simulator: als Riese durch Shinjuku, Akihabara und Midtown New York stampfen, 268.638 Gebäude in 3 Karten, acht Verträge, Free Roam und Time Attack, mit Garderobe und Rangliste.",
+    descriptionEn: "Giant simulator: stomp through Shinjuku, Akihabara and Midtown New York as a giant, 268,638 buildings across 3 maps, eight contracts, free roam and time attack, with a wardrobe and leaderboards.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "rocket-alexmichael",
+    name: "Starship Catch",
+    genre: ["Simulation"],
+    url: "https://rocket.alexmichael.net/",
+    developer: {
+      name: "alexmichael",
+      socials: ["https://x.com/alexmichael"]
+    },
+    models: [],
+    code: "",
+    description: "Starship durch den Sturm bringen und den Turm es fangen lassen: Raketenlandung steuern, Brennen und abschalten, Treibstoff und Fallgeschwindigkeit im Blick behalten.",
+    descriptionEn: "Bring Starship down through a storm and let the tower catch it: steer the rocket landing, burn and cut the engine, keeping fuel and fall speed in view.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "paper-alexmichael",
+    name: "Paper City",
+    genre: ["Arcade", "Exploration"],
+    url: "https://paper.alexmichael.net/",
+    developer: {
+      name: "alexmichael",
+      socials: ["https://x.com/alexmichael"]
+    },
+    models: [],
+    code: "",
+    description: "Deine Stadt aus Papier: eigene Stadt oder Campus suchen und erkunden, mit Mini-Spielen wie Rennen, Golf, Guess the City, Papierflieger und Schneekugel.",
+    descriptionEn: "Your city in paper: find and explore your own city or campus, with mini-games like racing, golf, guess the city, paper plane and snow globe.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "tampere-2027",
+    name: "Tampere 2027",
+    genre: ["Exploration", "Simulation"],
+    url: "https://tampere-2027.pages.dev/",
+    developer: {
+      name: "technodromeltd",
+      socials: ["https://github.com/technodromeltd"]
+    },
+    models: [],
+    code: "https://github.com/technodromeltd/tampere-2027",
+    description: "Begehbares 3D-Modell von Tampere in Finnland: die ganze Stadt zu Fuß, mit Fahrrad, Auto, Boot, Straßenbahn oder Zug erkunden, 101 Sehenswürdigkeiten finden, Details selbst oder mit einem KI-Agenten ergänzen. Open Source unter MIT.",
+    descriptionEn: "A walkable 3D model of Tampere, Finland: explore the whole city on foot, by bike, car, boat, tram or train, find 101 sights and add details by hand or with an AI agent. Open source under MIT.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "nl4d",
+    name: "NL4D",
+    genre: ["Exploration", "Simulation"],
+    url: "https://www.nl4d.nl/",
+    developer: {
+      name: "Sebastiaan Willemsen",
+      socials: ["https://x.com/Seb28_7"]
+    },
+    models: [],
+    code: "https://github.com/NL4D-nl",
+    description: "Digitaler Zwilling der Niederlande: 327.100 Datenpunkte aus 121 Kartenebenen, Live-Dashboard, 3D-Modelle und 4D-Erfahrung zum Laufen, Fahren und Fliegen durch das Land von heute. Open Source unter MIT, von KI-Agenten gebaut.",
+    descriptionEn: "Digital twin of the Netherlands: 327,100 data points across 121 map layers, a live dashboard, 3D models and a 4D experience for walking, driving and flying through the country as it is now. Open source under MIT, built with AI agents.",
+    videos: [],
+    added: "2027-01-02"
   }
 ];

@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 36)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 37)
 
-- **1295 Spiele**
+- **1304 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (864):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (870):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -128,10 +128,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Bruno Simon, Piers Cowburn, Sprue, aydincan, fournar, andrewmichael,
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon, Christian Strohmayr, benswk, kamenev.72, Laura Decroix,
-  xikhar, rrafols)
-- **Datenqualität:** 2/1295 ohne Genre (Lightwire und Riftward, unbekannt),
-  494/1295 ohne Modell, 7/1295 ohne Beschreibung, 8/1295 mit Video,
-  136/1295 mit Code-Link
+  xikhar, rrafols, skirano, ainthropos, palamudin, M00000000net,
+  technodromeltd, Sebastiaan Willemsen)
+- **Datenqualität:** 2/1304 ohne Genre (Lightwire und Riftward, unbekannt),
+  502/1304 ohne Modell, 7/1304 ohne Beschreibung, 8/1304 mit Video,
+  139/1304 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -612,6 +613,23 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > itch.io Cloudflare). Deploy 98bd6911, live geprüft (1295, alle 6
 > Covern 200). Details:
 > WP-2027-01-02-RES-INTAKE-30-batch-36-neuespiele-7.
+>
+> Batch 37 (2027-01-02, 1295 → 1304): Abgleich der neuen `NEUESPIELE.txt`
+> (12 Kandidaten). 9 übernommen: Neon Drift 2055 (skirano, Grok,
+> Cyberpunk-Rennen), Icarus.2127 (ainthropos, OpenGame, Shooter &
+> Survival), Gorilla v 100 Humans (Entwickler unbekannt),
+> Pikes Peak (palamudin, Residen3d, WebGPU/WASM, Code-Link),
+> City Walk (M00000000net, Giant-Simulator, 268.638 Gebäude),
+> Starship Catch (alexmichael, Raketenlandung), Paper City
+> (alexmichael, Mini-Spiele), Tampere 2027 (technodromeltd,
+> MIT, Code-Link) und NL4D (Sebastiaan Willemsen, digitaler
+> Zwilling der Niederlande, MIT). Übersprungen (exakte
+> URL-Duplikate): 100menvs1gorilla, highpass, alpine-viper.
+> 9/9 Covern (7 Owner-Screenshots + 2 og:images, Bildinhalt
+> geprüft; `PikesPeak.png`/`opengame6tg2574jeq.png` in
+> ID-Konvention umbenannt). Deploy d9c5ded9, live geprüft
+> (1304, alle 9 Covern 200). Details:
+> WP-2027-01-02-RES-INTAKE-31-batch-37-neuespiele-12.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.
