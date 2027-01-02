@@ -8,6 +8,7 @@
 
 ## Geschlossen
 
+| closed/WP-2027-01-02-GOV-STATUS-zwischenstand-2027-01-02.md | closed | GOV | 2027-01-02 |
 | closed/WP-2027-01-02-RES-INTAKE-33-batch-39-neuespiele-15.md | closed | RES | 2027-01-02 |
 
 | closed/WP-2027-01-02-RES-INTAKE-32-batch-38-neuespiele-13.md | closed | RES | 2027-01-02 |
@@ -38,9 +39,6 @@
 | closed/WP-2026-12-25-RES-INTAKE-11-batch-17-neuespiele-2.md | closed | RES | 2026-12-25 |
 
 | closed/WP-2026-12-25-RES-INTAKE-10-batch-16-issues-neuespiele.md | closed | RES | 2026-12-25 |
-
-| Workpaper | Status | TOPIC | Datum |
-|---|---|---|---|
 | closed/WP-2026-12-24-RES-MAINT-tote-spiele-entfernen-covers.md | closed | RES | 2026-12-24 |
 | closed/WP-2026-12-24-RES-INTAKE-9-batch-15-neuespiele.md | closed | RES | 2026-12-24 |
 | closed/WP-2026-12-22-RES-INTAKE-8-batch-14-neuespiele-liste.md | closed | RES | 2026-12-22 |

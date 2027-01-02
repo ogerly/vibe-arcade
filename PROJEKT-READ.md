@@ -55,5 +55,10 @@ Details: `WORKING/WHITEPAPER/WH-001` (Architektur), `WH-002` (Datenmodell),
 
 ## Offene Punkte
 
-Siehe `WORKING/WORKPAPER/WP-2026-12-14-BOOT-INIT-system-check.md`
-(Abschnitte `open_questions` / `next_steps`).
+Konsolidiert im AAMS-Zwischenstand
+`WORKING/WORKPAPER/closed/WP-2027-01-02-GOV-STATUS-zwischenstand-2027-01-02.md`
+(Ist-Stand Batch 39, 1327 Spiele). Drei offene Workpapers, alle auf
+Owner-Entscheidung wartend: `WP-2026-12-17-ARCH-AUTH-login-x-google-ohne-abo.md`,
+`WP-2026-12-17-ARCH-VOTE-voting-rangliste.md` und
+`WP-2026-12-28-RES-INTAKE-21-retro-playfloppy.md`. WH-003 und WH-004
+sind Entwürfe mit offener Abnahme.
