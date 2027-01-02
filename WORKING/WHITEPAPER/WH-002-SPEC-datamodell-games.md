@@ -78,9 +78,9 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   bereits existiert, werden ergänzt (Duplikat = exakte, normalisierte `url`).
 - **Reset:** `localStorage.removeItem(KEY)` → `seed()` → Neu-Rendern.
 
-## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 37)
+## Aktueller Datenbestand (Stand 2027-01-02, nach Batch 38)
 
-- **1304 Spiele**
+- **1316 Spiele**
 - **Genres (32):** Action, Adventure, Arcade, Arena-Brawler, Builder, Cozy,
   Exploration, Fighting, Flight, Heist, Horror, MMO, MOBA, Multiplayer,
   Open World, Pirate, Platformer, Puzzle, RPG, Racing, Rhythm, Roguelike,
@@ -92,7 +92,7 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Ember 1.1, GPT Astra 6.2, GPT Astra 6.3, GPT-5.4, GPT-5.5, GPT-5.6,
   GPT-6, Gemini, Gemini 3.1 Pro, Gemini 4 Carbon, Gemini 4 Neon, Grok,
   MiniMax M4, OpenAI Codex, Qwen, Sol 6.1, Spark 1.3, Step-5, Tinsel Alpha
-- **Entwickler (870):** die volle Liste steckt in `games.js` — sie umfasst
+- **Entwickler (875):** die volle Liste steckt in `games.js` — sie umfasst
   die bisherigen Einträge (u. a. RezAIT00, SamG-Coder, klumsy, ododo1981,
   openai, realcodebear, toastydish, tokengremlin, yanjieze, ryben, gaba,
   aianddesign, moistjewel16, OMG AI Games, Dhaiwat10, miralst, Anderson
@@ -129,10 +129,11 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
   Kiview, kolife01, bardia_safari, Iñigo Garcia Olaizola, DavidRPrasser,
   kiyeonjeon, Christian Strohmayr, benswk, kamenev.72, Laura Decroix,
   xikhar, rrafols, skirano, ainthropos, palamudin, M00000000net,
-  technodromeltd, Sebastiaan Willemsen)
-- **Datenqualität:** 2/1304 ohne Genre (Lightwire und Riftward, unbekannt),
-  502/1304 ohne Modell, 7/1304 ohne Beschreibung, 8/1304 mit Video,
-  139/1304 mit Code-Link
+  technodromeltd, Sebastiaan Willemsen, LeTyson131994, agrimsingh,
+  dsaltaren, Jack Natan, dwaynexcrawford)
+- **Datenqualität:** 2/1316 ohne Genre (Lightwire und Riftward, unbekannt),
+  510/1316 ohne Modell, 7/1316 ohne Beschreibung, 8/1316 mit Video,
+  140/1316 mit Code-Link
 
 > Quelle der 32 OpenAI-Showcase-Einträge: <https://developers.openai.com/showcase/games>
 > (Stand 2026-12-15). Sechs Einträge ohne eigene Spiel-URL verlinken auf die
@@ -630,6 +631,21 @@ und wird normalisiert. `developer` darf fehlen oder ein String sein (wird zu `{}
 > ID-Konvention umbenannt). Deploy d9c5ded9, live geprüft
 > (1304, alle 9 Covern 200). Details:
 > WP-2027-01-02-RES-INTAKE-31-batch-37-neuespiele-12.
+>
+> Batch 38 (2027-01-02, 1304 → 1316): Abgleich der neuen `NEUESPIELE.txt`
+> (13 Kandidaten). 12 übernommen: The Manhattan Project (Grok 5,
+> 29.000+ Agenten, Entwickler unbekannt), Quake III Arena Remastered
+> (Grok 5), Saigon by Scooter (LeTyson131994), Straits Rush
+> (agrimsingh, Code-Link), Open World (Mindblown, Claude Opus 5.6,
+> 88 % der Tokens), San Francisco, stacked (dsaltaren), fly.eus
+> (Iñigo Garcia Olaizola), Omenfire (Grok 5), Yozakura (Jack Natan),
+> Gruby na bramkę, Back Nine Country Club (dwaynexcrawford) und
+> Toshi Verse (18 japanische Städte). Übersprungen: cracow3d
+> (exakte URL-Duplikat `cracow-3d`). 11/12 Covern (7 Owner-Screenshots
+> + 2 og:images + 2 Headless-Screenshots, Bildinhalt geprüft;
+> ohne Cover Straits Rush, Headless nur Schwarzbild). Deploy
+> 9b899332, live geprüft (1316, alle 11 Covern 200). Details:
+> WP-2027-01-02-RES-INTAKE-32-batch-38-neuespiele-13.
 
 > Hinweis aus `games.js`: Entwickler, Modelle und Genres der ersten 12 Einträge
 > sind aus URLs abgeleitet bzw. geschätzt und sollten geprüft werden.

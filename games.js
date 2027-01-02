@@ -17012,5 +17012,197 @@ window.GAMES = [
     descriptionEn: "Digital twin of the Netherlands: 327,100 data points across 121 map layers, a live dashboard, 3D models and a 4D experience for walking, driving and flying through the country as it is now. Open source under MIT, built with AI agents.",
     videos: [],
     added: "2027-01-02"
+  },
+  {
+    id: "the-manhattan-project",
+    name: "The Manhattan Project",
+    genre: ["Exploration", "Simulation"],
+    url: "https://the-manhattan-project-grok.com/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: ["Grok"],
+    code: "",
+    description: "Begehbares 3D-Manhattan aus echten Gebäudedaten, mit über 29.000 Agenten von Grok 5 aufgebaut: jeden Block der Insel sehen, zu Fuß, mit Auto, Fahrrad oder Flugzeug durch die Stadt, Teleport zu Wahrzeichen wie Empire State Building und Grand Central.",
+    descriptionEn: "Explorable 3D Manhattan built from real building data, assembled by over 29,000 Grok 5 agents: see every block of the island, walk, drive, cycle or fly through the city, teleport to landmarks like the Empire State Building and Grand Central.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "quake3-arena",
+    name: "Quake III Arena Remastered",
+    genre: ["Shooter", "Multiplayer"],
+    url: "https://quake3-grok5.vercel.app/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: ["Grok"],
+    code: "",
+    description: "Quake III Arena für den Browser neu gebaut, mit moderner Beleuchtung und dem originalen Spielcode: gegen Bots kämpfen oder bis zu 7 Freunde zu The Campgrounds einladen. Mit Grok 5 remastert.",
+    descriptionEn: "Quake III Arena rebuilt for the browser, with modern lighting and the original game code: fight bots or invite up to 7 friends to The Campgrounds. Remastered with Grok 5.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "saigon-by-scooter",
+    name: "Saigon by Scooter",
+    genre: ["Racing", "Adventure"],
+    url: "https://saigonbyscooter.com/",
+    developer: {
+      name: "LeTyson131994",
+      socials: ["https://x.com/LeTyson131994"]
+    },
+    models: [],
+    code: "",
+    description: "3D-Rollerspiel in Saigon: durch die echten Straßen der Distrikte 1, 3, 4 und 5 mit Vespa, Cub, Citi oder SH fahren, im Verkehrslärm Lieferaufträge für Bargeld annehmen, eine Geschichte über einen Mietraum und ein Leben aufbauen.",
+    descriptionEn: "3D scooter game in Saigon: ride the real streets of districts 1, 3, 4 and 5 on a Vespa, Cub, Citi or SH, take delivery jobs for cash in the traffic chaos, and build a story about a rented room and a life.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "straits-rush",
+    name: "Straits Rush",
+    genre: ["Racing"],
+    url: "https://straits-rush.agrim-singh.workers.dev/",
+    developer: {
+      name: "agrimsingh",
+      socials: ["https://github.com/agrimsingh"]
+    },
+    models: [],
+    code: "https://github.com/agrimsingh/straits-rush",
+    description: "Rennliga in Singapur, der Hafenstadt: im Browser über die Wasserstraßen um den Hafen rasen. Open Source auf GitHub.",
+    descriptionEn: "Racing league in Singapore, the harbour city: race in the browser across the straits around the harbour. Open source on GitHub.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "mindblown-open-world",
+    name: "Open World",
+    genre: ["Exploration", "Simulation"],
+    url: "https://mindblown.ai/world",
+    developer: {
+      name: "Mindblown",
+      socials: ["https://x.com/mindblown_ai"]
+    },
+    models: ["Claude Opus 5.6"],
+    code: "",
+    description: "3D-Globus im Browser: über die Erde fliegen, überall landen und durch echte Straßen von Paris, London, Berlin und New York laufen. Von 2.600 KI-Agenten gebaut, 88 Prozent der Tokens mit Claude Opus 5.6.",
+    descriptionEn: "3D globe in the browser: fly over Earth, land anywhere and walk the streets of Paris, London, Berlin and New York. Built by 2,600 AI agents, 88 percent of the tokens with Claude Opus 5.6.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "sanfrancisco-dsaltaren",
+    name: "San Francisco, stacked",
+    genre: ["Adventure"],
+    url: "https://sanfrancisco.dsaltaren.com/",
+    developer: {
+      name: "dsaltaren",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Ein Turm aus San-Francisco-Häusern, übereinander gestapelt: die Nachbarinnen und Nachbarn kennenlernen, ihre Besorgungen erledigen und selbst einziehen.",
+    descriptionEn: "A tower of San Francisco houses stacked on top of each other: meet the neighbours, run their errands, and move in.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "fly-eus",
+    name: "fly.eus",
+    genre: ["Simulation", "Exploration"],
+    url: "https://fly.eus/",
+    developer: {
+      name: "Iñigo Garcia Olaizola",
+      socials: ["https://x.com/igolaizola"]
+    },
+    models: [],
+    code: "",
+    description: "Kostenloses 3D-Spiel zum Fliegen über das Baskenland: Bilbo, Donostia, die Berge Navarras und die Küste des französischen Baskenlandes aus der Vogelperspektive, auf Spanisch, Baskisch, Französisch und Englisch.",
+    descriptionEn: "Free 3D game for flying over the Basque Country: Bilbao, Donostia, the mountains of Navarre and the French Basque coast from a bird's-eye view, in Spanish, Basque, French and English.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "omenfire",
+    name: "Omenfire",
+    genre: ["Strategy"],
+    url: "https://omenfire.apps.grok.bot/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: ["Grok"],
+    code: "",
+    description: "Gott-Spiel im Browser: als Schamanin einen Stamm anführen, Brücken aus dem Meer erheben, Feuer und Sturm auf die Rivalen herabrufen und Riesen-Golems beschwören. Mit Grok 5 gebaut, in Anlehnung an Populous: The Beginning.",
+    descriptionEn: "God game in the browser: lead a tribe as its shaman, raise bridges from the sea, call down fire and storm on your rivals and summon giant golems. Built with Grok 5, in the spirit of Populous: The Beginning.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "yozakura",
+    name: "Yozakura",
+    genre: ["Racing"],
+    url: "https://yozakura.run/",
+    developer: {
+      name: "Jack Natan",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Driften durch die Berge Japans bei Nacht: endlose Runden auf der 1,312 km langen Short Loop oder der 3,200 km langen Long Loop über den Stausee bis zum Grat, mit Drift-Punkten, Ranglisten und Nacht-Rivalen.",
+    descriptionEn: "Drifting through the mountains of Japan at night: endless laps on the 1.312 km Short Loop or the 3.200 km Long Loop across the reservoir and up to the ridge, with drift points, leaderboards and night rivals.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "grubynabramke",
+    name: "Gruby na bramkę",
+    genre: ["Sport"],
+    url: "https://grubynabramke.com/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Hof-Fußball aus den 90ern und 2000ern: 3 gegen 3 mit Torhütern, drei Spiele in Folge mit immer stärkeren Gegnern, Freistöße über die Mauer, 1-gegen-1 und Erkundung des Hofs und des Spielfelds. Auf PC und Handy.",
+    descriptionEn: "Street football from the 90s and 2000s: 3 against 3 with goalkeepers, three matches in a row against ever stronger rivals, free kicks over the wall, 1-on-1 and exploring the yard and the pitch. On PC and phone.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "backnine",
+    name: "Back Nine Country Club",
+    genre: ["Sport"],
+    url: "https://backnine.cc/",
+    developer: {
+      name: "dwaynexcrawford",
+      socials: ["https://x.com/dwaynexcrawford"]
+    },
+    models: [],
+    code: "",
+    description: "Golf im Browser: alle 18 Löcher von Alpine Links solo oder mit bis zu drei Freunden, lokal oder online. Mit Joy-Con-Motion-Steuerung, Carry-Lab und Scorecard.",
+    descriptionEn: "Golf in the browser: all 18 holes of Alpine Links solo or with up to three friends, locally or online. With Joy-Con motion controls, a carry lab and a scorecard.",
+    videos: [],
+    added: "2027-01-02"
+  },
+  {
+    id: "toshi",
+    name: "Toshi Verse",
+    genre: ["Exploration"],
+    url: "https://toshi-verse.com/",
+    developer: {
+      name: "",
+      socials: []
+    },
+    models: [],
+    code: "",
+    description: "Begehbares Metaverse aus 18 realen Städten in Japan, rekonstruiert aus PLATEAU-3D-Stadtmodellen: Hiroshima, Miyajima, Kure, Okayama, Takamatsu, Matsuyama, Fukuoka und mehr, ohne Installation im Browser.",
+    descriptionEn: "A walkable metaverse of 18 real cities in Japan, reconstructed from PLATEAU 3D city models: Hiroshima, Miyajima, Kure, Okayama, Takamatsu, Matsuyama, Fukuoka and more, in the browser without installing anything.",
+    videos: [],
+    added: "2027-01-02"
   }
 ];
